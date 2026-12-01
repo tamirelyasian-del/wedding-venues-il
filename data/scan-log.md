@@ -6,3 +6,5 @@
 - Enriched from the venues' own sites: 8 (Vitrage, Vigo, Dorya, Troya, Tao, Gallery 35, Neeman, Makom BaYam).
 - 21 venue sites unreachable from the scanner (dead domains or blocking); skipped.
 - Total: 282 venues, 41 halls with known capacity.
+- b144 business cards: 118 read → 29 venues got phone / website / social links.
+- Enriched from own sites (second pass): Rokach, Dimol Platinum, Donolo, Riverside.

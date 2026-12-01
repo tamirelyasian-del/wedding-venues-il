@@ -13,6 +13,8 @@ npm test && npm run validate      # must pass before you change anything
 ```bash
 npm run discover:b144             # next 6 cities in rotation (cursor in data/scan-state.json)
 npm run merge -- work/b144-$(date +%F).json
+npm run enrich:b144 -- --n 40     # tags, links and capacity numbers from b144 business cards
+npm run merge -- work/b144-cards-$(date +%F).json
 ```
 Once a week (Sunday) also run OpenStreetMap:
 ```bash
@@ -26,8 +28,14 @@ Google Places (`npm run discover:google`) is disabled until an API key is config
 ```bash
 npm run next-batch -- --n 25
 ```
-For each venue printed, read **its own website first** (WebFetch, or curl for simple pages), then its
-index-site page. Extract only facts and write them as partial venues into `work/enrich-YYYY-MM-DD.json`
+For each venue printed, read **its own website first**:
+```bash
+npm run site-facts -- <website>   # compact digest: capacity numbers, kashrut lines, phones, emails, social
+```
+(WebFetch may not reach small Israeli sites from the cloud sandbox; `site-facts` goes through the
+session proxy. Unreachable or blocking sites are skipped — never spoof a browser to get around a block.)
+Read the digest sentences carefully: blog-style pages often mention generic guest counts that are not
+the venue's own capacity — only record numbers that clearly describe this venue. Extract only facts and write them as partial venues into `work/enrich-YYYY-MM-DD.json`
 (a JSON array; include `id`, `name`, `city`, and only the fields you actually found):
 
 - `spaces[]`: one entry per hall / garden with `id` (stable latin slug), `name`, `kind`

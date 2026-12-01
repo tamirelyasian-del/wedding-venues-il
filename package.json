@@ -17,7 +17,8 @@
     "geocode": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/geocode.ts",
     "next-batch": "tsx scripts/next-batch.ts",
     "e2e": "vite build && node tests/e2e.mjs",
-    "site-facts": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/site-facts.ts"
+    "site-facts": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/site-facts.ts",
+    "enrich:b144": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/enrich-b144.ts"
   },
   "devDependencies": {
     "@types/leaflet": "^1.9.14",

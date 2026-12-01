@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:59:27.412Z",
+  "updated": "2026-12-01T08:24:48.287Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -14,7 +14,9 @@
       "lat": 31.980569,
       "lng": 34.81132,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://www.facebook.com/adelevents/"
+      },
       "features": [],
       "description": "אולם בראשון לציון.",
       "sources": [
@@ -169,7 +171,9 @@
       "lat": 32.023149,
       "lng": 34.742383,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://www.facebook.com/profile.php?id=61572468036380"
+      },
       "features": [],
       "description": "אולם בבת ים.",
       "sources": [
@@ -432,10 +436,11 @@
       "region": "center",
       "lat": 32.034062,
       "lng": 34.849869,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
         "phone": "076-8616213",
-        "website": "http://www.oryana.co.il/"
+        "website": "http://www.oryana.co.il/",
+        "facebook": "https://www.facebook.com/oryana11/"
       },
       "features": [
         "accessible"
@@ -946,7 +951,8 @@
       "lng": 34.738612,
       "kashrut": "rabbanut",
       "contact": {
-        "website": "http://hamirpeset.com/"
+        "website": "http://hamirpeset.com/",
+        "facebook": "https://he-il.facebook.com/hamirpesetbatyam/"
       },
       "features": [],
       "description": "אולם בבת ים.",
@@ -1328,7 +1334,8 @@
       "lng": 34.893795,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "http://www.maple-g.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/"
+        "website": "http://www.maple-g.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+        "phone": "0525550042"
       },
       "features": [
         "accessible"
@@ -1586,7 +1593,9 @@
       "lat": 31.940847,
       "lng": 35.041965,
       "kashrut": "mehadrin",
-      "contact": {},
+      "contact": {
+        "phone": "054-2037200"
+      },
       "features": [
         "accessible"
       ],
@@ -1684,7 +1693,9 @@
       "lat": 32.097674,
       "lng": 34.896049,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "http://www.facebook.com/pages/Royal-Garden-%D7%90%D7%95%D7%9C%D7%9E%D7%99-%D7%A8%D7%95%D7%99%D7%90%D7%9C-%D7%92%D7%A8%D7%93%D7%9F/179530662086640?sk=info"
+      },
       "features": [],
       "description": "גן אירועים בפתח תקווה.",
       "sources": [
@@ -1815,7 +1826,8 @@
       "lng": 34.767164,
       "kashrut": "unknown",
       "contact": {
-        "instagram": "https://www.instagram.com/welcome_to_fiesta/"
+        "instagram": "https://www.instagram.com/welcome_to_fiesta/",
+        "facebook": "https://www.facebook.com/Fiesta-%D7%9E%D7%AA%D7%97%D7%9D-%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9E%D7%A1%D7%99%D7%91%D7%95%D7%AA-102325435381333/"
       },
       "features": [],
       "description": "אולם בראשון לציון, עם אפשרות לאירוע תחת כיפת השמים.",
@@ -1843,7 +1855,8 @@
       "lng": 34.896347,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://riya.co.il/"
+        "website": "https://riya.co.il/",
+        "facebook": "https://www.facebook.com/Riya-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-1681079468871255/"
       },
       "features": [
         "accessible"
@@ -4794,7 +4807,11 @@
       "lat": 31.908544,
       "lng": 34.806812,
       "kashrut": "mehadrin",
-      "contact": {},
+      "contact": {
+        "website": "https://zeazo.cn/geewq0frN/mbZansmjrvvL6SQmeBlq9fa707",
+        "facebook": "https://www.facebook.com/profile.php?id=100009898092172",
+        "phone": "0508558336"
+      },
       "features": [
         "accessible"
       ],
@@ -4900,9 +4917,11 @@
       "region": "shfela",
       "lat": 31.909985,
       "lng": 34.804766,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {},
-      "features": [],
+      "features": [
+        "accessible"
+      ],
       "description": "אולם ברחובות.",
       "sources": [
         {
@@ -5007,7 +5026,9 @@
       "lat": 31.892773,
       "lng": 34.811272,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://www.facebook.com/pages/%D7%92%D7%95%D7%A9%D7%9F-%D7%90%D7%95%D7%9C%D7%9D-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/772528939485800?ref=hl"
+      },
       "features": [],
       "description": "אולם ברחובות.",
       "sources": [
@@ -5319,7 +5340,9 @@
       "lat": 31.817531,
       "lng": 34.785101,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "http://www.facebook.com/qce.co.il?sk=app_166656763390575"
+      },
       "features": [],
       "description": "גן אירועים בגדרה.",
       "sources": [
@@ -5669,7 +5692,9 @@
       "lat": 31.864131,
       "lng": 34.814685,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "http://www.facebook.com/group.php?gid=358048813920"
+      },
       "features": [],
       "description": "אולם בקרית עקרון.",
       "sources": [
@@ -5722,7 +5747,8 @@
       "lng": 34.707152,
       "kashrut": "unknown",
       "contact": {
-        "website": "http://www.classevents.co.il/"
+        "website": "http://www.classevents.co.il/",
+        "facebook": "https://www.facebook.com/Class-%D7%A7%D7%9C%D7%90%D7%A1-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%9D-%D7%A1%D7%98%D7%99%D7%99%D7%9C-295289404205078/"
       },
       "features": [],
       "description": "אולם בגן יבנה.",
@@ -5750,7 +5776,8 @@
       "lng": 34.742588,
       "kashrut": "unknown",
       "contact": {
-        "instagram": "https://www.instagram.com/thetwins_event/"
+        "instagram": "https://www.instagram.com/thetwins_event/",
+        "facebook": "https://www.facebook.com/The-Twins-103308058697625"
       },
       "features": [],
       "description": "אולם ביבנה. לפי האינדקס: עד 100 אורחים.",
@@ -5786,7 +5813,9 @@
       "lat": 31.893363,
       "lng": 34.735665,
       "kashrut": "rabbanut",
-      "contact": {},
+      "contact": {
+        "phone": "052-2188199"
+      },
       "features": [
         "accessible"
       ],
@@ -5891,7 +5920,9 @@
       "lat": 31.224337,
       "lng": 34.818542,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "http://www.facebook.com/pages/%D7%90%D7%92%D7%9E%D7%99%D7%9D-%D7%92%D7%9F-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/165620960151063"
+      },
       "features": [],
       "description": "גן אירועים בבאר שבע.",
       "sources": [
@@ -6286,7 +6317,9 @@
       "lat": 31.252973,
       "lng": 34.791462,
       "kashrut": "mehadrin",
-      "contact": {},
+      "contact": {
+        "phone": "0505249091"
+      },
       "features": [
         "accessible"
       ],
@@ -6342,7 +6375,8 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://gallery35.co.il/",
-        "phone": "08-8604555"
+        "phone": "08-8604555",
+        "facebook": "https://www.facebook.com/gallery35event/"
       },
       "features": [],
       "description": "מתחם לאירועי בוטיק בכניסה לאשדוד, עד 240 אורחים, עם אולם מקורה בעיצוב אורבני.",
@@ -6385,7 +6419,9 @@
       "kashrut": "rabbanut",
       "contact": {
         "website": "http://www.garden-hall.co.il/",
-        "instagram": "https://www.instagram.com/garden_hall_events/"
+        "instagram": "https://www.instagram.com/garden_hall_events/",
+        "facebook": "https://www.facebook.com/gardenhallBS",
+        "phone": "052-4887070"
       },
       "features": [
         "accessible"
@@ -6439,7 +6475,8 @@
       "kashrut": "mehadrin",
       "contact": {
         "phone": "076-8605424",
-        "website": "http://www.ganhapekan.co.il/"
+        "website": "http://www.ganhapekan.co.il/",
+        "facebook": "https://www.facebook.com/Ganhapekan1/"
       },
       "features": [
         "accessible"
@@ -6642,7 +6679,9 @@
       "lat": 31.784845,
       "lng": 34.626646,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "http://www.facebook.com/profile.php?id=100001651698647"
+      },
       "features": [],
       "description": "אולם באשדוד.",
       "sources": [
@@ -6826,7 +6865,8 @@
       "lng": 34.592049,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8005005"
+        "phone": "076-8005005",
+        "facebook": "https://www.facebook.com/liameruim/"
       },
       "features": [],
       "description": "אולם בשדרות.",
@@ -6855,7 +6895,8 @@
       "kashrut": "mehadrin",
       "contact": {
         "website": "https://mamila.co.il/",
-        "instagram": "https://www.instagram.com/mamila_ashdod/"
+        "instagram": "https://www.instagram.com/mamila_ashdod/",
+        "facebook": "https://www.facebook.com/mamila.events/posts"
       },
       "features": [
         "accessible"
@@ -7109,7 +7150,8 @@
       "lng": 34.775069,
       "kashrut": "unknown",
       "contact": {
-        "instagram": "https://www.instagram.com/klara_events/"
+        "instagram": "https://www.instagram.com/klara_events/",
+        "facebook": "https://www.facebook.com/profile.php?id=61570823939852"
       },
       "features": [],
       "description": "אולם בקריית גת. לפי האינדקס: עד 500, עד 200 אורחים.",
@@ -7153,7 +7195,9 @@
       "lat": 31.669456,
       "lng": 34.578975,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://he-il.facebook.com/rafaelievents"
+      },
       "features": [],
       "description": "אולם באשקלון.",
       "sources": [
@@ -7179,7 +7223,9 @@
       "lat": 31.665314,
       "lng": 34.587624,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://'m.facebook.com/%D7%A9%D7%91%D7%90-%D7%90%D7%A8%D7%95%D7%A2%D7%99%D7%9D-199205277678835/?ref=bo"
+      },
       "features": [],
       "description": "אולם באשקלון.",
       "sources": [
@@ -7347,21 +7393,28 @@
       "region": "tel-aviv",
       "lat": 32.087286,
       "lng": 34.834822,
-      "kashrut": "unknown",
+      "kashrut": "mehadrin",
       "contact": {
-        "website": "https://donolo.co.il/"
+        "website": "https://donolo.co.il/",
+        "phone": "03-5792552"
       },
       "features": [],
-      "description": "אולם בבני ברק.",
+      "description": "אולמי אירועים בבני ברק בכשרות מהודרת.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13265255757",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://donolo.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [],
+      "kashrut_cert": "הרב לנדא"
     },
     {
       "first_seen": "2026-12-01",
@@ -7842,7 +7895,8 @@
       "lng": 34.837998,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://www.gafna.net/"
+        "website": "https://www.gafna.net/",
+        "phone": "0543334439"
       },
       "features": [],
       "description": "אולם בבני ברק.",
@@ -7899,16 +7953,24 @@
       "lng": 34.826144,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://www.dmall-events.co.il/2019/01/21/%D7%94%D7%93%D7%A8-%D7%93%D7%99%D7%9E%D7%95%D7%9C/"
+        "website": "https://www.dmall-events.co.il/2019/01/21/%D7%94%D7%93%D7%A8-%D7%93%D7%99%D7%9E%D7%95%D7%9C/",
+        "facebook": "https://www.facebook.com/%D7%93%D7%99%D7%9E%D7%95%D7%9C-%D7%A4%D7%9C%D7%98%D7%99%D7%A0%D7%95%D7%9D-Dmall-platinum-502198116795489/",
+        "phone": "03-575-9512",
+        "email": "esti@dmallp.co.il"
       },
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים ברמת גן, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 800 אורחים.",
+      "description": "אולם וגן אירועים ברמת גן, כשר למהדרין, שעבר שיפוץ מקיף.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491701144179605C4B/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.dmall-events.co.il/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -7924,7 +7986,8 @@
           ],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "בד\"צ קהילות"
     },
     {
       "first_seen": "2026-12-01",
@@ -8022,19 +8085,38 @@
       "lng": 34.81096,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.rokach-events.co.il/"
+        "website": "https://www.rokach-events.co.il/",
+        "phone": "03-7449000"
       },
-      "features": [],
-      "description": "אולם בתל אביב-יפו.",
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "מתחם אירועים בגני התערוכה בתל אביב, ל-250 עד 600 אורחים, עם חניה חופשית לאורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/1168361544",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://rokach-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 250,
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8086,18 +8168,26 @@
       "kashrut": "unknown",
       "contact": {
         "phone": "+972 3 6996404",
-        "website": "https://www.riverside.co.il/english/"
+        "website": "https://www.riverside.co.il/english/",
+        "email": "info@riverside.co.il"
       },
-      "features": [],
-      "description": "אולם בתל־אביב–יפו.",
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם אירועים בכניסה לתל אביב בעיצוב טבעי וירוק, עם מרפסת וחניון צמוד.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/1152246289",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.riverside.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     }
   ]
