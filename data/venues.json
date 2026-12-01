@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:24:48.287Z",
+  "updated": "2026-12-01T16:03:02.873Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -2264,15 +2264,21 @@
       "lng": 35.128807,
       "kashrut": "unknown",
       "contact": {
-        "phone": "+972 72 334 0356",
-        "website": "https://www.shmurata.co.il/"
+        "phone": "04-875-0442",
+        "website": "https://www.shmurata.co.il/",
+        "facebook": "https://www.facebook.com/shmurata.afek/"
       },
       "features": [],
-      "description": "אולם במועצה אזורית מטה אשר.",
+      "description": "גן אירועים בטבע על שטח של כ-5 דונם.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/1456277316",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.shmurata.co.il/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -3238,19 +3244,40 @@
       "lng": 35.07487,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://kedma-garden.com/"
+        "website": "https://kedma-garden.com/",
+        "phone": "02-570-0171",
+        "email": "info@kedma-garden.com",
+        "facebook": "https://www.facebook.com/kedmagardenevent",
+        "instagram": "https://www.instagram.com/kedmagarden/"
       },
-      "features": [],
-      "description": "אולם במועצה אזורית מטה יהודה.",
+      "features": [
+        "parking"
+      ],
+      "description": "גן ואולם אירועים בהרי ירושלים עם נוף למישור החוף, עד 900 אורחים באירוע פרטי ועד 1,500 בקוקטייל. יש חניון של כ-700 מקומות בשני מפלסים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/6620918985",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://kedma-garden.com/about/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "גן ואולם קדמא",
+          "kind": "mixed",
+          "capacity_max": 900,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_notes": "באתר מוצגת תעודת כשרות (סוג ההשגחה לא צוין)"
     },
     {
       "first_seen": "2026-12-01",
@@ -3336,7 +3363,9 @@
       "kashrut": "unknown",
       "contact": {
         "phone": "+972 2-625-0749",
-        "website": "https://www.pavilionjerusalem.com/"
+        "website": "https://www.pavilionjerusalem.com/",
+        "email": "info@pavilionjerusalem.com",
+        "facebook": "https://www.facebook.com/pavilionjerusalem/"
       },
       "features": [],
       "description": "אולם בירושלים.",
@@ -3344,6 +3373,11 @@
         {
           "url": "https://www.openstreetmap.org/node/9726126698",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.pavilionjerusalem.com/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -3721,21 +3755,39 @@
       "region": "north",
       "lat": 32.613853,
       "lng": 35.300761,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
-        "website": "https://events-story.co.il/"
+        "website": "https://events-story.co.il/",
+        "email": "Barbor1010@gmail.com",
+        "facebook": "https://www.facebook.com/StoryAfula/",
+        "instagram": "https://www.instagram.com/storyafula/"
       },
       "features": [],
-      "description": "אולם בעפולה.",
+      "description": "אולם קטן בעפולה לאירועים של עד 150 איש, עם מטבח חוץ כשר.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13904473132",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://events-story.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "אולם סטורי",
+          "kind": "indoor",
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "כשר מטעם הרבנות המקומית"
     },
     {
       "first_seen": "2026-12-01",
@@ -3931,19 +3983,52 @@
       "lng": 34.89233,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.ulamey-sharon.co.il/"
+        "website": "https://www.ulamey-sharon.co.il/",
+        "phone": "077-2313198",
+        "facebook": "https://www.facebook.com/ulamey.hasharon/"
       },
       "features": [],
-      "description": "אולם בכפר סבא.",
+      "description": "מרכז אירועים בכניסה לכפר סבא, ליד צומת רעננה, עם שלושה אולמות בגדלים שונים עד 700 מוזמנים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/296408149",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.ulamey-sharon.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall-200",
+          "name": "אולם עד 200 איש",
+          "kind": "indoor",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-400",
+          "name": "אולם עד 400 איש",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-700",
+          "name": "אולם עד 700 איש",
+          "kind": "indoor",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_notes": "לפי האתר התפריט כשר, עם אפשרות למהדרין ולגלאט"
     },
     {
       "first_seen": "2026-12-01",
@@ -4051,7 +4136,7 @@
     {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
-      "status": "active",
+      "status": "uncertain",
       "id": "bvgy-klab-hrtzlyh-b",
       "name": "בוגי קלאב",
       "type": "hall",
@@ -4071,6 +4156,11 @@
         {
           "url": "https://www.openstreetmap.org/node/1829577151",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.boogy.co.il/",
+          "name": "הדומיין משמש כיום פורטל בת מצווה ולא את המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -4301,20 +4391,38 @@
       "lng": 34.903773,
       "kashrut": "unknown",
       "contact": {
-        "phone": "077-5180075",
-        "website": "https://louie-pardesia.co.il/"
+        "phone": "052-9708500",
+        "website": "https://louie-pardesia.co.il/",
+        "email": "eventlouie@gmail.com"
       },
-      "features": [],
-      "description": "אולם בפרדסיה.",
+      "features": [
+        "parking"
+      ],
+      "description": "אולם בוטיק קטן בפרדסיה עם חצר, לאירועים של עד 160 איש, וחניה חופשית.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13114696906",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://louie-pardesia.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "חצר ואולם",
+          "kind": "mixed",
+          "capacity_max": 160,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_notes": "לפי האתר מטבח שף כשר"
     },
     {
       "first_seen": "2026-12-01",
@@ -4330,7 +4438,11 @@
       "lng": 34.906244,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://luca.co.il/"
+        "website": "https://luca.co.il/",
+        "phone": "09-8949095",
+        "email": "info@luca.co.il",
+        "facebook": "https://www.facebook.com/l.luca.events",
+        "instagram": "https://www.instagram.com/luca_events/"
       },
       "features": [],
       "description": "אולם במשמר השרון.",
@@ -4343,6 +4455,11 @@
         {
           "url": "https://www.openstreetmap.org/way/149182050",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://luca.co.il/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -4406,7 +4523,7 @@
       "id": "arvgvt-bshm-chdrh",
       "name": "ערוגות בשם",
       "type": "hall",
-      "address": "כביש חיפה רעננה",
+      "address": "כביש 4, בכניסה לפארק השרון",
       "city": "חדרה",
       "region": "sharon",
       "lat": 32.414552,
@@ -4414,14 +4531,21 @@
       "kashrut": "unknown",
       "contact": {
         "phone": "+972 1700509599",
-        "website": "https://www.arugotbosem.co.il/"
+        "website": "https://www.arugotbosem.co.il/",
+        "facebook": "https://www.facebook.com/arugotbosem1/",
+        "instagram": "https://www.instagram.com/arugothabosem/"
       },
       "features": [],
-      "description": "אולם בחדרה.",
+      "description": "גן אירועים בצפון עמק חפר, ליד הכניסה לפארק השרון, שנפתח במאי 2010.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/8830264996",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.arugotbosem.co.il/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -4467,10 +4591,13 @@
       "lng": 34.906043,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://sharonit.co.il/"
+        "website": "https://sharonit.co.il/",
+        "phone": "09-8949095",
+        "facebook": "https://www.facebook.com/sharonit.events",
+        "instagram": "https://www.instagram.com/sharonit_events/"
       },
       "features": [],
-      "description": "אולם במשמר השרון.",
+      "description": "גן אירועים בטבע בקיבוץ משמר השרון.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9199484737",
@@ -4481,10 +4608,16 @@
           "url": "https://www.openstreetmap.org/way/283000903",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://sharonit.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
       "confidence": "low",
-      "spaces": []
+      "spaces": [],
+      "address": "קיבוץ משמר השרון, עמק חפר"
     },
     {
       "first_seen": "2026-12-01",
@@ -5139,7 +5272,9 @@
       "lng": 34.804577,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.hagiva-event.co.il/"
+        "website": "https://www.hagiva-event.co.il/",
+        "facebook": "https://www.facebook.com/hagivaevent/",
+        "instagram": "https://instagram.com/hagiva_events"
       },
       "features": [],
       "description": "אולם במועצה אזורית ברנר.",
@@ -5147,6 +5282,11 @@
         {
           "url": "https://www.openstreetmap.org/node/12128510671",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.hagiva-event.co.il/",
+          "name": "אתר המקום",
           "accessed": "2026-12-01"
         }
       ],
