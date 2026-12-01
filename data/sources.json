@@ -1,0 +1,9 @@
+{
+  "note": "Sources the nightly scan may read. Facts only (names, addresses, numbers, kashrut, features). Never copy descriptions, photos or reviews. Respect robots.txt and per-night limits.",
+  "sources": [
+    { "id": "osm", "name": "OpenStreetMap", "kind": "discovery", "script": "npm run discover:osm", "frequency": "weekly" },
+    { "id": "b144", "name": "b144", "kind": "discovery+facts", "script": "npm run discover:b144", "per_night_cities": 6, "robots": "city listing pages allowed" },
+    { "id": "venue-sites", "name": "Venue websites", "kind": "facts", "per_night_venues": 25, "note": "Preferred source for capacity, halls, kashrut certificate, policies and prices." },
+    { "id": "google-places", "name": "Google Places", "kind": "discovery", "script": "npm run discover:google", "enabled": false, "note": "Needs an API key saved as a network secret for places.googleapis.com." }
+  ]
+}

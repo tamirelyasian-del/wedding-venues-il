@@ -1,0 +1,7 @@
+{
+  "note": "Rotation state for the nightly scan. cursor = next index into the flattened (region, city) list in COVERAGE_ORDER.",
+  "cursor": 0,
+  "cities_per_night": 6,
+  "last_run": null,
+  "history": []
+}

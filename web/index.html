@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>אולמות על המפה</title>
+  <meta name="description" content="מאגר פתוח של אולמות, גני אירועים ומקומות לחתונה בישראל: מפה, סינון לפי קיבולת וכשרות, ומחשבון עלות כוללת.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='12' cy='18' r='8' fill='none' stroke='%23b4536b' stroke-width='3'/><circle cx='20' cy='14' r='8' fill='none' stroke='%23c9a24a' stroke-width='3'/></svg>">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>אולמות על המפה</h1>
+      <span class="updated" id="updated"></span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-view="explore" aria-selected="true">חיפוש</button>
+      <button role="tab" data-view="compare">השוואה <span class="count" id="compare-count">0</span></button>
+      <button role="tab" data-view="mine">שלי</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-explore" class="view explore">
+      <aside class="panel" id="panel">
+        <form id="event" class="event" autocomplete="off">
+          <label>אורחים <input type="number" name="guests" min="10" max="3000" step="10" inputmode="numeric" placeholder="250"></label>
+          <label>יום <select name="day"></select></label>
+          <label>עונה <select name="season"></select></label>
+        </form>
+
+        <form id="filters" class="filters" autocomplete="off">
+          <input type="search" name="q" placeholder="חיפוש לפי שם, עיר..." aria-label="חיפוש">
+          <details>
+            <summary>סינון <span id="active-count" class="count"></span></summary>
+            <fieldset><legend>אזור</legend><div class="chips" id="f-regions"></div></fieldset>
+            <fieldset><legend>סוג מקום</legend><div class="chips" id="f-types"></div></fieldset>
+            <div class="row">
+              <label>כשרות לפחות <select name="kashrutMin" id="f-kashrut"></select></label>
+              <label>עד ₪ למנה <input type="number" name="maxPerGuest" min="0" step="10" inputmode="numeric"></label>
+              <label>תקציב כולל ₪ <input type="number" name="budget" min="0" step="1000" inputmode="numeric"></label>
+            </div>
+            <fieldset><legend>שירותים</legend><div class="chips" id="f-features"></div></fieldset>
+            <label class="inline"><input type="checkbox" name="onlyPriced"> רק מקומות עם מידע על מחיר</label>
+            <label class="inline"><input type="checkbox" name="onlyKnownCapacity"> רק מקומות שהקיבולת שלהם ידועה</label>
+            <button type="button" id="reset" class="link">ניקוי סינון</button>
+          </details>
+        </form>
+
+        <div class="list-head">
+          <span id="result-count"></span>
+          <label>מיון
+            <select id="sort">
+              <option value="score">התאמה אישית</option>
+              <option value="price">מחיר משוער</option>
+              <option value="capacity">קיבולת</option>
+              <option value="name">שם</option>
+            </select>
+          </label>
+          <button type="button" id="share" class="link">העתקת קישור</button>
+        </div>
+        <ol id="list" class="list"></ol>
+      </aside>
+      <div id="map" class="map" aria-label="מפת המקומות"></div>
+      <button type="button" id="toggle-map" class="toggle-map">מפה</button>
+    </section>
+
+    <section id="view-compare" class="view" hidden></section>
+    <section id="view-mine" class="view" hidden></section>
+  </main>
+
+  <dialog id="venue-dialog" class="venue-dialog"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
