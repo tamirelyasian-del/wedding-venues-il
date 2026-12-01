@@ -5,6 +5,8 @@ Work in this repository on branch `main`. Finish within one session; a partial n
 
 ## 0. Setup
 ```bash
+git config user.name "tamirelyasian-del"
+git config user.email "283930538+tamirelyasian-del@users.noreply.github.com"   # never a personal email
 npm ci
 npm test && npm run validate      # must pass before you change anything
 ```
