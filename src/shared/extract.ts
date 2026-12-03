@@ -105,3 +105,14 @@ export function makeId(...parts: string[]): string {
     .replace(/-+$/g, '');
   return s || 'venue';
 }
+
+/** Link hosts we never store: redirectors / spam domains seen in index listings. */
+const BLOCKED_HOST = /(^|\.)(zeazo\.cn|bit\.ly|tinyurl\.com|t\.co|goo\.gl)$|\.(cn|ru|tk|top|xyz|click|buzz)$/i;
+
+export function isSuspiciousUrl(u: string): boolean {
+  try {
+    return BLOCKED_HOST.test(new URL(u).hostname);
+  } catch {
+    return true;
+  }
+}

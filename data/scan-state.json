@@ -1,8 +1,9 @@
 {
-  "note": "Rotation state for the nightly scan. cursor = next index into the flattened (region, city) list in COVERAGE_ORDER.",
+  "note": "Nightly-scan state. b144_cursor = next index into the (region, city) rotation in scripts/regions.ts; cursor is the same for Google Places (disabled). attempts = last try per venue for each enrichment step.",
   "cursor": 0,
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 6
+  "b144_cursor": 38,
+  "attempts": {}
 }

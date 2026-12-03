@@ -6,7 +6,8 @@
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, fetchText, loadDb, sleep, today, writeJson } from './lib';
-import { extractCapacities } from '../src/shared/extract';
+import { loadState, markAttempts, saveState, triedRecently } from './state';
+import { extractCapacities, isSuspiciousUrl } from '../src/shared/extract';
 import { KASHRUT_RANK } from '../src/shared/labels';
 import type { Kashrut, Space, Venue, VenueFeature } from '../src/shared/types';
 
@@ -42,7 +43,7 @@ function url(u?: string): string | undefined {
   try {
     const x = new URL(/^https?:\/\//i.test(u.trim()) ? u.trim() : `https://${u.trim()}`);
     decodeURI(x.href);
-    return x.hostname.includes('.') ? x.href : undefined;
+    return x.hostname.includes('.') && !isSuspiciousUrl(x.href) ? x.href : undefined;
   } catch {
     return undefined;
   }
@@ -96,14 +97,12 @@ async function main() {
   const args = process.argv.slice(2);
   const n = Number(args[args.indexOf('--n') + 1] || 40);
   const db = loadDb();
+  const state = loadState();
   const todo = db.venues
     .map((v) => ({ v, card: v.sources.find((s) => /b144\.co\.il\/b144_sip\//.test(s.url))?.url }))
     .filter((x): x is { v: Venue; card: string } => !!x.card && x.v.status !== 'closed')
-    .filter(({ v, card }) => {
-      const read = v.sources.find((s) => s.url === card)?.accessed ?? '';
-      const missing = !v.spaces.length || v.kashrut === 'unknown' || !v.contact.website || !v.contact.phone;
-      return missing && read <= today(); // cards are cheap; re-read when something is still missing
-    })
+    // Re-read a card only when facts are still missing and it was not read in the last 30 days.
+    .filter(({ v }) => (!v.spaces.length || v.kashrut === 'unknown' || !v.contact.website || !v.contact.phone) && !triedRecently(state, 'card', v.id, 30))
     .slice(0, n);
 
   const out: Partial<Venue>[] = [];
@@ -116,6 +115,8 @@ async function main() {
     }
     await sleep(1500);
   }
+  markAttempts(state, 'card', todo.map(({ v }) => v.id));
+  saveState(state);
   mkdirSync(join(ROOT, 'work'), { recursive: true });
   const file = join(ROOT, 'work', `b144-cards-${today()}.json`);
   writeJson(file, out);

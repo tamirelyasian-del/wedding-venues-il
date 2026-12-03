@@ -41,35 +41,69 @@ function mergeSpaces(old: Space[], inc: Space[], locked: string[]): Space[] {
   return out;
 }
 
+const CONF_RANK = { low: 0, medium: 1, high: 2 } as const;
+/** Values that carry no information and must never replace a known value. */
+const isEmpty = (v: unknown) =>
+  v === undefined || v === null || v === '' || v === 'unknown' || (Array.isArray(v) && v.length === 0);
+
+/**
+ * Merges an incoming (partial) record into an existing venue.
+ * - Fields listed in `locked` (manual corrections) are never touched.
+ * - Empty / "unknown" values never replace known ones.
+ * - Incoming data that is LESS reliable than the stored record (e.g. an index-site rediscovery of a
+ *   venue verified on its own site) only fills gaps: it adds sources, missing fields, missing contact
+ *   details and halls when none are known, but never overwrites, never lowers confidence, and does not
+ *   move `last_verified`.
+ */
 export function mergeVenue(old: Venue, inc: Incoming): Venue {
   const locked = old.locked ?? [];
   const out: Venue = structuredClone(old);
   const rec = out as unknown as Record<string, unknown>;
+  const incConf = inc.confidence ?? 'low';
+  const fillOnly = CONF_RANK[incConf] < CONF_RANK[old.confidence];
+
   for (const [k, val] of Object.entries(inc)) {
-    if (val === undefined || k === 'id' || k === 'first_seen' || k === 'locked') continue;
+    if (isEmpty(val) || k === 'id' || k === 'first_seen' || k === 'locked' || k === 'last_verified') continue;
     if (isLocked(locked, k)) continue;
+    if (k === 'confidence') {
+      if (CONF_RANK[val as Venue['confidence']] > CONF_RANK[out.confidence]) out.confidence = val as Venue['confidence'];
+      continue;
+    }
+    if (k === 'sources') {
+      const urls = new Set(out.sources.map((s) => s.url));
+      for (const s of val as Venue['sources']) if (!urls.has(s.url)) out.sources.push(s);
+      continue;
+    }
+    if (k === 'features') {
+      out.features = [...new Set([...out.features, ...(val as Venue['features'])])];
+      continue;
+    }
     if (k === 'spaces') {
       const incSpaces = val as Space[];
+      if (fillOnly) {
+        if (!out.spaces.length) out.spaces = incSpaces;
+        continue;
+      }
       // A high-confidence read of the venue's own site describes all its halls: drop guesses from index
       // sites that it does not mention (unless corrected by hand).
-      const base = inc.confidence === 'high' && incSpaces.length
+      const base = incConf === 'high'
         ? out.spaces.filter((s) => incSpaces.some((x) => x.id === s.id) || isLocked(locked, `spaces.${s.id}`))
         : out.spaces;
       out.spaces = mergeSpaces(base, incSpaces, locked);
+      continue;
     }
-    else if (k === 'sources') {
-      const urls = new Set(out.sources.map((s) => s.url));
-      for (const s of val as Venue['sources']) if (!urls.has(s.url)) out.sources.push(s);
-    } else if (k === 'features') {
-      out.features = [...new Set([...out.features, ...(val as Venue['features'])])];
-    } else if (isObj(val) && isObj(rec[k])) {
+    if (isObj(val)) {
+      if (!isObj(rec[k])) { if (!fillOnly || isEmpty(rec[k])) rec[k] = val; continue; }
       const target = rec[k] as Record<string, unknown>;
       for (const [sk, sv] of Object.entries(val)) {
-        if (sv !== undefined && !isLocked(locked, `${k}.${sk}`)) target[sk] = sv;
+        if (isEmpty(sv) || isLocked(locked, `${k}.${sk}`)) continue;
+        if (!fillOnly || isEmpty(target[sk])) target[sk] = sv;
       }
-    } else rec[k] = val;
+      continue;
+    }
+    if (!fillOnly || isEmpty(rec[k])) rec[k] = val;
   }
-  out.last_verified = inc.last_verified ?? today();
+  if (!fillOnly) out.last_verified = inc.last_verified ?? today();
   return out;
 }
 

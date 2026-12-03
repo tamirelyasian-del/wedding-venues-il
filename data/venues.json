@@ -266,7 +266,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-bt-kvl-bt-ym",
       "name": "אולמי בת קול",
@@ -1076,7 +1076,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
       "name": "המרפסת אירועים אור יהודה",
@@ -1234,17 +1234,17 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "vytraz-mrkz-ayrvaym-ns-tzyvnh",
       "name": "ויטראז' מרכז אירועים",
       "type": "hall",
-      "address": "נס ציונה",
+      "address": "האירוסים 32",
       "city": "נס ציונה",
       "region": "center",
       "lat": 31.930415,
       "lng": 34.79777,
-      "kashrut": "rabbanut",
+      "kashrut": "mehadrin",
       "contact": {
         "website": "https://www.vitrage.co.il/",
         "phone": "08-9402020",
@@ -1255,7 +1255,7 @@
         "accessible",
         "parking"
       ],
-      "description": "אולם בנס ציונה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "מרכז אירועים כשר למהדרין בנס ציונה. אולם גדול של 100 עד 1000 אורחים שאפשר לחלק במחיצות, מרפסת גן וחניה חינם.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D174472655F49/",
@@ -1268,7 +1268,7 @@
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
@@ -1417,7 +1417,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "mvnstvn-avlmvt-ayrvaym-rashvn-ltzyvn",
       "name": "מונסטון אולמות אירועים",
@@ -1544,7 +1544,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "myla-ayrvaym-ns-tzyvnh",
       "name": "מילא אירועים",
@@ -1712,7 +1712,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "praysv-ayrvaym-rashvn-ltzyvn",
       "name": "פראיסו אירועים",
@@ -1802,7 +1802,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -2063,7 +2063,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -5016,7 +5016,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-lvk-ayrvay-bvtyk-rchvbvt",
       "name": "אולמי לוק אירועי בוטיק",
@@ -5028,7 +5028,6 @@
       "lng": 34.806812,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://zeazo.cn/geewq0frN/mbZansmjrvvL6SQmeBlq9fa707",
         "facebook": "https://www.facebook.com/profile.php?id=100009898092172",
         "phone": "0508558336"
       },
@@ -5088,7 +5087,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-rose-rchvbvt",
       "name": "אולמי ROSE",
@@ -5443,7 +5442,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "vygv-ayrvaym-kryt-akrvn",
       "name": "ויגו אירועים",
@@ -5455,7 +5454,7 @@
       "lng": 34.814685,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8165487",
+        "phone": "077-804-0063",
         "website": "https://vigo-events.co.il/",
         "instagram": "https://www.instagram.com/vigo.events/",
         "email": "office@vigo-events.co.il"
@@ -5464,7 +5463,7 @@
         "accessible",
         "parking"
       ],
-      "description": "אולם בקרית עקרון. לפי האינדקס: עד 320, עד 350 אורחים.",
+      "description": "שני אולמות של עד 350 אורחים כל אחד, עם חניון צמוד. האתר מפרסם חתונה החל מ-220 ₪ לאורח.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D174175635B40/",
@@ -5477,7 +5476,7 @@
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "hall-1",
@@ -5518,22 +5517,6 @@
               "confidence": "low"
             }
           ]
-        },
-        {
-          "id": "space-1",
-          "name": "אולם 1",
-          "kind": "indoor",
-          "capacity_max": 320,
-          "features": [],
-          "pricing": []
-        },
-        {
-          "id": "space-2",
-          "name": "אולם 2",
-          "kind": "indoor",
-          "capacity_max": 350,
-          "features": [],
-          "pricing": []
         }
       ]
     },
@@ -6807,7 +6790,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "dvryh-mtchm-ayrvaym-shdh-yvab",
       "name": "דוריה מתחם אירועים",
@@ -6827,7 +6810,7 @@
         "accessible",
         "bridal_room"
       ],
-      "description": "גן אירועים בשדה יואב, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "מתחם אירועים בשדה יואב עם כמה חללים מקורים, ממוזגים ומחוממים: עד 550, 850 ו-1000 אורחים בהושבה מלאה. יש סוויטת כלה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0C164475655840/",
@@ -6840,7 +6823,7 @@
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "hall-1",
@@ -8203,7 +8186,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "dymvl-pltynvm-hdr-dymvl-rmt-gn",
       "name": "דימול פלטינום - הדר דימול",
@@ -8223,7 +8206,7 @@
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים ברמת גן, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 800 אורחים.",
+      "description": "אולם וגן אירועים ברמת גן, כשר למהדרין, שעבר שיפוץ מקיף.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491701144179605C4B/",
@@ -8382,7 +8365,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",

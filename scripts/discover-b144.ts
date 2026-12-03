@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { DATA, ROOT, fetchText, readJson, sleep, today, writeJson } from './lib';
 import { COVERAGE_ORDER, REGION_CITIES, nearestCity, type City } from './regions';
 import {
-  cleanName, coreName, extractCapacities, guessType, isLegalEntityName, makeId,
+  cleanName, coreName, extractCapacities, guessType, isLegalEntityName, isSuspiciousUrl, makeId,
 } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import type { Kashrut, Region, Space, Venue } from '../src/shared/types';
@@ -59,7 +59,7 @@ function normalizeUrl(u?: string): string | undefined {
   try {
     const url = new URL(/^https?:\/\//i.test(s) ? s : `https://${s}`);
     decodeURI(url.href); // rejects truncated percent-encoding
-    return url.hostname.includes('.') ? url.href : undefined;
+    return url.hostname.includes('.') && !isSuspiciousUrl(url.href) ? url.href : undefined;
   } catch {
     return undefined;
   }
