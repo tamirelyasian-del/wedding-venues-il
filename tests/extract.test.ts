@@ -23,3 +23,14 @@ describe('extract', () => {
     expect(coreName('אולמי ויטראז\'')).toBe(coreName('ויטראז\' מרכז אירועים'));
   });
 });
+
+describe('link classification', () => {
+  it('separates directory pages and suspicious links from own sites', async () => {
+    const { isDirectoryUrl, isSuspiciousUrl } = await import('../src/shared/extract');
+    expect(isDirectoryUrl('https://www.barbatmitzva.co.il/places/x')).toBe(true);
+    expect(isDirectoryUrl('https://www.facebook.com/venue')).toBe(true);
+    expect(isDirectoryUrl('https://www.vitrage.co.il/')).toBe(false);
+    expect(isSuspiciousUrl('https://zeazo.cn/abc')).toBe(true);
+    expect(isSuspiciousUrl('https://troya-garden.co.il/')).toBe(false);
+  });
+});

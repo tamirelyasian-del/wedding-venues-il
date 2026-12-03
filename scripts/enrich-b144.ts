@@ -7,7 +7,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, fetchText, loadDb, sleep, today, writeJson } from './lib';
 import { loadState, markAttempts, saveState, triedRecently } from './state';
-import { extractCapacities, isSuspiciousUrl } from '../src/shared/extract';
+import { extractCapacities, isDirectoryUrl, isSuspiciousUrl } from '../src/shared/extract';
 import { KASHRUT_RANK } from '../src/shared/labels';
 import type { Kashrut, Space, Venue, VenueFeature } from '../src/shared/types';
 
@@ -64,7 +64,7 @@ function toIncoming(v: Venue, card: Card, cardUrl: string): Partial<Venue> {
 
   const contact: Venue['contact'] = {};
   const site = url(card.WebSite);
-  if (site && !v.contact.website) contact.website = site;
+  if (site && !isDirectoryUrl(site) && !v.contact.website) contact.website = site;
   const fb = url(card.FAddress);
   if (fb && /facebook\.com/.test(fb) && !v.contact.facebook) contact.facebook = fb;
   const ig = url(card.InstagramAddress);

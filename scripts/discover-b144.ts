@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { DATA, ROOT, fetchText, readJson, sleep, today, writeJson } from './lib';
 import { COVERAGE_ORDER, REGION_CITIES, nearestCity, type City } from './regions';
 import {
-  cleanName, coreName, extractCapacities, guessType, isLegalEntityName, isSuspiciousUrl, makeId,
+  cleanName, coreName, extractCapacities, guessType, isDirectoryUrl, isLegalEntityName, isSuspiciousUrl, makeId,
 } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import type { Kashrut, Region, Space, Venue } from '../src/shared/types';
@@ -65,6 +65,12 @@ function normalizeUrl(u?: string): string | undefined {
   }
 }
 
+/** The venue's own site only: directory pages (other index sites) are not stored as websites. */
+function ownSite(u?: string): string | undefined {
+  const x = normalizeUrl(u);
+  return x && !isDirectoryUrl(x) ? x : undefined;
+}
+
 function toVenue(item: B144Item, facets: Set<Facet>, cities: City[], fallbackRegion: Region, source: string): Partial<Venue> | null {
   const rawName = item.Name?.trim();
   if (!rawName) return null;
@@ -100,7 +106,7 @@ function toVenue(item: B144Item, facets: Set<Facet>, cities: City[], fallbackReg
     ? ` לפי האינדקס: ${caps.map((c) => (c.min ? `${c.min}–${c.max}` : `עד ${c.max}`)).join(', ')} אורחים.`
     : '';
   const phone = item.Phone && !item.Phone.startsWith('...') ? item.Phone.trim() : undefined;
-  const website = normalizeUrl(item.Web);
+  const website = ownSite(item.Web);
   const instagram = item.InstagramAddress
     ? normalizeUrl(item.InstagramAddress.includes('instagram.com') ? item.InstagramAddress : `instagram.com/${item.InstagramAddress.replace(/^@/, '')}`)
     : undefined;
