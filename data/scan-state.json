@@ -3,5 +3,6 @@
   "cursor": 0,
   "cities_per_night": 6,
   "last_run": null,
-  "history": []
+  "history": [],
+  "b144_cursor": 6
 }
