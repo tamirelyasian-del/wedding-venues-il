@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:01:31.387Z",
+  "updated": "2026-12-03T05:07:27.125Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -3278,7 +3278,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "armvnvt-avr-yrvshlym",
       "name": "ארמונות אור",
@@ -3501,7 +3501,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "rb-tvbk-avlm-ayrvaym-yrvshlym",
       "name": "רב טובך - אולם אירועים",
@@ -5480,7 +5480,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "status": "active",
       "id": "hgbah-mvatzh-azvryt-brnr",
       "name": "הגבעה",
@@ -5492,8 +5492,8 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://www.hagiva-event.co.il/",
-        "facebook": "https://www.facebook.com/hagivaevent/",
-        "instagram": "https://instagram.com/hagiva_events"
+        "instagram": "https://instagram.com/hagiva_events",
+        "facebook": "https://www.facebook.com/hagivaevent/"
       },
       "features": [],
       "description": "אולם במועצה אזורית ברנר.",
@@ -5506,10 +5506,10 @@
         {
           "url": "https://www.hagiva-event.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-03"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -6721,7 +6721,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "galry-35-ayrvay-bvtyk-ashdvd",
       "name": "גאלרי 35 אירועי בוטיק",
@@ -6835,20 +6835,26 @@
       "contact": {
         "phone": "076-8605424",
         "website": "http://www.ganhapekan.co.il/",
-        "facebook": "https://www.facebook.com/Ganhapekan1/"
+        "facebook": "https://www.facebook.com/Ganhapekan1/",
+        "email": "mottisheri@walla.com"
       },
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים בנתיבות, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "מתחם ברחוב הארזים בנתיבות שפועל גם כחברת קייטרינג בשרי כשר לאירועים ומוכר אוכל מוכן במקום.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4E120C154475615F4D/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.ganhapekan.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-03"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -7241,7 +7247,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -7284,7 +7290,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "status": "active",
       "id": "mkvm-bym-ashklvn",
       "name": "מקום בים",
@@ -7296,7 +7302,9 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://makombayam.com/",
-        "phone": "077-9967100"
+        "phone": "077-9967100",
+        "instagram": "https://www.instagram.com/makombayam/",
+        "facebook": "https://www.facebook.com/makombayam/"
       },
       "features": [],
       "description": "גן אירועים על חוף הים באשקלון.",
@@ -7312,7 +7320,7 @@
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": []
     },
     {

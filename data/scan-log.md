@@ -22,6 +22,12 @@
 - b144 rotation moved to the Sharon (center / south / shfela were fully scanned on 12-01).
 - Suspicious link domains (redirectors such as zeazo.cn) are now rejected; one removed.
 
+## 2026-12-03 (second run: step 2 only, with the fixed next-batch)
+- Site queue (20, marked): 3 directory pages that were stored as "websites" were skipped (barbatmitzva.co.il, smahot.co.il, rol.co.il). 14 sites were unreachable, including 1 bot filter (mamila.co.il answers 502 to the scanner's own user agent; not worked around). 3 read: מקום בים (Instagram/Facebook), גן הפקאן (email; the site mainly describes a kosher catering business), הגבעה (Instagram/Facebook). Capacity figures on makombayam.com come from generic blog text, not clearly this venue's own, so they were not recorded.
+- Search queue (10, marked): 2 skipped because their names are generic ("אולם אירועים" in Lod, "אולם שמחות" in Mateh Binyamin). For the other 8, the searches found only directories and no official site, so nothing was written.
+- Enriched: 3. New: 0.
+- Code to fix: the site queue still includes venues whose `contact.website` is a directory page (barbatmitzva, smahot, rol.co.il). Suggest flagging these domains like other suspicious links, or moving them to the search queue. Also, 14 of 17 own sites were unreachable through the proxy (some return 403/502 to every client); expect low yield from the site queue.
+
 ## 2026-12-01 — own-site verification pass (41 sites)
 - Sites checked with `site-facts`: 41 (venues with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum, Riverside done earlier; Luk Rehovot skipped, its link goes to zeazo.cn).
 - Verified from own site with capacity (confidence high): Ulamey HaSharon (3 halls, 200/400/700), Kedma Neve Ilan (900), Louie Pardesia (160), Story Afula (150).
