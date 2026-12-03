@@ -27,3 +27,4 @@
 - Search queue (10, marked): 2 skipped because their names are generic ("אולם אירועים" in Lod, "אולם שמחות" in Mateh Binyamin). For the other 8, the searches found only directories and no official site, so nothing was written.
 - Enriched: 3. New: 0.
 - Code to fix: the site queue still includes venues whose `contact.website` is a directory page (barbatmitzva, smahot, rol.co.il). Suggest flagging these domains like other suspicious links, or moving them to the search queue. Also, 14 of 17 own sites were unreachable through the proxy (some return 403/502 to every client); expect low yield from the site queue.
+- Fixed after the second run: directory pages (barbatmitzva, smahot, rol, b144 mini-sites, Facebook/Instagram…) are no longer treated as a venue's website — 7 such links moved to sources / social fields, and those venues now go to the search queue.

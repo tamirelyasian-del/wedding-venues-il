@@ -420,9 +420,7 @@
       "lat": 31.92554,
       "lng": 34.871614,
       "kashrut": "unknown",
-      "contact": {
-        "website": "http://kalipso.b144websites.co.il/"
-      },
+      "contact": {},
       "features": [],
       "description": "אולם ברמלה.",
       "sources": [
@@ -435,6 +433,11 @@
           "url": "https://www.openstreetmap.org/way/359840003",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "http://kalipso.b144websites.co.il/",
+          "name": "kalipso.b144websites.co.il",
+          "accessed": "2026-12-03"
         }
       ],
       "confidence": "low",
@@ -1123,7 +1126,6 @@
       "lng": 34.73906,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.barbatmitzva.co.il/places-events-event-halls/the-balcony-bat-yam/",
         "facebook": "https://he-il.facebook.com/hamirpesetbatyam/"
       },
       "features": [],
@@ -1138,6 +1140,11 @@
           "url": "https://www.openstreetmap.org/node/1938812801",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.barbatmitzva.co.il/places-events-event-halls/the-balcony-bat-yam/",
+          "name": "www.barbatmitzva.co.il",
+          "accessed": "2026-12-03"
         }
       ],
       "confidence": "low",
@@ -1591,7 +1598,6 @@
       "lng": 34.896049,
       "kashrut": "unknown",
       "contact": {
-        "website": "http://www.rol.co.il/sites/kiufim/",
         "facebook": "https://www.facebook.com/kiufimcenter/"
       },
       "features": [],
@@ -1600,6 +1606,11 @@
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4D1D071B47/",
           "name": "b144",
+          "accessed": "2026-12-03"
+        },
+        {
+          "url": "http://www.rol.co.il/sites/kiufim/",
+          "name": "www.rol.co.il",
           "accessed": "2026-12-03"
         }
       ],
@@ -4046,7 +4057,7 @@
       "lng": 35.277536,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.facebook.com/PashaPalace1992/"
+        "facebook": "https://www.facebook.com/PashaPalace1992/"
       },
       "features": [],
       "description": "אולם בבענה.",
@@ -4798,15 +4809,18 @@
       "lat": 31.708966,
       "lng": 35.001107,
       "kashrut": "unknown",
-      "contact": {
-        "website": "https://event-venue-1079.business.site/?m=true"
-      },
+      "contact": {},
       "features": [],
       "description": "אולם בבית שמש.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4D150D1446/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://event-venue-1079.business.site/?m=true",
+          "name": "event-venue-1079.business.site",
           "accessed": "2026-12-01"
         }
       ],
@@ -6268,15 +6282,18 @@
       "lat": 31.665137,
       "lng": 34.584287,
       "kashrut": "unknown",
-      "contact": {
-        "website": "https://smahot.co.il/business/%D7%90%D7%95%D7%9C%D7%9D-%D7%9C%D7%A9%D7%9D/"
-      },
+      "contact": {},
       "features": [],
       "description": "אולם באשקלון.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A15051246/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://smahot.co.il/business/%D7%90%D7%95%D7%9C%D7%9D-%D7%9C%D7%A9%D7%9D/",
+          "name": "smahot.co.il",
           "accessed": "2026-12-01"
         }
       ],
@@ -6939,15 +6956,18 @@
       "lat": 31.241674,
       "lng": 34.799758,
       "kashrut": "unknown",
-      "contact": {
-        "website": "http://hinuma.index.co.il/"
-      },
+      "contact": {},
       "features": [],
       "description": "גן אירועים בבאר שבע.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4C17071247/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "http://hinuma.index.co.il/",
+          "name": "hinuma.index.co.il",
           "accessed": "2026-12-01"
         }
       ],

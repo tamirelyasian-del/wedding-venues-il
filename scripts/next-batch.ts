@@ -8,13 +8,13 @@
 import { loadDb, today } from './lib';
 import { COVERAGE_ORDER } from './regions';
 import { loadState, markAttempts, saveState, triedRecently, type ScanState } from './state';
+import { isDirectoryUrl } from '../src/shared/extract';
 import type { Venue } from '../src/shared/types';
 
 export type Mode = 'site' | 'search';
-const SOCIAL = /facebook\.com|instagram\.com|b144websites|index\.co\.il|business\.site|linktr\.ee/i;
 const RETRY_DAYS: Record<Mode, number> = { site: 14, search: 30 };
 
-export const hasOwnSite = (v: Venue): boolean => !!v.contact.website && !SOCIAL.test(v.contact.website);
+export const hasOwnSite = (v: Venue): boolean => !!v.contact.website && !isDirectoryUrl(v.contact.website);
 
 export function missingFacts(v: Venue): string[] {
   return [
