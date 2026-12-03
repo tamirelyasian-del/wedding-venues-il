@@ -4,6 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
+  "b144_cursor": 6,
   "unreachable_sites": {
     "avryanh-ayrva-mhagdvt-avr-yhvdh": {
       "url": "http://www.oryana.co.il/",
