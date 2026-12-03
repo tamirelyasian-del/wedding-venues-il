@@ -15,6 +15,13 @@
 - Own-site enrichment: 0. Only 2 of tonight's 25-venue batch have a website (westevents.co.il, alenby.co.il), and both were unreachable from the scanner, so they were skipped.
 - Code to fix (not changed tonight): `scripts/next-batch.ts` doesn't favour venues that have a website, and skipping a venue doesn't change its order. So the same 25 venues with no website (mostly OSM-only entries) will come back every night. Suggest ranking venues with `contact.website` first and moving venues tried without success to the back of the queue (e.g. record a `last_attempted` date in scan-state).
 
+## 2026-12-03 — fixes after the first nightly runs
+- Runs on 12-02 and 12-03 (00:18) could not reach the repository: the scheduled task started a fresh session with no repository attached. Fixed: the task now wakes a dedicated session that has the repository checked out.
+- The 12-03 test run merged b144 rediscoveries over 27 venues verified on their own sites (e.g. Vitrage lost "מהדרין" and "high" confidence; Vigo got duplicate halls). Fixed in `merge`: less reliable data only fills gaps and never lowers confidence; "unknown" never replaces a known value. The 27 venues were restored.
+- Batch selection fixed as suggested: `next-batch --mode site|search --mark` — venues with an own website first, attempts recorded in scan-state so failures rotate to the back; b144 cards are re-read at most every 30 days.
+- b144 rotation moved to the Sharon (center / south / shfela were fully scanned on 12-01).
+- Suspicious link domains (redirectors such as zeazo.cn) are now rejected; one removed.
+
 ## 2026-12-01 — own-site verification pass (41 sites)
 - Sites checked with `site-facts`: 41 (venues with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum, Riverside done earlier; Luk Rehovot skipped, its link goes to zeazo.cn).
 - Verified from own site with capacity (confidence high): Ulamey HaSharon (3 halls, 200/400/700), Kedma Neve Ilan (900), Louie Pardesia (160), Story Afula (150).

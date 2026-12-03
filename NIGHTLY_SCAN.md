@@ -26,18 +26,31 @@ npm run merge -- work/osm-$(date +%F).json
 If a site fails or blocks, skip it for tonight — never work around a block.
 Google Places (`npm run discover:google`) is disabled until an API key is configured.
 
-## 2. Enrich the next batch (the valuable part)
+## 2. Enrich the next batches (the valuable part)
+Two queues; `--mark` records tonight's attempt so venues that fail or yield nothing move to the back
+(site: retried after 14 days, search: after 30 days). Always pass `--mark`.
+
+**a. Venues with their own website (~20):**
 ```bash
-npm run next-batch -- --n 25
-```
-For each venue printed, read **its own website first**:
-```bash
-npm run site-facts -- <website>   # compact digest: capacity numbers, kashrut lines, phones, emails, social
+npm run next-batch -- --mode site --n 20 --mark
+npm run site-facts -- <website>   # for each: compact digest of capacity / kashrut lines, phones, emails, social
 ```
 (WebFetch may not reach small Israeli sites from the cloud sandbox; `site-facts` goes through the
 session proxy. Unreachable or blocking sites are skipped — never spoof a browser to get around a block.)
 Read the digest sentences carefully: blog-style pages often mention generic guest counts that are not
-the venue's own capacity — only record numbers that clearly describe this venue. Extract only facts and write them as partial venues into `work/enrich-YYYY-MM-DD.json`
+the venue's own capacity — only record numbers that clearly describe this venue.
+
+**b. Venues without a website (~10):**
+```bash
+npm run next-batch -- --mode search --n 10 --mark
+```
+For each, run one web search like `<name> <city> אולם אירועים` (or `גן אירועים`). Accept a result as the
+venue's official site only if the domain or page title clearly names this venue in this city; never an
+index, directory, social network or review site. When accepted, set `contact.website`, add the search
+result as a source, and read it with `npm run site-facts` in the same night. If nothing clear is found,
+write nothing for that venue.
+
+**Write the findings** as partial venues into `work/enrich-YYYY-MM-DD.json`
 (a JSON array; include `id`, `name`, `city`, and only the fields you actually found):
 
 - `spaces[]`: one entry per hall / garden with `id` (stable latin slug), `name`, `kind`
@@ -57,11 +70,14 @@ the venue's own capacity — only record numbers that clearly describe this venu
 Rules: facts only; no photos, reviews or copied paragraphs; at most ~60 page fetches per night;
 respect robots.txt; never fill a field by guessing — omit it instead.
 
+How merging protects data: records with lower confidence than what is stored only fill gaps (they never
+overwrite, never lower confidence); "unknown"/empty values never replace known ones; fields listed in a
+venue's `locked` array are never touched; suspicious link domains are rejected by `validate`.
+
 Then:
 ```bash
 npm run merge -- work/enrich-$(date +%F).json
 ```
-`merge` never overwrites fields listed in a venue's `locked` array (manual corrections).
 
 ## 3. Check and publish
 ```bash
@@ -71,6 +87,6 @@ Fix any validation error you introduced (usually a duplicate: merge the two reco
 delete the other). Then append a short entry to `data/scan-log.md`:
 `## YYYY-MM-DD` · new venues · enriched venues · problems.
 
-Commit only `data/` changes with message `nightly scan YYYY-MM-DD: +N new, M enriched` and push to
+Commit only `data/` changes (including `data/scan-state.json`, which holds the rotation and attempt history) with message `nightly scan YYYY-MM-DD: +N new, M enriched` and push to
 `main`. The GitHub Action rebuilds and redeploys the site. Do not change code in the nightly run; if
 code needs fixing, describe it in `data/scan-log.md` instead.

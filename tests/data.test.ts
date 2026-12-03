@@ -5,7 +5,7 @@ import { venue } from './fixtures';
 
 describe('merge', () => {
   it('respects locked fields', () => {
-    const old = venue({ locked: ['kashrut', 'spaces.main.capacity_max'] });
+    const old = venue({ confidence: 'low', locked: ['kashrut', 'spaces.main.capacity_max'] });
     const m = mergeVenue(old, {
       name: old.name, city: old.city, kashrut: 'none', address: 'רחוב חדש 1',
       spaces: [{ ...old.spaces[0], capacity_max: 999, features: ['pool'] }],
@@ -17,7 +17,7 @@ describe('merge', () => {
   });
 
   it('replaces an older price row and keeps sources unique', () => {
-    const old = venue();
+    const old = venue({ confidence: 'low' });
     const row = { ...old.spaces[0].pricing[0], price_per_guest: 320, date: '2026-12-01' };
     const m = mergeVenue(old, { name: old.name, city: old.city, spaces: [{ ...old.spaces[0], pricing: [row] }], sources: old.sources });
     expect(m.spaces[0].pricing.find((r) => r.day === 'weekday')!.price_per_guest).toBe(320);
@@ -25,7 +25,7 @@ describe('merge', () => {
   });
 
   it('a high-confidence read replaces guessed spaces', () => {
-    const old = venue();
+    const old = venue({ confidence: 'low' });
     const fresh = { ...old.spaces[0], id: 'hall-a', capacity_max: 300 };
     const m = mergeVenue(old, { name: old.name, city: old.city, confidence: 'high', spaces: [fresh] });
     expect(m.spaces.map((s) => s.id)).toEqual(['hall-a']);
@@ -55,5 +55,41 @@ describe('validation', () => {
   });
   it('the real database is valid', () => {
     expect(validateDb(loadDb())).toEqual([]);
+  });
+});
+
+describe('nightly batch selection', () => {
+  it('picks venues with a site for "site" mode and skips recent attempts', async () => {
+    const { selectBatch } = await import('../scripts/next-batch');
+    const a = venue({ id: 'a', confidence: 'low', contact: { website: 'https://a.co.il' } });
+    const b = venue({ id: 'b', confidence: 'low', contact: { website: 'https://facebook.com/b' } });
+    const c = venue({ id: 'c', confidence: 'low', contact: {} });
+    const state = { cursor: 0, cities_per_night: 6, last_run: null, history: [], attempts: { site: { a: '2026-12-01' } } };
+    expect(selectBatch([a, b, c], state, 'site', 10, '2026-12-03').map((v) => v.id)).toEqual([]);
+    expect(selectBatch([a, b, c], state, 'site', 10, '2026-12-20').map((v) => v.id)).toEqual(['a']);
+    expect(selectBatch([a, b, c], state, 'search', 10, '2026-12-03').map((v) => v.id).sort()).toEqual(['b', 'c']);
+  });
+});
+
+describe('merge never degrades verified data', () => {
+  it('a low-confidence rediscovery only fills gaps', () => {
+    const verified = venue({ confidence: 'high', kashrut: 'mehadrin', description: 'בניסוח שלנו', last_verified: '2026-12-01', contact: { website: 'https://a.co.il' } });
+    const m = mergeVenue(verified, {
+      name: verified.name, city: verified.city, confidence: 'low', kashrut: 'rabbanut', description: 'תבנית',
+      contact: { website: 'https://zeazo.cn/x', phone: '08-1234567' },
+      spaces: [{ id: 'space-1', name: 'אולם 1', kind: 'indoor', capacity_max: 320, features: [], pricing: [] }],
+      sources: [{ url: 'https://b144.co.il/x', name: 'b144', accessed: '2026-12-03' }],
+    });
+    expect(m.confidence).toBe('high');
+    expect(m.kashrut).toBe('mehadrin');
+    expect(m.description).toBe('בניסוח שלנו');
+    expect(m.contact).toEqual({ website: 'https://a.co.il', phone: '08-1234567' });
+    expect(m.spaces.map((s) => s.id)).toEqual(['main', 'hall']);
+    expect(m.sources).toHaveLength(2);
+    expect(m.last_verified).toBe('2026-12-01');
+  });
+  it('"unknown" never overwrites a known value', () => {
+    const m = mergeVenue(venue({ confidence: 'low', kashrut: 'rabbanut' }), { name: 'x', city: 'y', confidence: 'low', kashrut: 'unknown' });
+    expect(m.kashrut).toBe('rabbanut');
   });
 });

@@ -6,7 +6,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, ROOT, USER_AGENT, loadDb, readJson, sleep, today, writeJson } from './lib';
 import { nearestCity, type City } from './regions';
-import { cleanName, coreName, distanceKm, guessType, makeId } from '../src/shared/extract';
+import { cleanName, coreName, distanceKm, guessType, isSuspiciousUrl, makeId } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import type { Space, Venue } from '../src/shared/types';
 
@@ -114,6 +114,7 @@ async function main() {
     const phone = t.phone ?? t['contact:phone'];
     let site: string | undefined;
     try { site = website ? new URL(/^https?:/.test(website) ? website : `https://${website}`).href : undefined; } catch { /* ignore */ }
+    if (site && isSuspiciousUrl(site)) site = undefined;
 
     out.push({
       id: makeId(name, city),

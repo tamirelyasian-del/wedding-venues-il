@@ -5,6 +5,7 @@ import addFormats from 'ajv-formats';
 import { join } from 'node:path';
 import { DATA, VENUES_PATH, readJson } from './lib';
 import { normalizeHebrew } from '../src/shared/search';
+import { isSuspiciousUrl } from '../src/shared/extract';
 import type { VenueDb } from '../src/shared/types';
 
 export function validateDb(db: unknown): string[] {
@@ -34,6 +35,9 @@ export function validateDb(db: unknown): string[] {
     if (dup) errors.push(`${at}: looks like a duplicate of ${dup} (same name and city)`);
     nameCity.set(key, v.id);
     if (v.last_verified < v.first_seen) errors.push(`${at}: last_verified before first_seen`);
+    for (const [k, u] of Object.entries(v.contact)) {
+      if (k !== 'phone' && k !== 'email' && u && isSuspiciousUrl(u)) errors.push(`${at}: suspicious ${k} link ${u}`);
+    }
     if (v.price_range && v.price_range.min > v.price_range.max) errors.push(`${at}: price_range min > max`);
     const spaceIds = new Set<string>();
     for (const s of v.spaces) {
