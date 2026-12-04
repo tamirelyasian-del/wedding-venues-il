@@ -28,3 +28,12 @@
 - Enriched: 3. New: 0.
 - Code to fix: the site queue still includes venues whose `contact.website` is a directory page (barbatmitzva, smahot, rol.co.il). Suggest flagging these domains like other suspicious links, or moving them to the search queue. Also, 14 of 17 own sites were unreachable through the proxy (some return 403/502 to every client); expect low yield from the site queue.
 - Fixed after the second run: directory pages (barbatmitzva, smahot, rol, b144 mini-sites, Facebook/Instagram…) are no longer treated as a venue's website — 7 such links moved to sources / social fields, and those venues now go to the search queue.
+
+## 2026-12-04
+- b144 rotation (נתניה, הרצליה, רעננה, כפר סבא, הוד השרון, כפר יונה): 28 venues found → 22 new, 6 updated. Total now 313 venues, 48 spaces.
+- b144 business cards: 40 read → no new kashrut, contact or capacity details.
+- Site queue (20, marked): 13 sites read, 7 unreachable (lordim, the-q, globus-events, natalya, vinosocca, duce, haoman17.mefik). Enriched 11: אולמי השרון, לוקא, שרונית, 5.91, החצר האחורית (rabbanut, 50–200), ערוגות בשם, לואי פרדסיה (up to 160), הרמוניה וילג', אקפלה (100–230), מצפה ים (rabbanut Netanya, lodging), Riverside (up to 250 seated).
+- Not recorded because the sources conflict or are unclear: Ulamey HaSharon's hall sizes (the site lists 200/400/700 but says it has two halls); Mizpe Yam's capacity (the site gives both 130 and 150); Arugot Bosem's phone (the site shows 1-700-509-999 while 1700509599 is stored); 5.91's maximum (the site gives only a 200-guest minimum).
+- Venues to check: boogy.co.il is now a bat-mitzvah portal, not the בוגי קלאב venue site, so its website link should probably be moved to sources. maskit3.co.il returns an empty page.
+- Search queue (10, marked): the Or Yehuda community-centre sports hall was skipped (not a wedding venue). For the other 9, only directories, ticketing pages or a sponsored article came up and no official site, so nothing was written. A Tickchak page gives קסנאדו's address as בן ציון גליס 50, while סמטת התבור 1 is stored; this was not changed because only one weak source supports it.
+- Enriched: 11. New: 22.
