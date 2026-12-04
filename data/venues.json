@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T05:07:45.016Z",
+  "updated": "2026-12-04T00:25:19.499Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "adl-ayrvaym-myvchdym-rashvn-ltzyvn",
       "name": "אדל אירועים מיוחדים",
@@ -57,7 +57,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlm-dvd-klyf-rashvn-ltzyvn",
       "name": "אולם דוד כליף",
@@ -83,7 +83,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlm-mshkn-yvsf-ptch-tkvvh",
       "name": "אולם משכן יוסף",
@@ -134,7 +134,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlm-shrt-ptch-tkvvh",
       "name": "אולם שרת",
@@ -186,7 +186,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlm-tpylt-achym-bt-ym",
       "name": "אולם תפילת אחים",
@@ -240,7 +240,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlmy-alysvn-arvaym-vshmchvt-rmlh",
       "name": "אולמי אליסון ארועים ושמחות",
@@ -329,7 +329,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlmy-dl-vynv-ptch-tkvvh",
       "name": "אולמי דל - וינו",
@@ -355,7 +355,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlmy-hrvdyvn-rashvn-ltzyvn",
       "name": "אולמי הרודיון",
@@ -409,7 +409,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "kyytryng-klypsv-rmlh",
       "name": "אולמי קליפסו",
@@ -481,7 +481,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avryanh-ayrva-mhagdvt-avr-yhvdh",
       "name": "אוריאנה - אירוע מהאגדות , מהאגדות, אולם ארועים",
@@ -518,7 +518,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "alysvn-avlm-ayrvaym-rmlh",
       "name": "אליסון, אולם אירועים",
@@ -544,7 +544,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "amdavs-ayrvaym-rmlh",
       "name": "אמדאוס אירועים",
@@ -580,7 +580,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "anygmh-ayrvaym-bt-ym",
       "name": "אניגמה אירועים",
@@ -606,7 +606,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "aptavn-ptch-tkvvh",
       "name": "אפטאון",
@@ -632,7 +632,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "aksyyt-ayrvaym-avr-yhvdh",
       "name": "אקסייט אירועים",
@@ -658,7 +658,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "arystv-mtchm-arvaym-vknsym-rashvn-ltzyvn",
       "name": "אריסטו מתחם ארועים וכנסים",
@@ -686,7 +686,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "achvzt-ashr-avlm-ayrvaym-vkyytryng-rmlh",
       "name": "אשר אירועים",
@@ -747,7 +747,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "blv-mvn-avlm-gn-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "בלו - מון אולם גן אירועים",
@@ -773,7 +773,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "bsvn-amyrh-rashvn-ltzyvn",
       "name": "בסון אמירה",
@@ -799,7 +799,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "brashyt-knsym-vayrvaym-rashvn-ltzyvn",
       "name": "בראשית כנסים ואירועים",
@@ -834,7 +834,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "gayh-gn-arvaym-ns-tzyvnh",
       "name": "גאיה גן ארועים",
@@ -885,7 +885,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "gn-arvaym-voco-rashvn-ltzyvn",
       "name": "גן ארועים VOCO",
@@ -913,7 +913,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "gn-hayrvsym-rashvn-ltzyvn",
       "name": "גן האירוסים",
@@ -939,7 +939,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "gny-sam-avr-yhvdh",
       "name": "גני סאם",
@@ -965,7 +965,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlm-dnyal-avr-yhvdh",
       "name": "דניאל את מייקל",
@@ -1022,7 +1022,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "hbryah-mrkz-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "הבריאה - מרכז אירועים",
@@ -1048,45 +1048,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
-      "status": "active",
-      "id": "hmrpst-bt-ym-bt-ym",
-      "name": "המרפסת",
-      "type": "hall",
-      "address": "דרך בן גוריון 83, בת ים",
-      "city": "בת ים",
-      "region": "center",
-      "lat": 32.018546,
-      "lng": 34.73906,
-      "kashrut": "unknown",
-      "contact": {
-        "facebook": "https://he-il.facebook.com/hamirpesetbatyam/"
-      },
-      "features": [],
-      "description": "אולם בבת ים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4F16031046/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.openstreetmap.org/node/1938812801",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.barbatmitzva.co.il/places-events-event-halls/the-balcony-bat-yam/",
-          "name": "www.barbatmitzva.co.il",
-          "accessed": "2026-12-03"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "hmrpst-avlm-ayrvaym-vmsadh-bt-ym",
       "name": "המרפסת - אולם אירועים ומסעדה",
@@ -1151,8 +1113,46 @@
       ]
     },
     {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "hmrpst-bt-ym-bt-ym",
+      "name": "המרפסת בת ים",
+      "type": "hall",
+      "address": "דרך בן גוריון 83, בת ים",
+      "city": "בת ים",
+      "region": "center",
+      "lat": 32.018546,
+      "lng": 34.73906,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "https://he-il.facebook.com/hamirpesetbatyam/"
+      },
+      "features": [],
+      "description": "אולם בבת ים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4F16031046/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1938812801",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.barbatmitzva.co.il/places-events-event-halls/the-balcony-bat-yam/",
+          "name": "www.barbatmitzva.co.il",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "hrkya-hshbyay-gn-vavlm-ayrvaym-ptch-tkvvh",
       "name": "הרקיע השביעי - גן ואולם אירועים",
@@ -1178,7 +1178,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "hshdrh-15-avlm-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "השדרה 15 - אולם אירועים",
@@ -1320,7 +1320,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "chny-palas-rashvn-ltzyvn",
       "name": "חני פאלאס",
@@ -1346,7 +1346,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "kvkb-sgvl-ayrvaym-rmlh",
       "name": "כוכב סגול אירועים",
@@ -1398,7 +1398,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "m-s-r-shylt-ba-m-rmlh",
       "name": "מ.ס.ר שילת בע''מ",
@@ -1466,7 +1466,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "mvskt-ayrvaym-rashvn-ltzyvn",
       "name": "מוסקט אירועים",
@@ -1494,7 +1494,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "mvpt-yhvd-yhvd-mvnvsvn",
       "name": "מופת יהוד",
@@ -1520,7 +1520,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -1586,7 +1586,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "msadt-kyvpym-ptch-tkvvh",
       "name": "מסעדת כיופים",
@@ -1619,7 +1619,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "mtn-s-avr-yhvdh-a-sh-pyrst-vprlmn-avlm-spvrt-gavn-avr-yhvdh",
       "name": "מתנ\"ס אור יהודה ע\"ש פירסט ופרלמן , אולם ספורט גאון",
@@ -1671,7 +1671,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "pangv-ayrvaym-rashvn-ltzyvn",
       "name": "פאנגו אירועים",
@@ -1967,7 +1967,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shmyym-kchvlym-mvdyayn-mkbym-ravt",
       "name": "שמיים כחולים",
@@ -1993,7 +1993,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "tatrv-art-mvdyayn-mkbym-ravt",
       "name": "תאטרו ארט",
@@ -2019,7 +2019,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "tryn-ayrvaym-rashvn-ltzyvn",
       "name": "תרין אירועים",
@@ -2045,7 +2045,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "fiesta-mtchm-ayrvaym-rashvn-ltzyvn",
       "name": "Fiesta- מתחם אירועים",
@@ -2058,7 +2058,8 @@
       "kashrut": "unknown",
       "contact": {
         "instagram": "https://www.instagram.com/welcome_to_fiesta/",
-        "facebook": "https://www.facebook.com/Fiesta-%D7%9E%D7%AA%D7%97%D7%9D-%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9E%D7%A1%D7%99%D7%91%D7%95%D7%AA-102325435381333/"
+        "facebook": "https://www.facebook.com/Fiesta-%D7%9E%D7%AA%D7%97%D7%9D-%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9E%D7%A1%D7%99%D7%91%D7%95%D7%AA-102325435381333/",
+        "phone": "076-8026101"
       },
       "features": [],
       "description": "אולם בראשון לציון, עם אפשרות לאירוע תחת כיפת השמים.",
@@ -2074,7 +2075,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -2238,6 +2239,36 @@
           "url": "https://www.openstreetmap.org/way/410782573",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "gny-alyzh-bnymynh-gbat-adh",
+      "name": "גני אליזה",
+      "type": "garden",
+      "address": "אזור התעשיה, בנימינה גבעת עדה",
+      "city": "בנימינה גבעת עדה",
+      "region": "haifa",
+      "lat": 32.517078,
+      "lng": 34.955096,
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://ganey-elize.co.il/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "גן אירועים בבנימינה גבעת עדה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C140115447465594C/",
+          "name": "b144",
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -2484,7 +2515,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "shmvrth-mvatzh-azvryt-mth-ashr",
       "name": "שמורתה",
@@ -3463,7 +3494,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "kdma-nvvh-ayln-mvatzh-azvryt-mth-yhvdh",
       "name": "קדמא נווה אילן",
@@ -3551,7 +3582,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shmcht-yakb-hmpvar-yrvshlym",
       "name": "שמחת יעקב המפואר",
@@ -3581,7 +3612,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "pavilion-yrvshlym",
       "name": "Pavilion",
@@ -3976,7 +4007,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "stvry-apvlh",
       "name": "סטורי",
@@ -4124,6 +4155,43 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "5-91-mtchm-ayrvaym-al-hym-ntnyh",
+      "name": "5.91 מתחם אירועים על הים",
+      "type": "beach",
+      "address": "שד עובד בן עמי 2, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.307935,
+      "lng": 34.844195,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "http://591.co.il/",
+        "email": "office@591.co.il",
+        "phone": "055-4539311",
+        "instagram": "https://www.instagram.com/5.91events/",
+        "facebook": "https://www.facebook.com/591events/"
+      },
+      "features": [],
+      "description": "אולם וגן אירועים על חוף הים בנתניה. האירועים בו הם מ-200 אורחים ומעלה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A1D01104D/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.591.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -4201,8 +4269,34 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "avlmy-bny-bryt-hvd-hshrvn",
+      "name": "אולמי בני ברית",
+      "type": "hall",
+      "address": "בני ברית 2, הוד השרון",
+      "city": "הוד השרון",
+      "region": "sharon",
+      "lat": 32.155324,
+      "lng": 34.890511,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בהוד השרון.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/411404134470655D4A1D0210/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "avlmy-hshrvn-kpr-sba",
       "name": "אולמי השרון",
@@ -4215,10 +4309,12 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://www.ulamey-sharon.co.il/",
-        "phone": "077-2313198",
-        "facebook": "https://www.facebook.com/ulamey.hasharon/"
+        "facebook": "https://www.facebook.com/ulamey.hasharon/",
+        "phone": "077-2313198"
       },
-      "features": [],
+      "features": [
+        "accessible"
+      ],
       "description": "מרכז אירועים בכניסה לכפר סבא, ליד צומת רעננה, עם שלושה אולמות בגדלים שונים עד 700 מוזמנים.",
       "sources": [
         {
@@ -4229,7 +4325,7 @@
         {
           "url": "https://www.ulamey-sharon.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "high",
@@ -4288,17 +4384,43 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "avlmy-kynvr-dvd-ntnyh",
+      "name": "אולמי כינור דוד",
+      "type": "hall",
+      "address": "דרך דגניה 6, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.322773,
+      "lng": 34.882712,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134079675940100016/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "achvzt-hshrvn-hvd-hshrvn",
-      "name": "אחוזת השרון",
+      "name": "אחוזת השרון - אולם אירועים",
       "type": "villa",
-      "address": "בני ברית 7",
+      "address": "בני ברית 7, הוד השרון",
       "city": "הוד השרון",
       "region": "sharon",
-      "lat": 32.15461,
-      "lng": 34.890761,
+      "lat": 32.154486,
+      "lng": 34.890768,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -4308,6 +4430,11 @@
           "url": "https://www.openstreetmap.org/node/9433382230",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134079645B4A14021B/",
+          "name": "b144",
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -4339,6 +4466,80 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "amdv-ayrvaym-hrtzlyh",
+      "name": "אמדו אירועים",
+      "type": "hall",
+      "address": "ז'בוטינסקי 5, הרצליה",
+      "city": "הרצליה",
+      "region": "sharon",
+      "lat": 32.165515,
+      "lng": 34.827805,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בהרצליה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134173655C4A170014/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "akplh-avlm-ayrvaym-ntnyh",
+      "name": "אקפלה אולם אירועים",
+      "type": "hall",
+      "address": "גיבורי ישראל 17, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.281299,
+      "lng": 34.861603,
+      "kashrut": "mehadrin",
+      "contact": {
+        "phone": "076-8615313",
+        "website": "https://acapella.co.il/",
+        "facebook": "https://www.facebook.com/acapellaevents/"
+      },
+      "features": [
+        "accessible",
+        "parking"
+      ],
+      "description": "אולם לאירועים קטנים בנתניה: עד 230 איש בישיבה ועד 450 באירוע קוקטייל.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491D03154276645A4D/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://acapella.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 100,
+          "capacity_max": 230,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -4366,7 +4567,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "uncertain",
       "id": "bvgy-klab-hrtzlyh-b",
       "name": "בוגי קלאב",
@@ -4453,6 +4654,35 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "glvbvs-ayrvaym-kpr-sba",
+      "name": "גלובוס אירועים",
+      "type": "hall",
+      "address": "אהרונוביץ, כפר סבא",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "lat": 32.171835,
+      "lng": 34.903424,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "http://globus-events.co.il/contact-us/",
+        "instagram": "https://www.instagram.com/globus_events/"
+      },
+      "features": [],
+      "description": "אולם בכפר סבא.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D48130D114D/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -4476,6 +4706,58 @@
       ],
       "confidence": "low",
       "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "hchtzr-hachvryt-hvd-hshrvn",
+      "name": "החצר האחורית",
+      "type": "hall",
+      "address": "דרך הים 1, הוד השרון",
+      "city": "הוד השרון",
+      "region": "sharon",
+      "lat": 32.137639,
+      "lng": 34.895584,
+      "kashrut": "rabbanut",
+      "contact": {
+        "website": "https://www.thebackyard.co.il/",
+        "email": "office@thebackyard.co.il",
+        "phone": "077-230-9975",
+        "instagram": "https://www.instagram.com/backyardevent10/",
+        "facebook": "https://www.facebook.com/thebackyardhodhasharon"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם בוטיק בהוד השרון עם גן ובריכה מחוממת ומקורה, ולצידו שני חללים קטנים יותר לאירועים מצומצמים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B1707144C/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.thebackyard.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "backyard",
+          "name": "החצר האחורית",
+          "kind": "mixed",
+          "capacity_min": 50,
+          "capacity_max": 200,
+          "features": [
+            "pool"
+          ],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "בהשגחת הרבנות"
     },
     {
       "first_seen": "2026-12-01",
@@ -4505,6 +4787,50 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "hrmvnyh-vylg-ntnyh",
+      "name": "הרמוניה וילג'",
+      "type": "hall",
+      "address": "הרכב 7, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.315488,
+      "lng": 34.875098,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "http://www.harmonyvilage.co.il/",
+        "instagram": "https://www.instagram.com/explore/locations/795283833943681/",
+        "email": "harmonyvilage@gmail.com"
+      },
+      "features": [],
+      "description": "אולם בנתניה. לפי האינדקס: עד 200 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1001144777625A4E/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        },
+        {
+          "url": "http://www.harmonyvilage.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -4532,27 +4858,32 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "vynv-svkh-hrtzlyh-b",
-      "name": "וינו סוקה",
-      "type": "hall",
-      "address": "גלגלי הפלדה 7",
-      "city": "הרצליה ב'",
+      "name": "וינו סוקה - גן ארועים",
+      "type": "garden",
+      "address": "גלגלי הפלדה 7, הרצליה",
+      "city": "הרצליה",
       "region": "sharon",
-      "lat": 32.163192,
-      "lng": 34.80822,
+      "lat": 32.16331,
+      "lng": 34.80805,
       "kashrut": "unknown",
       "contact": {
         "website": "https://www.vinosocca.co.il/"
       },
       "features": [],
-      "description": "אולם בהרצליה ב'.",
+      "description": "גן אירועים בהרצליה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/1665888793",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340746C5441130517/",
+          "name": "b144",
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -4610,7 +4941,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "lvay-ayrvaym-prdsyh",
       "name": "לואי אירועים",
@@ -4639,7 +4970,7 @@
         {
           "url": "https://louie-pardesia.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "high",
@@ -4656,8 +4987,34 @@
       "kashrut_notes": "לפי האתר מטבח שף כשר"
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "lvay-mvadvn-ayrvaym-rannh",
+      "name": "לואי מועדון אירועים",
+      "type": "hall",
+      "address": "היצירה 5, רעננה",
+      "city": "רעננה",
+      "region": "sharon",
+      "lat": 32.19487,
+      "lng": 34.877717,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברעננה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407961594C120510/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "lvka-mshmr-hshrvn",
       "name": "לוקא",
@@ -4670,10 +5027,10 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://luca.co.il/",
-        "phone": "09-8949095",
         "email": "info@luca.co.il",
-        "facebook": "https://www.facebook.com/l.luca.events",
-        "instagram": "https://www.instagram.com/luca_events/"
+        "phone": "09-8949095",
+        "instagram": "https://www.instagram.com/luca_events/",
+        "facebook": "https://www.facebook.com/l.luca.events"
       },
       "features": [],
       "description": "אולם במשמר השרון.",
@@ -4691,7 +5048,136 @@
         {
           "url": "https://luca.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "mygv-ayrvaym-avlm-ayrvaym-vkyytryng-rannh",
+      "name": "מיגו אירועים - אולם אירועים וקייטרינג",
+      "type": "hall",
+      "address": "התעשייה 15, רעננה",
+      "city": "רעננה",
+      "region": "sharon",
+      "lat": 32.196235,
+      "lng": 34.878987,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברעננה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407766544C1D0714/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "myny-gn-msadh-vavlm-layrvaym-ktnym-ntnyh",
+      "name": "מיני גן - מסעדה ואולם לאירועים קטנים",
+      "type": "garden",
+      "address": "שמואל הנציב 3, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.329224,
+      "lng": 34.856227,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413417065584F11021A/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "mlvn-bvtyk-vayrvaym-mtzph-ym-ntnyh",
+      "name": "מלון בוטיק ואירועים מצפה ים",
+      "type": "hall",
+      "address": "קרליבך 4, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.32481,
+      "lng": 34.85013,
+      "kashrut": "rabbanut",
+      "contact": {
+        "phone": "09-8623730",
+        "website": "http://www.mizpe-yam.co.il/heb/",
+        "email": "mizpeyam@gmail.com"
+      },
+      "features": [
+        "lodging"
+      ],
+      "description": "מלון בוטיק בנתניה עם 35 חדרים ואולם לאירועים קטנים, שמאפשר לשלב לינה, למשל בשבת חתן.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491D0C154673625E49/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.mizpe-yam.co.il/?lang=he/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "בהשגחת הרבנות נתניה"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "madna-chvvyt-ayrvch-byn-admh-lshmyym-rannh",
+      "name": "מעדנא חווית אירוח בין אדמה לשמיים",
+      "type": "garden",
+      "address": "הנופר 2, רעננה",
+      "city": "רעננה",
+      "region": "sharon",
+      "lat": 32.194382,
+      "lng": 34.883239,
+      "kashrut": "rabbanut",
+      "contact": {
+        "phone": "076-8015987"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "גן אירועים ברעננה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1707134D7267594D/",
+          "name": "b144",
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -4723,6 +5209,86 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "mshkyt-3-ayrvaym-hrtzlyh",
+      "name": "משכית 3 - אירועים",
+      "type": "hall",
+      "address": "משכית 3, הרצליה",
+      "city": "הרצליה",
+      "region": "sharon",
+      "lat": 32.16704,
+      "lng": 34.811882,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בהרצליה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407363544D1C0017/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "ntlyh-rstvbr-avlm-ayrvaym-ntnyh",
+      "name": "נטליה רסטובר - אולם אירועים",
+      "type": "hall",
+      "address": "כיכר המייסדים 1, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.282637,
+      "lng": 34.857156,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "https://www.natalya.co.il/"
+      },
+      "features": [],
+      "description": "אולם בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/481404134470655D401C0C114675675F/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "star-arvaym-hrtzlyh",
+      "name": "סטאר ארועים",
+      "type": "hall",
+      "address": "הרצליה",
+      "city": "הרצליה",
+      "region": "sharon",
+      "lat": 32.167189,
+      "lng": 34.847645,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בהרצליה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041345746C5D40100617/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -4748,13 +5314,39 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "ayryyt-hvd-hshrvn-hvd-hshrvn",
+      "name": "עיריית הוד השרון",
+      "type": "hall",
+      "address": "דרך רמתיים 39, הוד השרון",
+      "city": "הוד השרון",
+      "region": "sharon",
+      "lat": 32.159031,
+      "lng": 34.894719,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בהוד השרון.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4014051644726155491405/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "arvgvt-bshm-chdrh",
       "name": "ערוגות בשם",
       "type": "hall",
-      "address": "כביש 4, בכניסה לפארק השרון",
+      "address": "כביש חיפה רעננה",
       "city": "חדרה",
       "region": "sharon",
       "lat": 32.414552,
@@ -4763,11 +5355,11 @@
       "contact": {
         "phone": "+972 1700509599",
         "website": "https://www.arugotbosem.co.il/",
-        "facebook": "https://www.facebook.com/arugotbosem1/",
-        "instagram": "https://www.instagram.com/arugothabosem/"
+        "instagram": "https://www.instagram.com/arugothabosem/",
+        "facebook": "https://www.facebook.com/arugotbosem1/"
       },
       "features": [],
-      "description": "גן אירועים בצפון עמק חפר, ליד הכניסה לפארק השרון, שנפתח במאי 2010.",
+      "description": "אולם בחדרה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/8830264996",
@@ -4777,7 +5369,33 @@
         {
           "url": "https://www.arugotbosem.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "pytayh-mrkz-ayrvaym-vknsym-kpr-sba",
+      "name": "פיטאיה - מרכז אירועים וכנסים",
+      "type": "hall",
+      "address": "יוחנן הסנדלר 19, כפר סבא",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "lat": 32.174835,
+      "lng": 34.930494,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בכפר סבא.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134175665E49120C15/",
+          "name": "b144",
+          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -4810,8 +5428,86 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "kytrv-bgn-avlm-ayrvaym-hrtzlyh",
+      "name": "קיטרו בגן - אולם אירועים",
+      "type": "garden",
+      "address": "בר אילן 2, הרצליה",
+      "city": "הרצליה",
+      "region": "sharon",
+      "lat": 32.166159,
+      "lng": 34.842277,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בהרצליה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134074615A49120C13/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "shvhm-avlm-ayrvaym-ntnyh",
+      "name": "שוהם אולם אירועים",
+      "type": "hall",
+      "address": "דוד פנקס 12, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.321433,
+      "lng": 34.874152,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407963554B140516/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "status": "active",
+      "id": "shybvlym-ayrvaym-ntnyh",
+      "name": "שיבולים אירועים",
+      "type": "hall",
+      "address": "הצורן 2, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.286916,
+      "lng": 34.866259,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134073605F41120616/",
+          "name": "b144",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "shrvnyt-mshmr-hshrvn",
       "name": "שרונית",
@@ -4823,12 +5519,13 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://sharonit.co.il/",
+        "email": "info@luca.co.il",
         "phone": "09-8949095",
-        "facebook": "https://www.facebook.com/sharonit.events",
-        "instagram": "https://www.instagram.com/sharonit_events/"
+        "instagram": "https://www.instagram.com/sharonit_events/",
+        "facebook": "https://www.facebook.com/sharonit.events"
       },
       "features": [],
-      "description": "גן אירועים בטבע בקיבוץ משמר השרון.",
+      "description": "אולם במשמר השרון.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9199484737",
@@ -4843,12 +5540,12 @@
         {
           "url": "https://sharonit.co.il/",
           "name": "אתר המקום",
-          "accessed": "2026-12-01"
+          "accessed": "2026-12-04"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [],
-      "address": "קיבוץ משמר השרון, עמק חפר"
+      "address": "קיבוץ משמר השרון"
     },
     {
       "first_seen": "2026-12-01",
@@ -4880,7 +5577,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "a-tbl-hshkavt-gdrh",
       "name": "א .תבל השקעות",
@@ -4931,7 +5628,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlm-aylt-shrh-ash-kvdsh-byt-shmsh-byt-shmsh",
       "name": "אולם אילת שרה אש קודש בית שמש",
@@ -4962,7 +5659,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlm-ayrvaym-ahbtyh-kryt-mlaky",
       "name": "אולם אירועים אהבתיה",
@@ -5037,7 +5734,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-amrld-byt-shmsh",
       "name": "אולמי אמרלד",
@@ -5063,7 +5760,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-byt-shlmh-avlm-ayrvaym-vbyt-harchh-byt-shmsh",
       "name": "אולמי בית שלמה -אולם אירועים ובית הארחה",
@@ -5106,7 +5803,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh",
       "name": "אולמי כינור דוד",
@@ -5137,7 +5834,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-kynvr-dvd-chzn-byt-shmsh",
       "name": "אולמי כינור דוד - חזן",
@@ -5203,7 +5900,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-parhnd-byt-shmsh",
       "name": "אולמי פארהאנד",
@@ -5273,7 +5970,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "aygns-br-rchvbvt",
       "name": "איגנס בר",
@@ -5301,7 +5998,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "barkh-avlm-ayrvaym-gdrh",
       "name": "בארכה - אולם אירועים",
@@ -5327,7 +6024,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "by-and-ayy-gny-ayrvaym-rchvbvt",
       "name": "בי אנד איי גני אירועים",
@@ -5381,7 +6078,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "gvshn-ayrvaym-avlm-ayrvaym-rchvbvt",
       "name": "גושן אירועים - אולם אירועים",
@@ -5528,7 +6225,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "hprds-byt-layrvaym-rchvbvt",
       "name": "הפרדס בית לאירועים",
@@ -5702,7 +6399,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "chtzr-hmlkh-gn-arvaym-gdrh",
       "name": "חצר המלכה, גן ארועים",
@@ -5730,7 +6427,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh",
       "name": "חצר המלכה, גן ארועים , המלכה",
@@ -5806,7 +6503,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "ygl-avr-ayrvaym-ybnh",
       "name": "יגל אור אירועים",
@@ -5860,7 +6557,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "maglym-avlm-ayrvaym-ybnh",
       "name": "מעגלים - אולם אירועים",
@@ -5886,7 +6583,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "nsyh-mtchm-ayrvaym-kryt-mlaky",
       "name": "נסיה מתחם אירועים",
@@ -5963,7 +6660,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "papvs-rchvbvt",
       "name": "פאפוס",
@@ -5993,7 +6690,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "pnynt-tmr-avlm-ayrvaym-byt-shmsh",
       "name": "פנינת תמר - אולם אירועים",
@@ -6019,7 +6716,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "tzmch-gryl-br-byt-shmsh",
       "name": "צמח גריל בר",
@@ -6054,7 +6751,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shatv-ayrvaym-kryt-akrvn",
       "name": "שאטו אירועים",
@@ -6082,7 +6779,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shvns-ayrvaym-kryt-akrvn",
       "name": "שונס אירועים",
@@ -6108,7 +6805,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "class-klas-ayrvaym-am-styyl-gn-ybnh",
       "name": "class - קלאס אירועים עם סטייל",
@@ -6137,7 +6834,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "the-twins-ybnh",
       "name": "The Twins",
@@ -6205,7 +6902,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "advrh-mkvm-shl-ayrvaym-dymvnh",
       "name": "אדורה מקום של אירועים",
@@ -6282,7 +6979,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-agmym-gn-ayrvaym-bar-shba",
       "name": "אולמי אגמים גן אירועים",
@@ -6310,7 +7007,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-avdysah-bar-shba",
       "name": "אולמי אודיסאה",
@@ -6347,7 +7044,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "achvzt-dnyal-khn-dny-ayrvaym-ba-ntybvt",
       "name": "אולמי אחוזת דניאל",
@@ -6378,7 +7075,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-dnyal-dymvnh",
       "name": "אולמי דניאל",
@@ -6404,7 +7101,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-lshm-hmchvdshym-ashklvn",
       "name": "אולמי לשם המחודשים",
@@ -6435,7 +7132,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-mrsl-vnyv-bar-shba",
       "name": "אולמי מרסל וניו",
@@ -6461,7 +7158,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-papa-myshl-bar-shba",
       "name": "אולמי פאפא מישל",
@@ -6550,7 +7247,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "aybnt-avlm-ayrvaym-ashdvd",
       "name": "איבנט אולם אירועים",
@@ -6604,7 +7301,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "alybh-gn-vavlm-ayrvaym-avpkym",
       "name": "אליבה - גן ואולם אירועים",
@@ -6630,7 +7327,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "alybh-mtchm-ayrvaym-vknsym-avpkym",
       "name": "אליבה מתחם אירועים וכנסים",
@@ -6656,7 +7353,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "apryvn-mrkz-ayrvaym-kryt-gt",
       "name": "אפריון מרכז אירועים",
@@ -6682,7 +7379,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "armvn-zhrh-bar-shba",
       "name": "ארמון זהרה",
@@ -6712,7 +7409,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "bsvnvb-tmrh-ashdvd",
       "name": "בסונוב תמרה",
@@ -6902,7 +7599,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "dhn-shlmh-ashdvd",
       "name": "דהן שלמה",
@@ -7050,7 +7747,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "htyrh-hkchvlh-avlm-ayrvaym-ashdvd",
       "name": "הטירה הכחולה - אולם אירועים",
@@ -7078,7 +7775,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "hynvmh-gn-ayrvaym-bar-shba",
       "name": "הינומה גן אירועים",
@@ -7109,7 +7806,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "zrryb-avrn-dymvnh",
       "name": "זרריב אורן",
@@ -7135,7 +7832,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "tybvly-grdn-mrkz-arvaym-ashdvd",
       "name": "טיבולי גרדן - מרכז ארועים",
@@ -7161,7 +7858,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "trvpy-gn-ashklvn",
       "name": "טרופי גן",
@@ -7212,7 +7909,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "lvrd-gardn-ashklvn",
       "name": "לורד גארדן",
@@ -7238,7 +7935,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "lyam-ayrvaym-shdrvt",
       "name": "ליאם אירועים",
@@ -7390,7 +8087,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "sybyv-avlm-ayrvaym-ashklvn",
       "name": "סיביו אולם אירועים",
@@ -7416,7 +8113,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "amrn-ashdvd",
       "name": "עמרן",
@@ -7468,7 +8165,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "pph-avlm-ayrvaym-ntybvt",
       "name": "פפה - אולם אירועים",
@@ -7494,7 +8191,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "kbvtzt-tzl-mdbr-ytzchky-myh-chvvt-hmdbr-myh-bmdbr-mtzph-rmvn",
       "name": "קבוצת צל מדבר - יצחקי מיה, חוות המדבר",
@@ -7525,7 +8222,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "klrh-byt-layrvaym-kryyt-gt",
       "name": "קלרה בית לאירועים",
@@ -7571,7 +8268,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "rpaly-mrkz-ayrvaym-ashklvn",
       "name": "רפאלי מרכז אירועים",
@@ -7599,7 +8296,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shba-mtchm-layrvay-bvtyk-ashklvn",
       "name": "שבא מתחם לאירועי בוטיק",
@@ -7627,7 +8324,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shvhm-ayrvaym-shvhm-kryt-gt",
       "name": "שוהם אירועים , שוהם",
@@ -7653,7 +8350,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "shmyym-kchvlym-ntybvt",
       "name": "שמיים כחולים",
@@ -7679,7 +8376,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "tbl-mrkz-ayrvaym-bar-shba",
       "name": "תבל מרכז אירועים",
@@ -8354,7 +9051,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "dymvl-pltynvm-hdr-dymvl-rmt-gn",
       "name": "דימול פלטינום - הדר דימול",
@@ -8374,7 +9071,7 @@
       "features": [
         "accessible"
       ],
-      "description": "אולם וגן אירועים ברמת גן, כשר למהדרין, שעבר שיפוץ מקיף.",
+      "description": "גן אירועים ברמת גן, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 800 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491701144179605C4B/",
@@ -8568,7 +9265,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "status": "active",
       "id": "riverside-tl-abyb-ypv",
       "name": "Riverside",
@@ -8582,12 +9279,14 @@
       "contact": {
         "phone": "+972 3 6996404",
         "website": "https://www.riverside.co.il/english/",
-        "email": "info@riverside.co.il"
+        "email": "info@riverside.co.il",
+        "instagram": "https://instagram.com/riverside_tlv",
+        "facebook": "https://www.facebook.com/RiverSideTelAviv"
       },
       "features": [
         "parking"
       ],
-      "description": "מתחם אירועים בכניסה לתל אביב בעיצוב טבעי וירוק, עם מרפסת וחניון צמוד.",
+      "description": "מתחם אירועים בפארק הירקון, בכניסה לתל אביב: עד 250 איש בישיבה מלאה ועד 400 באירוע קוקטייל.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/1152246289",
@@ -8600,8 +9299,17 @@
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "medium",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "המתחם",
+          "kind": "mixed",
+          "capacity_max": 250,
+          "features": [],
+          "pricing": []
+        }
+      ]
     }
   ]
 }
