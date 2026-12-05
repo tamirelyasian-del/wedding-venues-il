@@ -37,3 +37,11 @@
 - Venues to check: boogy.co.il is now a bat-mitzvah portal, not the בוגי קלאב venue site, so its website link should probably be moved to sources. maskit3.co.il returns an empty page.
 - Search queue (10, marked): the Or Yehuda community-centre sports hall was skipped (not a wedding venue). For the other 9, only directories, ticketing pages or a sponsored article came up and no official site, so nothing was written. A Tickchak page gives קסנאדו's address as בן ציון גליס 50, while סמטת התבור 1 is stored; this was not changed because only one weak source supports it.
 - Enriched: 11. New: 22.
+
+## 2026-12-05
+- b144 rotation (אבן יהודה, קדימה, תל מונד, חדרה, תל אביב, יפו): 29 venues found → 14 new, 15 updated. Total now 327 venues, 57 spaces.
+- b144 business cards: 40 read → 1 kashrut, 3 contact details.
+- Site queue (13 offered, marked): alegria.mitchatnim.co.il was skipped because it is a directory mini-site. 4 sites were unreachable (nour28, gafna.net, maale5, ganey-elize). Enriched 8: רפאל אירועים (two halls, up to 110 and up to 270; badatz mehadrin), קדמא נווה אילן (up to 900, 700 parking spaces), שמורתה (garden up to ~1000, Kibbutz Afek), סטורי עפולה (up to 150; Afula rabbanut), דימול פלטינום (Instagram, parking), דונולו (email), Pavilion ירושלים (email, Facebook), רוטשילד 57 (contact details).
+- Search queue (10, marked): אפטאון פתח תקווה → official site up-t.co.il (named in its page title and linked from its b144 card); up to 400 guests, contact details. For the other 9, only directories came up and nothing was written.
+- Enriched: 9. New: 14.
+- Venues to check: רוטשילד 57's own site describes meeting rooms for rent, not a wedding venue. A person should decide whether it belongs on the map (its status was not changed). Its previously stored Instagram link contained web-proxy tracking parameters (fireglass) taken from a b144 card and has been replaced with the clean link. Suggest that enrich:b144 strip query strings from social links.
