@@ -45,3 +45,13 @@
 - Search queue (10, marked): אפטאון פתח תקווה → official site up-t.co.il (named in its page title and linked from its b144 card); up to 400 guests, contact details. For the other 9, only directories came up and nothing was written.
 - Enriched: 9. New: 14.
 - Venues to check: רוטשילד 57's own site describes meeting rooms for rent, not a wedding venue. A person should decide whether it belongs on the map (its status was not changed). Its previously stored Instagram link contained web-proxy tracking parameters (fireglass) taken from a b144 card and has been replaced with the clean link. Suggest that enrich:b144 strip query strings from social links.
+
+## 2026-12-06
+- b144 rotation (רמת גן, גבעתיים, בני ברק, ירושלים, מבשרת ציון, אבו גוש): 43 venues found → 26 new, 17 updated. Total now 353 venues, 68 spaces.
+- OpenStreetMap (Sunday): the first run failed ("all Overpass mirrors failed"). A later retry succeeded: 219 elements → 9 matched existing venues, 0 new.
+- b144 business cards: 40 read → 6 contact details.
+- Site queue (6 offered, marked): 1 unreachable (view-garden.co.il). Enriched 4: וואהל סנטר (hall seating 180 at tables, park up to 3,000; paid public parking next door), אורכדיה (up to 420), בית ישראל ירושלים (badatz Edah HaChareidit; היכל הגפן 600 + second hall 220), מרכז ציפורי (rabbanut Jerusalem, badatz on request; lawn and tent for ~400; lodging).
+- Search queue (10, marked): no official site found for any; nothing written.
+- Enriched: 4. New: 26.
+- Venues to check: סיטי הול ירושלים — city-hall.online now redirects to an expired-domain marketplace. The venue may have closed, but its status was not changed. Possible duplicates for a person to review (validate does not catch them): "אולמי אליסון ארועים ושמחות" and "אליסון, אולם אירועים" (both in Ramla); "אולמי הרודיון" and "תרין אירועים" (both at אליעזר מזל 16, ראשון לציון — maybe a rename).
+- Code to fix: the site queue had only 6 candidates tonight, so most venues that have a website are now on their 14-day retry wait. Expect smaller site batches until those waits run out.
