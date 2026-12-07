@@ -97,3 +97,7 @@
   - No official site: סיוויו אשקלון (Google suggests C View at Leonardo hotel, גולני 11, not confirmed as the same place), קונקורד אשדוד (conc.co.il is a different hall in Bnei Brak), אולמי פרידמאן אשדוד (directories say "אחוזת פרידמן", יהלום 4), האחוזה על הים אשדוד (only old pages). Not searched: the unnamed "אולם אירועים" in Shafir, גני בראשית תל שבע, לופט 114, צל מדבר.
 - Venues to check: דום אקספו (Dome X, Dead Sea) is a show and festival dome, probably not a wedding venue. The duplicate "המרפסת" (hmrpst-avlm-ayrvaym-vmsadh-bt-ym) and "המרפסת בת ים" are the same place.
 - Possible new venues for discovery (not in the data yet): טירה על הים אשדוד (tira-events.co.il, 50–380), אהובת הספן (sapanlove.co.il), קלואה אירועים אשדוד, אחוזת טל אשדוד (יהלום 4, up to 700).
+
+## 2026-12-07 — verification pass 2, batch 4 (search queue, south)
+- Search queue (12, marked). Medium: פפה נתיבות (rabbanut Netivot, on the religious council's list), רפאלי אשקלון (address ההסתדרות 40 and phone), שבא אשקלון (phone, Instagram). No official site found: טיבולי גרדן אשדוד. Not searched this time: שמיים כחולים, שוהם אירועים קרית גת, טרופי גן, זרריב אורן, אחוזת דניאל.
+- Possible duplicates: "אליבה - גן ואולם אירועים" and "אליבה מתחם אירועים וכנסים" (both Ofakim) are probably the same venue as אליבא; "סיביו אולם אירועים" (גולני 12) and "אולם אירועים סיוויו" (Ashkelon) are probably both C View.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:31:32.360Z",
+  "updated": "2026-12-07T20:32:30.788Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -9741,7 +9741,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "pph-avlm-ayrvaym-ntybvt",
       "name": "פפה - אולם אירועים",
@@ -9751,7 +9751,7 @@
       "region": "south",
       "lat": 31.423196,
       "lng": 34.595254,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {},
       "features": [],
       "description": "אולם בנתיבות.",
@@ -9760,10 +9760,21 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413407563544B120D15/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.mdnetivot.org/",
+          "name": "המועצה הדתית נתיבות",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://ikr.org.il/",
+          "name": "אתר הכשרות של ישראל",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [],
+      "kashrut_cert": "בהשגחת רבנות נתיבות"
     },
     {
       "first_seen": "2026-12-01",
@@ -9844,19 +9855,20 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "rpaly-mrkz-ayrvaym-ashklvn",
       "name": "רפאלי מרכז אירועים",
       "type": "hall",
-      "address": "אשקלון",
+      "address": "ההסתדרות 40, אשקלון",
       "city": "אשקלון",
       "region": "south",
       "lat": 31.669456,
       "lng": 34.578975,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "https://he-il.facebook.com/rafaelievents"
+        "facebook": "https://he-il.facebook.com/rafaelievents",
+        "phone": "08-664-0450"
       },
       "features": [],
       "description": "אולם באשקלון.",
@@ -9865,14 +9877,29 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134079645A4A17021B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "mitchatnim",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://ashkelonim.co.il/",
+          "name": "אשקלונים",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.d.co.il/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "shba-mtchm-layrvay-bvtyk-ashklvn",
       "name": "שבא מתחם לאירועי בוטיק",
@@ -9884,7 +9911,9 @@
       "lng": 34.587624,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "https://'m.facebook.com/%D7%A9%D7%91%D7%90-%D7%90%D7%A8%D7%95%D7%A2%D7%99%D7%9D-199205277678835/?ref=bo"
+        "facebook": "https://'m.facebook.com/%D7%A9%D7%91%D7%90-%D7%90%D7%A8%D7%95%D7%A2%D7%99%D7%9D-199205277678835/?ref=bo",
+        "phone": "052-3909095",
+        "instagram": "https://www.instagram.com/shva_official/"
       },
       "features": [],
       "description": "אולם באשקלון.",
@@ -9893,9 +9922,19 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A15041B45/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/shva_official/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
