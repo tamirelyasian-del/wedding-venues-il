@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:47:58.828Z",
+  "updated": "2026-12-07T20:51:11.985Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -5400,29 +5400,57 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "agdt-dsha-prds-chnh-krkvr",
       "name": "אגדת דשא",
       "type": "hall",
-      "address": "פיק\"א",
+      "address": "דרך פיק\"א 1, פרדס חנה-כרכור",
       "city": "פרדס חנה - כרכור",
       "region": "sharon",
       "lat": 32.458066,
       "lng": 34.966458,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://www.agadat-deshe.co.il/",
+        "email": "benohiot@gmail.com",
+        "facebook": "https://www.facebook.com/agadatdeshe/",
+        "instagram": "https://www.instagram.com/agadat_deshe/"
+      },
       "features": [],
-      "description": "אולם בפרדס חנה - כרכור.",
+      "description": "אחוזה משנות ה-20 על גבעה בין פרדסים בפרדס חנה-כרכור, עם אולם גבוה בחלונות לנוף (עד כ-800) וחצר של 2.5 דונם לאירועי קיץ (עד כ-700).",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/323407217",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.agadat-deshe.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall",
+          "name": "אולם האחוזה",
+          "kind": "indoor",
+          "capacity_max": 800,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "garden",
+          "name": "החצר",
+          "kind": "outdoor",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "מהדרין רבנות לפי שיטת בית יוסף"
     },
     {
       "first_seen": "2026-12-05",
@@ -5456,7 +5484,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avdavn-chdrh",
       "name": "אודאון",
@@ -5467,18 +5495,40 @@
       "lat": 32.401302,
       "lng": 34.894542,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בחדרה.",
+      "contact": {
+        "website": "https://odeon.co.il/",
+        "phone": "072-216-0052",
+        "facebook": "https://www.facebook.com/odeon.event",
+        "instagram": "https://www.instagram.com/odeon.weddings/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "גן ואולם אירועים בעמק חפר בסגנון קלאסי עם עמודים ומדשאות, לאירועים של 250 עד 600 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13412809622",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://odeon.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם והגן",
+          "kind": "mixed",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 250
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -5596,7 +5646,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-vvyn-win-park-tashyvt-amk-chpr",
       "name": "אולמי ווין WIN",
@@ -5607,17 +5657,29 @@
       "lat": 32.400036,
       "lng": 34.896082,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בפארק תעשיות עמק חפר.",
+      "contact": {
+        "website": "https://winevents.co.il/",
+        "phone": "04-6569791",
+        "facebook": "https://www.facebook.com/WINEVENTS.CO.IL/",
+        "instagram": "https://www.instagram.com/win_events/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם של 6 דונם בפארק התעשייה עמק חפר עם אולם, גן ושני מתחמי חופה. חניה בחינם.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/1020203087",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://winevents.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -6659,7 +6721,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "adn-al-hmym-mvatzh-azvryt-drvm-hshrvn",
       "name": "עדן על המים",
@@ -6669,18 +6731,41 @@
       "lat": 32.197588,
       "lng": 34.945386,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם במועצה אזורית דרום השרון.",
+      "contact": {
+        "website": "https://www.gan-eden.co.il/",
+        "phone": "055-4539499",
+        "facebook": "https://www.facebook.com/ganeden.co.il/",
+        "instagram": "https://www.instagram.com/eden.eventsgarden/"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "גן אירועים כפרי בשרון, ליד כפר סבא, עם בריכת מים ואולם מקורה וממוזג ל-150 עד 650 איש. חניה בחינם.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/50228221",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.gan-eden.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "גן ואולם מקורה",
+          "kind": "mixed",
+          "capacity_max": 650,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 150
+        }
+      ]
     },
     {
       "first_seen": "2026-12-04",
@@ -7401,7 +7486,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-rose-rchvbvt",
       "name": "אולמי ROSE",
@@ -7413,26 +7498,35 @@
       "lng": 34.804766,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "08-6694000"
+        "phone": "08-6694000",
+        "website": "https://rose-events.co.il/",
+        "facebook": "https://www.facebook.com/roseventsr/",
+        "instagram": "https://www.instagram.com/roseevent1/"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "אולם ברחובות. לפי האינדקס: עד 300 אורחים.",
+      "description": "אולם בוטיק בפארק המדע ברחובות לחתונות קטנות, בר מצוות ובריתות עד 220 אורחים, עם חניה רחבה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4112021A4070655D/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://rose-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
           "kind": "indoor",
-          "capacity_max": 300,
+          "capacity_max": 220,
           "features": [],
           "pricing": []
         }
@@ -8315,7 +8409,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "papvs-rchvbvt",
       "name": "פאפוס",
@@ -8327,21 +8421,38 @@
       "lng": 34.783964,
       "kashrut": "unknown",
       "contact": {
-        "phone": "076-8018512"
+        "phone": "052-5155067",
+        "website": "https://paposs.co.il/",
+        "facebook": "https://www.facebook.com/paposs.meat",
+        "instagram": "https://www.instagram.com/paposs_meat/"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם ברחובות.",
+      "description": "מסעדת בשרים כשרה באזור התעשייה של רחובות שמארחת אירועים קטנים עד 70 איש.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1002154C71635A48/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://paposs.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "חדר האירועים",
+          "kind": "indoor",
+          "capacity_max": 70,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8554,18 +8665,25 @@
       "kashrut": "unknown",
       "contact": {
         "instagram": "https://www.instagram.com/thetwins_event/",
-        "facebook": "https://www.facebook.com/The-Twins-103308058697625"
+        "facebook": "https://www.facebook.com/The-Twins-103308058697625",
+        "website": "https://www.the-twins.co.il/",
+        "phone": "054-9259015"
       },
       "features": [],
-      "description": "אולם ביבנה. לפי האינדקס: עד 100 אורחים.",
+      "description": "מועדון אירועים ביבנה, בעיקר לבת מצווה וחינות.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4F14001245/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.the-twins.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
@@ -8591,21 +8709,39 @@
       "lng": 34.735665,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8618783"
+        "phone": "053-9344838",
+        "website": "https://www.vasilio.co.il/",
+        "email": "white3117@gmail.com",
+        "facebook": "https://www.facebook.com/VASILIO1/",
+        "instagram": "https://www.instagram.com/vasilio_events/"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם ביבנה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "אולם בוטיק באזור התעשייה הצפוני של יבנה לחתונות קטנות, בר מצוות ובריתות עד 350 איש.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C10001A4C70635D49/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.vasilio.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 350,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
