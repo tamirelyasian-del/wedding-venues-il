@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:11:19.947Z",
+  "updated": "2026-12-07T21:13:35.249Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -2626,7 +2626,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "bvrg-bnymynh-bnymynh-gbat-adh",
       "name": "בורג׳ בנימינה",
@@ -2637,44 +2637,57 @@
       "lat": 32.508878,
       "lng": 34.940974,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבנימינה - גבעת עדה.",
+      "contact": {
+        "website": "https://burge-binyamina.com/",
+        "phone": "04-622-7345",
+        "email": "info@burge-binyamina.com",
+        "facebook": "https://www.facebook.com/burge.binyamina/",
+        "instagram": "https://www.instagram.com/burge_binyamina/"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "גן אירועים בטבע בבנימינה, סביב חאן היסטורי בן כ-200 שנה ולצד מטע אבוקדו. טרסות דשא לעד 600 איש בישיבה, וחללים קטנים יותר לאירועים וכנסים. נגיש לכל אורך המתחם, עם חניה מסודרת.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/410782573",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07",
-      "status": "active",
-      "id": "gdr-vgn-chyph-shyrvty-bmh-vtzyvd-layrvaym-chyph",
-      "name": "גדר וגן חיפה - שירותי במה וציוד לאירועים",
-      "type": "garden",
-      "address": "הדגן 22, חיפה",
-      "city": "חיפה",
-      "region": "haifa",
-      "lat": 32.818308,
-      "lng": 35.058105,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים בחיפה.",
-      "sources": [
+        },
         {
-          "url": "https://www.b144.co.il/b144_sip/401C04134075615F4F1C051B/",
-          "name": "b144",
+          "url": "https://burge-binyamina.com/",
+          "name": "אתר המקום",
           "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "terraces",
+          "name": "טרסות הדשא",
+          "kind": "outdoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "gallery",
+          "name": "הגלריה",
+          "kind": "indoor",
+          "capacity_max": 80,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "crusader",
+          "name": "החדר הצלבני",
+          "kind": "indoor",
+          "capacity_max": 70,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -2703,7 +2716,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hchvrshh-ygvr",
       "name": "החורשה",
@@ -2714,19 +2727,29 @@
       "lat": 32.743587,
       "lng": 35.074349,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.hahorsha.co.il/",
+        "facebook": "https://www.facebook.com/hahorsha",
+        "instagram": "https://www.instagram.com/hahorsha.events/"
+      },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "גן אירועים ביגור.",
+      "description": "גן אירועים בטבע בקיבוץ יגור, במורדות הכרמל וקרוב למנהרות הכרמל ולכביש 6, לחתונות ולאירועים פרטיים ועסקיים, עם אולם מופעים לעד 1,000 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/1180992431",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.hahorsha.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -2809,33 +2832,46 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "trh-kysryh-bnymynh",
       "name": "טרה קיסריה",
       "type": "hall",
-      "address": "החרש",
-      "city": "בנימינה",
+      "address": "החרש 1, קיסריה",
+      "city": "קיסריה",
       "region": "haifa",
       "lat": 32.488647,
       "lng": 34.948609,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבנימינה.",
+      "contact": {
+        "website": "https://terra-c.co.il/",
+        "phone": "04-6267576",
+        "email": "sales@terra-c.co.il",
+        "instagram": "https://www.instagram.com/terracaesarea/"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם עם קירות זכוכית בתוך גינה גדולה, בפארק העסקים הצפוני של קיסריה ליד העתיקות. מתאים לאירועים מ-300 מוזמנים ומעלה, עם חניה בשפע.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/302265160",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://terra-c.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "ykby-bnymynh-bnymynh",
       "name": "יקבי בנימינה",
@@ -2845,19 +2881,39 @@
       "region": "haifa",
       "lat": 32.521065,
       "lng": 34.944461,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבנימינה.",
+      "kashrut": "rabbanut",
+      "contact": {
+        "website": "https://www.binyaminawines.co.il/",
+        "instagram": "https://www.instagram.com/binyaminawinery/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "מרכז המבקרים של יקב בנימינה, במבנה משוחזר בן כ-100 שנה בלב המושבה, עם ארבעה אולמות לאירועים קטנים ובינוניים של 50 עד 250 משתתפים. מטבח כשר בשרי וחלבי (רבנות בנימינה).",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/3724738901",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.binyaminawines.co.il/private-events/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "halls",
+          "name": "ארבעת האולמות",
+          "kind": "indoor",
+          "capacity_max": 250,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 50
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -2886,7 +2942,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "krmlh-mvatzh-azvryt-zbvlvn",
       "name": "כרמלה",
@@ -2897,11 +2953,18 @@
       "lat": 32.744479,
       "lng": 35.074354,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.carmelayagur.co.il/",
+        "phone": "04-903-7000",
+        "email": "carmelayagur@gmail.com",
+        "facebook": "https://www.facebook.com/carmelayagur/",
+        "instagram": "https://www.instagram.com/carmelayagur/"
+      },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "אולם ביגור.",
+      "description": "בית וחצר לאירועים בחורשת אקליפטוס בקיבוץ יגור, למרגלות הכרמל, עם מטבח שמבשל מתוצרת העמק. הבית והחצר ערוכים לעד כ-500 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/10964842208",
@@ -2912,9 +2975,14 @@
           "url": "https://www.openstreetmap.org/way/112665857",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.carmelayagur.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {

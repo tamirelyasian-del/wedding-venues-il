@@ -193,3 +193,9 @@
 - Duplicates removed (351 → 349): a second "ארמונות אור" listing at מרכז ספיר 5, and "גני אליזה" (b144), the same venue as אולמי אליזה/ROCCA.
 - Venues to check: אסמביה בנימינה is a historic farm courtyard with small events, and easy suspects it closed for good. קאלה in Rishon LeZion (OpenStreetMap only) is probably unrelated to קאלה Haifa.
 - Not searched: טרקלין אירועים ברמה אחרת, מומנט and י.מ. אירועים (Ma'ale Adumim), ASTRA (Mevaseret), לה-בל, טנטור, אנטריקוט, שמחת יעקב, רב טובך (Jerusalem), על הים (Hof HaCarmel, no address), אדם וחוה (Haifa, no address).
+
+## 2026-12-07 — verification pass 2, batch 19 (search queue, Binyamina, Caesarea, Yagur, Haifa)
+- Search queue (15, marked). From own site (high): בורג' בנימינה (burge-binyamina.com, lawn terraces for 600 seated around a historic khan, accessible), כרמלה יגור (carmelayagur.co.il, house and yard for up to about 500), גן החורשה יגור (hahorsha.co.il, a separate venue in Kibbutz Yagur), טרה קיסריה (terra-c.co.il, from 300 guests; it is in קיסריה at החרש 1, not Binyamina, so the city was fixed by hand), יקבי בנימינה (binyaminawines.co.il, four halls for 50–250, rabbanut Binyamina, accessible).
+- Removed (349 → 348): "גדר וגן חיפה", a stage and event-equipment supplier, not a venue.
+- Venues to check: חצר הבאר זכרון יעקב's own Facebook page links to agadat-deshe.co.il, so it may belong to the owners of אגדת דשא (a separate place, about 13 km away).
+- Not searched: LUNA אור עקיבא, White פרדס חנה, אחוזת הכרמל, אולמי אלמוג and אודיטוריום רפופורט (Haifa), and הגן בעתיקות קיסריה, כוכב הים and שונית (Hof HaCarmel, no address).
