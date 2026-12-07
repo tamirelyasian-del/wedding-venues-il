@@ -82,4 +82,4 @@
 - b144 cards (`--n 300`): 43 read (the rest were read within 30 days) → 0 kashrut, 1 contact (TRIO Facebook), 0 spaces; 4 venues got the accessible tag.
 - Enriched: 2 (+43 from b144 cards). New: 0.
 - Venues to check: סער חי is stored at "נהריה", but its own site places the hall at Hof Betzet. A person should check the address and coordinates. סיטי הול ירושלים is still on an expired domain; the venue may have closed.
-- Code to fix: `site-facts` read 50 pages for the mekomot-eruim link, although the default is 4 pages. Check the `--pages` handling. Add mekomot-eruim.co.il and mitchatnim.co.il to the directory-domain list.
+- Code to fix: `site-facts` read 50 pages for the mekomot-eruim link, although the default is 4 pages. Without `--pages`, `args[args.indexOf('--pages') + 1]` is the URL itself, so `maxPages` becomes NaN and there is no page limit. Every run tonight was affected (up to 12 pages per site), which is over the ~60-fetch budget. Add mekomot-eruim.co.il and mitchatnim.co.il to the directory-domain list.
