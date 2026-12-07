@@ -118,4 +118,5 @@
 ## 2026-12-07 — verification pass 2, batch 7 (search queue, south)
 - Search queue (15, marked). From own site (high): אפריון קריית גת (apiryon-events.co.il, בד"ץ הרב מחפוד, accessible), אגמים באר שבע (agamim-events.co.il, halls of 1,000 and 500 and a garden of 400; address הקישון 32, not 22), הטירה הכחולה אשדוד = בלו קאסל (bluecastle.co.il, halls of 800, 400 and 300 plus a henna hall of 280; the site gives נורדאו 20, b144 gave שד' משה דיין 20), ארמון זהרה (zahara.co.il, up to 400, rabbanut Be'er Sheva; the stored "mehadrin" was wrong), אודיסאה (odisea.idoido.co.il, up to 1,100, next to the Leonardo hotel).
 - Medium: קלרה קריית גת (phone, Instagram), אדורה דימונה (phone, Instagram), ליאם שדרות (up to 350, Facebook).
-- No official site: אולמי מרסל וניו (marcelle-venue.co.il does not exist), אולמי דניאל דימונה, איבנט אשדוד. Not venues to search by name: בסונוב תמרה, דהן שלמה. Already done in batch 6: לשם, הינומה.
+- No official site: אולמי מרסל וניו (marcelle-venue.co.il does not exist), אולמי דניאל דימונה (directories only, המלאכה 3), איבנט אשדוד (b144 only).
+- Possible new venue for discovery: גני דניאל דימונה (ganeydaniel.com, התעשייה 1), a different business from אולמי דניאל. Not venues to search by name: בסונוב תמרה, דהן שלמה. Already done in batch 6: לשם, הינומה.
