@@ -69,7 +69,11 @@
       "hmrpst-avlm-ayrvaym-vmsadh-bt-ym": "2026-12-07",
       "sar-chy-nvpsh-vayrvaym-nhryh": "2026-12-07",
       "achvzt-dvd-bglbva-gn-vavlm-ayrvaym-malh-glbva": "2026-12-07",
-      "avlmy-atzvlt-hamk-apvlh": "2026-12-07"
+      "avlmy-atzvlt-hamk-apvlh": "2026-12-07",
+      "kyytryng-klypsv-rmlh": "2026-12-01",
+      "pasha-palace-banh": "2026-12-01",
+      "avlm-aylt-shrh-ash-kvdsh-byt-shmsh-byt-shmsh": "2026-12-01",
+      "hynvmh-gn-ayrvaym-bar-shba": "2026-12-01"
     },
     "search": {
       "avlm-ayrvaym-lvd": "2026-12-03",
@@ -284,6 +288,148 @@
       "dhn-shlmh-ashdvd": "2026-12-07",
       "htyrh-hkchvlh-avlm-ayrvaym-ashdvd": "2026-12-07",
       "hynvmh-gn-ayrvaym-bar-shba": "2026-12-07"
+    }
+  },
+  "unreachable_sites": {
+    "avryanh-ayrva-mhagdvt-avr-yhvdh": {
+      "url": "http://www.oryana.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "arystv-mtchm-arvaym-vknsym-rashvn-ltzyvn": {
+      "url": "https://www.aristo-events.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "hmrpst-bt-ym-bt-ym": {
+      "url": "http://hamirpeset.com/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "vvst-ayrvay-bvtyk-rashvn-ltzyvn": {
+      "url": "https://www.westevents.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "chvvt-alnby-bar-yakb": {
+      "url": "http://www.alenby.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "mvnstvn-avlmvt-ayrvaym-rashvn-ltzyvn": {
+      "url": "http://moon-stone.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "myypl-gn-ayrvaym-ptch-tkvvh": {
+      "url": "http://www.maple-g.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "praysv-ayrvaym-rashvn-ltzyvn": {
+      "url": "http://paraiso.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "riya-ptch-tkvvh": {
+      "url": "https://riya.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "skvyh-malh-hchmyshh-malh-hchmyshh": {
+      "url": "http://www.maale5.co.il/?p=20",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "byt-hlvrdym-tl-mvnd": {
+      "url": "https://www.lordim.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "hkyv-hrtzlyh": {
+      "url": "http://www.the-q.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "vynv-svkh-hrtzlyh-b": {
+      "url": "https://www.vinosocca.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "avlm-aylt-shrh-ash-kvdsh-byt-shmsh-byt-shmsh": {
+      "url": "https://event-venue-1079.business.site/?m=true",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "btzla-hhr-mchsyh": {
+      "url": "https://www.bezzelahahar.com/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "hrmvnyh-bgn-avlm-ayrvaym-gdrh": {
+      "url": "https://harmoniabaga.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "class-klas-ayrvaym-am-styyl-gn-ybnh": {
+      "url": "http://www.classevents.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "gardn-hvl-gn-vavlm-ayrvaym-bar-shba": {
+      "url": "http://www.garden-hall.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "hynvmh-gn-ayrvaym-bar-shba": {
+      "url": "http://hinuma.index.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "mmyla-avlm-vgn-arvaym-ashdvd": {
+      "url": "https://mamila.co.il/",
+      "checked": "2026-12-01",
+      "reason": "blocks the scanner user agent (502)"
+    },
+    "tbl-mrkz-ayrvaym-bar-shba": {
+      "url": "https://www.tevel10.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "algryh-ayrvaym-tl-abyb-ypv": {
+      "url": "http://alegria.mitchatnim.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "gpna-ayrvaym-mlvn-bvtyk-bny-brk": {
+      "url": "https://www.gafna.net/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "dvtz-h-vylh-tl-abyb-ypv": {
+      "url": "http://www.duce.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "hgn-havrbny-tl-abyb-ypv": {
+      "url": "http://haoman17.mefik.co.il/",
+      "checked": "2026-12-01",
+      "reason": "no response through the proxy (502 / timeout)"
+    },
+    "kyytryng-klypsv-rmlh": {
+      "url": "http://kalipso.b144websites.co.il/",
+      "checked": "2026-12-01",
+      "reason": "site returns a server error page (500)"
+    },
+    "avlmy-lshm-hmchvdshym-ashklvn": {
+      "url": "https://smahot.co.il/business/%D7%90%D7%95%D7%9C%D7%9D-%D7%9C%D7%A9%D7%9D/",
+      "checked": "2026-12-01",
+      "reason": "link redirects to a blocklist page, not the venue"
+    },
+    "pasha-palace-banh": {
+      "url": "https://www.facebook.com/PashaPalace1992/",
+      "checked": "2026-12-01",
+      "reason": "Facebook page behind a login wall"
     }
   }
 }

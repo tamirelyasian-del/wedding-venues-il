@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:20:57.510Z",
+  "updated": "2026-12-07T00:22:18.160Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -4298,7 +4298,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "kdma-nvvh-ayln-mvatzh-azvryt-mth-yhvdh",
       "name": "קדמא נווה אילן",
@@ -4313,12 +4313,13 @@
         "website": "https://kedma-garden.com/",
         "email": "info@kedma-garden.com",
         "instagram": "https://www.instagram.com/kedmagarden/",
-        "facebook": "https://www.facebook.com/kedmagardenevent"
+        "facebook": "https://www.facebook.com/kedmagardenevent",
+        "phone": "02-570-0171"
       },
       "features": [
         "parking"
       ],
-      "description": "גן ומבנה אירועים מודולרי בהרי ירושלים, עד 900 אורחים באירוע פרטי, עם חניה ל-700 רכבים.",
+      "description": "גן ואולם אירועים בהרי ירושלים עם נוף למישור החוף, עד 900 אורחים באירוע פרטי ועד 1,500 בקוקטייל. יש חניון של כ-700 מקומות בשני מפלסים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/6620918985",
@@ -4329,19 +4330,25 @@
           "url": "https://kedma-garden.com/",
           "name": "אתר המקום",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://kedma-garden.com/about/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-01"
         }
       ],
       "confidence": "high",
       "spaces": [
         {
           "id": "main",
-          "name": "הגן והמבנה",
+          "name": "גן ואולם קדמא",
           "kind": "mixed",
           "capacity_max": 900,
           "features": [],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_notes": "באתר מוצגת תעודת כשרות (סוג ההשגחה לא צוין)"
     },
     {
       "first_seen": "2026-12-01",
@@ -4978,7 +4985,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "stvry-apvlh",
       "name": "סטורי",
@@ -4992,12 +4999,13 @@
       "contact": {
         "website": "https://events-story.co.il/",
         "instagram": "https://www.instagram.com/storyafula/",
-        "facebook": "https://www.facebook.com/StoryAfula/"
+        "facebook": "https://www.facebook.com/StoryAfula/",
+        "email": "Barbor1010@gmail.com"
       },
       "features": [
         "parking"
       ],
-      "description": "אולם קטן בעפולה לאירועים של עד 150 איש.",
+      "description": "אולם קטן בעפולה לאירועים של עד 150 איש, עם מטבח חוץ כשר.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13904473132",
@@ -5014,14 +5022,14 @@
       "spaces": [
         {
           "id": "main",
-          "name": "האולם",
+          "name": "אולם סטורי",
           "kind": "indoor",
           "capacity_max": 150,
           "features": [],
           "pricing": []
         }
       ],
-      "kashrut_cert": "בהשגחת הרבנות עפולה"
+      "kashrut_cert": "כשר מטעם הרבנות המקומית"
     },
     {
       "first_seen": "2026-12-07",
@@ -5329,7 +5337,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-hshrvn-kpr-sba",
       "name": "אולמי השרון",
@@ -5342,12 +5350,13 @@
       "kashrut": "unknown",
       "contact": {
         "website": "https://www.ulamey-sharon.co.il/",
-        "facebook": "https://www.facebook.com/ulamey.hasharon/"
+        "facebook": "https://www.facebook.com/ulamey.hasharon/",
+        "phone": "077-2313198"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם בכפר סבא.",
+      "description": "מרכז אירועים בכניסה לכפר סבא, ליד צומת רעננה, עם שלושה אולמות בגדלים שונים עד 700 מוזמנים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/296408149",
@@ -5361,8 +5370,33 @@
         }
       ],
       "confidence": "high",
-      "spaces": [],
-      "kashrut_notes": "התפריט כשר, עם אפשרות לבחור מהדרין או גלאט"
+      "spaces": [
+        {
+          "id": "hall-200",
+          "name": "אולם עד 200 איש",
+          "kind": "indoor",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-400",
+          "name": "אולם עד 400 איש",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-700",
+          "name": "אולם עד 700 איש",
+          "kind": "indoor",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_notes": "לפי האתר התפריט כשר, עם אפשרות למהדרין ולגלאט"
     },
     {
       "first_seen": "2026-12-01",
@@ -5574,8 +5608,8 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "status": "active",
+      "last_verified": "2026-12-07",
+      "status": "uncertain",
       "id": "bvgy-klab-hrtzlyh-b",
       "name": "בוגי קלאב",
       "type": "hall",
@@ -5595,6 +5629,11 @@
         {
           "url": "https://www.openstreetmap.org/node/1829577151",
           "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.boogy.co.il/",
+          "name": "הדומיין משמש כיום פורטל בת מצווה ולא את המקום",
           "accessed": "2026-12-01"
         }
       ],
@@ -5986,7 +6025,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "lvay-ayrvaym-prdsyh",
       "name": "לואי אירועים",
@@ -6005,7 +6044,7 @@
       "features": [
         "parking"
       ],
-      "description": "אולם בוטיק עם חצר בפרדסיה לאירועים קטנים של עד 160 איש.",
+      "description": "אולם בוטיק קטן בפרדסיה עם חצר, לאירועים של עד 160 איש, וחניה חופשית.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13114696906",
@@ -6022,13 +6061,14 @@
       "spaces": [
         {
           "id": "main",
-          "name": "אולם וחצר",
+          "name": "חצר ואולם",
           "kind": "mixed",
           "capacity_max": 160,
           "features": [],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_notes": "לפי האתר מטבח שף כשר"
     },
     {
       "first_seen": "2026-12-04",

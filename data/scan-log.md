@@ -64,3 +64,12 @@
 - Enriched: 1. New: 16.
 - Venues to check: מופת יהוד is the Mofet culture hall (a venue for shows), probably not a wedding venue. Possible duplicates: "המרפסת" and "המרפסת בת ים" (both Bat Yam); "גני סאם", "אקסייט אירועים" and "דניאל את מייקל" (all at החרושת 6, אור יהודה); "כוכב סגול" and "מ.ס.ר שילת" (both at שמחה הולצברג 16, רמלה). Earlier ones are still open: אליסון ×2 in Ramla, הרודיון/תרין.
 - Code to fix: add mekomot-eruim.co.il and linot.co.il to the directory-domain list so they go to the search queue. Consider a validate warning for two venues that share an exact address. The site queue is nearly empty while venues wait for their 14-day retry, so most of the night's value now comes from discovery.
+
+## 2026-12-01 — own-site verification pass (41 sites)
+- Sites checked with `site-facts`: 41 (venues with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum, Riverside done earlier; Luk Rehovot skipped, its link goes to zeazo.cn).
+- Verified from own site with capacity (confidence high): Ulamey HaSharon (3 halls, 200/400/700), Kedma Neve Ilan (900), Louie Pardesia (160), Story Afula (150).
+- Contact / social / address from own site only: Luca, Sharonit, Pavilion Jerusalem, HaGiva, Arugot Bosem, Shmurata.
+- Status set to uncertain: Boogy Club (boogy.co.il is now a bat-mitzvah portal, not the venue).
+- No usable facts: Maskit 3 (empty page), Gan HaPekan (site describes catering / ready food only).
+- Unreachable: 28 sites (listed in `data/scan-state.json` → `unreachable_sites`). 25 give no response through the proxy or block the scanner; Kalipso returns a 500 page; Ulamey Lesham's link redirects to a blocklist page; Pasha Palace is a Facebook page behind login.
+- b144 cards: 115 read → no new kashrut, contact or capacity (first pass already took them); 16 venues got the accessible tag.
