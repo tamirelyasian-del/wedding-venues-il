@@ -81,3 +81,11 @@
 - Medium (two sources agree): Fiesta ראשל"צ rooftop up to ~120, covered in winter; המרפסת אור יהודה Instagram + phone; נוף עלית address שדרות יחזקאל 2, מודיעין עילית; קמפוס ראדין has guest rooms (lodging).
 - No official site found: בת קול בת ים, עמרן אשדוד, בית הדבש נס ציונה. Skipped: זילברמן רחל (עו"ד) is a lawyer's office, not a venue (should be removed); קסנדו פתח תקווה is probably a duplicate of קסאנאדו.
 - Venues to check: אולמי קליפסו רמלה — several directories and Waze give קהילת דטרויט 1 while המעפילים is stored. מילא's site says it works with kosher caterers, while mehadrin is stored from the index. נוף עלית is filed under מטה בנימין but its address is in Modiin Illit.
+
+## 2026-12-07 — verification pass 2, batch 2 (venues whose sites were gone)
+- Googled the venues behind the dead or unreachable sites from batch 1.
+- New official sites found and read (high): מונסטון → moon-events.co.il (now "מון אירועים", up to 300); RIYA → riya-events.co.il (up to 300); הרמוניה בגן → harmoniabagan.co.il (the stored domain had a typo; halls קלאס 900 and קלאב 450, weddings from 250); תבל באר שבע → tevel-event.co.il (rabbanut per the Beer Sheva religious council list; no capacity on the site); גפנא → gafna.org.il (2 halls of 270 and 170, 60 rooms, mehadrin Rav Landau); חוות אלנבי → alenby-events.co.il (Netzer Sereni, up to 350, Gezer rabbanut); סקויה → sakoya-events.co.il (badatz Yoreh Deah).
+- Medium (two sources agree, or the venue's own social account): אוריאנה (phone, Instagram), אריסטו (Instagram), ווסט (up to 150, Instagram), קלאס גן יבנה (phone), המרפסת בת ים (phone), הקיו (garden up to 700 at Kibbutz Glil Yam, Instagram, Facebook), בצלע ההר (Instagram).
+- Closed: וינו סוקה הרצליה — its own Facebook page says it is closing, and its domain no longer exists.
+- Dead website links removed (domain gone or disconnected, no replacement found): oryana, aristo-events, westevents, lordim, vinosocca, classevents, garden-hall, duce, bezzelahahar, hamirpeset.com.
+- Venues to check: בית הלורדים תל מונד and דוצ'ה וילה show no current site or recent activity (maybe closed; בית מלצ'ט now operates in Tel Mond). אריסטו: Instagram says halls of 700 and 220, a portal says 800 and 220, so no sizes were recorded. Possible duplicate: אדל אירועים and מונסטון/מון are both at פלוטיצקי 18, ראשון לציון. Not searched yet: אולם אילת שרה בית שמש.

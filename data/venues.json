@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:26:59.639Z",
+  "updated": "2026-12-07T20:30:25.565Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -491,7 +491,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avryanh-ayrva-mhagdvt-avr-yhvdh",
       "name": "אוריאנה - אירוע מהאגדות , מהאגדות, אולם ארועים",
@@ -503,9 +503,9 @@
       "lng": 34.849869,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8616213",
-        "website": "http://www.oryana.co.il/",
-        "facebook": "https://www.facebook.com/oryana11/"
+        "phone": "03-634-5500",
+        "facebook": "https://www.facebook.com/oryana11/",
+        "instagram": "https://www.instagram.com/oriyana_events/"
       },
       "features": [
         "accessible"
@@ -521,9 +521,19 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134575645D491D0410/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/oriyana_events/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://10comm.com/",
+          "name": "טנקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -717,7 +727,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "arystv-mtchm-arvaym-vknsym-rashvn-ltzyvn",
       "name": "אריסטו מתחם ארועים וכנסים",
@@ -729,7 +739,7 @@
       "lng": 34.764107,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.aristo-events.co.il/"
+        "instagram": "https://www.instagram.com/aristo.events/"
       },
       "features": [],
       "description": "אולם בראשון לציון.",
@@ -738,9 +748,14 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D481C0C104D/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/aristo.events/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -1148,9 +1163,7 @@
       "lat": 32.018617,
       "lng": 34.738612,
       "kashrut": "rabbanut",
-      "contact": {
-        "website": "http://hamirpeset.com/"
-      },
+      "contact": {},
       "features": [],
       "description": "אולם בבת ים.",
       "sources": [
@@ -1218,7 +1231,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hmrpst-bt-ym-bt-ym",
       "name": "המרפסת בת ים",
@@ -1230,7 +1243,8 @@
       "lng": 34.73906,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "https://he-il.facebook.com/hamirpesetbatyam/"
+        "facebook": "https://he-il.facebook.com/hamirpesetbatyam/",
+        "phone": "03-5521675"
       },
       "features": [],
       "description": "אולם בבת ים.",
@@ -1249,9 +1263,19 @@
           "url": "https://www.barbatmitzva.co.il/places-events-event-halls/the-balcony-bat-yam/",
           "name": "www.barbatmitzva.co.il",
           "accessed": "2026-12-03"
+        },
+        {
+          "url": "https://he-il.facebook.com/hamirpesetbatyam/",
+          "name": "Facebook",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.t.co.il/",
+          "name": "T.co.il",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -1331,7 +1355,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "vvst-ayrvay-bvtyk-rashvn-ltzyvn",
       "name": "ווסט אירועי בוטיק",
@@ -1343,7 +1367,7 @@
       "lng": 34.759762,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.westevents.co.il/"
+        "instagram": "https://www.instagram.com/west_event_/"
       },
       "features": [],
       "description": "אולם בראשון לציון.",
@@ -1352,10 +1376,29 @@
           "url": "https://www.openstreetmap.org/node/9740626099",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.hafakot.co.il/",
+          "name": "מקומות מיוחדים לאירועים",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -1437,7 +1480,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "chvvt-alnby-bar-yakb",
       "name": "חוות אלנבי",
@@ -1446,21 +1489,42 @@
       "region": "center",
       "lat": 31.925794,
       "lng": 34.827328,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
-        "website": "http://www.alenby.co.il/"
+        "website": "https://www.alenby-events.co.il/",
+        "phone": "055-453-9725",
+        "instagram": "https://www.instagram.com/alenby_estate/",
+        "facebook": "https://www.facebook.com/alenby.estate"
       },
-      "features": [],
-      "description": "וילה / אחוזה בבאר יעקב.",
+      "features": [
+        "parking"
+      ],
+      "description": "חווה היסטורית בנצר סרני ליד באר יעקב, לחתונות ואירועים קטנים עד 350 אורחים, בשילוב פנים וחוץ.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/944696847",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.alenby-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "אולם השיטה ובית אלנבי",
+          "kind": "mixed",
+          "capacity_max": 350,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "address": "נצר סרני",
+      "kashrut_cert": "רבנות מועצה אזורית גזר; אפשרות למנות גלאט"
     },
     {
       "first_seen": "2026-12-03",
@@ -1568,7 +1632,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "mvnstvn-avlmvt-ayrvaym-rashvn-ltzyvn",
       "name": "מונסטון אולמות אירועים",
@@ -1580,26 +1644,31 @@
       "lng": 34.81132,
       "kashrut": "mehadrin",
       "contact": {
-        "phone": "076-8019964",
-        "website": "http://moon-stone.co.il/"
+        "phone": "073-7791639",
+        "website": "https://moon-events.co.il/"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם בראשון לציון, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 300 אורחים.",
+      "description": "אולם בראשון לציון (מון אירועים, לשעבר מון סטון) לאירועים עד 300 אורחים, עם אפשרות לכשרות גלאט.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4A1D00174D746159/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://moon-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
-          "kind": "mixed",
+          "kind": "indoor",
           "capacity_max": 300,
           "features": [
             "outdoor_chuppah"
@@ -2333,7 +2402,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -2345,26 +2414,34 @@
       "lng": 34.896347,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://riya.co.il/",
-        "facebook": "https://www.facebook.com/Riya-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-1681079468871255/"
+        "website": "https://riya-events.co.il/",
+        "facebook": "https://www.facebook.com/Riya-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-1681079468871255/",
+        "phone": "055-4558707",
+        "instagram": "https://www.instagram.com/riya_events/"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "גן אירועים בפתח תקווה, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 300 אורחים.",
+      "description": "אולם בוטיק בשכונת סגולה בפתח תקווה, לאירועים עד 300 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D49170D12447963544F/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://riya-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
-          "name": "הגן",
-          "kind": "outdoor",
+          "name": "האולם",
+          "kind": "indoor",
           "capacity_max": 300,
           "features": [
             "outdoor_chuppah"
@@ -4414,7 +4491,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "skvyh-malh-hchmyshh-malh-hchmyshh",
       "name": "סקויה מעלה החמישה",
@@ -4423,15 +4500,16 @@
       "region": "jerusalem",
       "lat": 31.816251,
       "lng": 35.116727,
-      "kashrut": "unknown",
+      "kashrut": "badatz",
       "contact": {
         "website": "https://www.sakoya-events.co.il/",
-        "phone": "+972-2-5331331"
+        "phone": "072-3902242",
+        "email": "itamarco77@gmail.com"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם במעלה החמישה.",
+      "description": "גן ואולם אירועים במעלה החמישה על שטח של כ-12 דונם מול הרי ירושלים. כשר בבד\"ץ יורה דעה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/8397060847",
@@ -4442,10 +4520,16 @@
           "url": "https://www.openstreetmap.org/way/283998708",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [],
+      "kashrut_cert": "בד\"ץ יורה דעה"
     },
     {
       "first_seen": "2026-12-01",
@@ -5804,9 +5888,7 @@
       "lat": 32.24707,
       "lng": 34.899357,
       "kashrut": "unknown",
-      "contact": {
-        "website": "https://www.lordim.co.il/"
-      },
+      "contact": {},
       "features": [],
       "description": "אולם בתל מונד.",
       "sources": [
@@ -5991,18 +6073,20 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hkyv-hrtzlyh",
       "name": "הקיו",
-      "type": "hall",
+      "type": "garden",
       "city": "הרצליה",
       "region": "sharon",
       "lat": 32.157251,
       "lng": 34.828102,
       "kashrut": "unknown",
       "contact": {
-        "website": "http://www.the-q.co.il/"
+        "website": "http://www.the-q.co.il/",
+        "instagram": "https://www.instagram.com/q_glil_yam/",
+        "facebook": "https://www.facebook.com/theq.glilyam"
       },
       "features": [],
       "description": "אולם בהרצליה.",
@@ -6011,10 +6095,32 @@
           "url": "https://www.openstreetmap.org/way/716903939",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://iplan.co.il/",
+          "name": "iPlan",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://baeem.co.il/",
+          "name": "באים",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "garden",
+          "name": "הגן",
+          "kind": "outdoor",
+          "capacity_max": 700,
+          "features": [
+            "outdoor_chuppah"
+          ],
+          "pricing": []
+        }
+      ],
+      "address": "קיבוץ גליל ים"
     },
     {
       "first_seen": "2026-12-04",
@@ -6090,8 +6196,8 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
-      "status": "active",
+      "last_verified": "2026-12-07",
+      "status": "closed",
       "id": "vynv-svkh-hrtzlyh-b",
       "name": "וינו סוקה - גן ארועים",
       "type": "garden",
@@ -6102,7 +6208,6 @@
       "lng": 34.80805,
       "kashrut": "rabbanut",
       "contact": {
-        "website": "https://www.vinosocca.co.il/",
         "facebook": "http://www.facebook.com/vino.socca?sk=info"
       },
       "features": [
@@ -6119,9 +6224,14 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340746C5441130517/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "http://www.facebook.com/vino.socca",
+          "name": "Facebook",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -7416,7 +7526,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "btzla-hhr-mchsyh",
       "name": "בצלע ההר",
@@ -7428,7 +7538,7 @@
       "lng": 35.010623,
       "kashrut": "unknown",
       "contact": {
-        "website": "https://www.bezzelahahar.com/"
+        "instagram": "https://www.instagram.com/bezzelahahar/"
       },
       "features": [],
       "description": "אולם במחסיה.",
@@ -7437,9 +7547,14 @@
           "url": "https://www.openstreetmap.org/node/8974131138",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/bezzelahahar/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -7617,7 +7732,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hrmvnyh-bgn-avlm-ayrvaym-gdrh",
       "name": "הרמוניה בגן - אולם אירועים",
@@ -7627,35 +7742,52 @@
       "region": "shfela",
       "lat": 31.817531,
       "lng": 34.785101,
-      "kashrut": "mehadrin",
+      "kashrut": "rabbanut",
       "contact": {
-        "phone": "08-8682282",
-        "website": "https://harmoniabaga.co.il/"
+        "phone": "08-868-2282",
+        "website": "https://www.harmoniabagan.co.il/",
+        "email": "info@harmoniabagan.co.il",
+        "facebook": "https://www.facebook.com/harmoniabagan/",
+        "instagram": "https://www.instagram.com/harmonia_bagan/"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "גן אירועים בגדרה, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 800 אורחים.",
+      "description": "מתחם בצומת כנות ליד גדרה עם גן של כ-12 דונם ושני אולמות, עד 450 ועד 900 אורחים. חתונות מ-250 מוזמנים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0C154C7267554B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.harmoniabagan.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
-          "id": "main",
-          "name": "הגן",
-          "kind": "outdoor",
-          "capacity_max": 800,
-          "features": [
-            "outdoor_chuppah"
-          ],
+          "id": "class",
+          "name": "אולם קלאס",
+          "kind": "indoor",
+          "capacity_max": 900,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 250
+        },
+        {
+          "id": "club",
+          "name": "אולם קלאב",
+          "kind": "indoor",
+          "capacity_max": 450,
+          "features": [],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "רבנות מקומית; אפשרות לגלאט ולהשגחות נוספות"
     },
     {
       "first_seen": "2026-12-01",
@@ -8183,8 +8315,8 @@
       "lng": 34.707152,
       "kashrut": "unknown",
       "contact": {
-        "website": "http://www.classevents.co.il/",
-        "facebook": "https://www.facebook.com/Class-%D7%A7%D7%9C%D7%90%D7%A1-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%9D-%D7%A1%D7%98%D7%99%D7%99%D7%9C-295289404205078/"
+        "facebook": "https://www.facebook.com/Class-%D7%A7%D7%9C%D7%90%D7%A1-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%9D-%D7%A1%D7%98%D7%99%D7%99%D7%9C-295289404205078/",
+        "phone": "052-4024402"
       },
       "features": [],
       "description": "אולם בגן יבנה.",
@@ -8193,9 +8325,19 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A11031041/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.d.co.il/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://ganyavnez.co.il/",
+          "name": "GanYavnez",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -8868,7 +9010,6 @@
       "lng": 34.816602,
       "kashrut": "rabbanut",
       "contact": {
-        "website": "http://www.garden-hall.co.il/",
         "instagram": "https://www.instagram.com/garden_hall_events/",
         "facebook": "https://www.facebook.com/gardenhallBS",
         "phone": "052-4887070"
@@ -9753,7 +9894,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "tbl-mrkz-ayrvaym-bar-shba",
       "name": "תבל מרכז אירועים",
@@ -9763,10 +9904,13 @@
       "region": "south",
       "lat": 31.244431,
       "lng": 34.779326,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
         "phone": "08-6105550",
-        "website": "https://www.tevel10.co.il/"
+        "website": "https://tevel-event.co.il/",
+        "email": "tevel2010@bezeqint.net",
+        "facebook": "https://www.facebook.com/tevelfood/",
+        "instagram": "https://www.instagram.com/tevelfood/"
       },
       "features": [],
       "description": "אולם בבאר שבע. לפי האינדקס: 60–450 אורחים.",
@@ -9775,9 +9919,19 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C02124475605849/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://tevel-event.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://mdb7.org.il/",
+          "name": "המועצה הדתית באר שבע",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
@@ -10617,20 +10771,47 @@
       "lng": 34.837998,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://www.gafna.net/",
-        "phone": "0543334439"
+        "website": "https://gafna.org.il/",
+        "phone": "054-3334439",
+        "email": "gafna.e@gmail.com"
       },
-      "features": [],
-      "description": "אולם בבני ברק.",
+      "features": [
+        "lodging",
+        "parking"
+      ],
+      "description": "מלון בוטיק בבני ברק עם 60 חדרים ושני אולמות לאירועים עד 440 איש יחד, מותאם לציבור החרדי ולאירועים בהפרדה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4914041344766D594F/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://gafna.org.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall-1",
+          "name": "אולם 1",
+          "kind": "indoor",
+          "capacity_max": 270,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-2",
+          "name": "אולם 2",
+          "kind": "indoor",
+          "capacity_max": 170,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "בהשגחת הרב לנדאו"
     },
     {
       "first_seen": "2026-12-01",
@@ -10646,8 +10827,7 @@
       "lng": 34.778943,
       "kashrut": "unknown",
       "contact": {
-        "phone": "+97236877217",
-        "website": "http://www.duce.co.il/"
+        "phone": "+97236877217"
       },
       "features": [],
       "description": "וילה / אחוזה בתל־אביב–יפו.",
