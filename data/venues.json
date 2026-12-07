@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:30:25.565Z",
+  "updated": "2026-12-07T20:31:32.360Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -9427,7 +9427,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "lvrd-gardn-ashklvn",
       "name": "לורד גארדן",
@@ -9440,16 +9440,40 @@
       "kashrut": "unknown",
       "contact": {},
       "features": [],
-      "description": "גן אירועים באשקלון.",
+      "description": "גן ואולם אירועים במתחם פאוור סנטר באשקלון, לאירועים עד 700 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D481D011244/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://10comm.com/",
+          "name": "טנקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://rsrv.rest/",
+          "name": "rsrv",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.eventplaces.co.il/",
+          "name": "eventplaces",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "גן ואולם",
+          "kind": "mixed",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -9657,29 +9681,63 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "palasyv-ayrvaym-avpkym",
       "name": "פאלאסיו אירועים",
       "type": "hall",
-      "address": "הבנאים",
+      "address": "הבנאים 23, אופקים",
       "city": "אופקים",
       "region": "south",
       "lat": 31.313032,
       "lng": 34.630081,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://palacio.co.il/",
+        "email": "office@palacio.co.il",
+        "facebook": "https://www.facebook.com/palacioevents"
+      },
       "features": [],
-      "description": "אולם באופקים.",
+      "description": "מתחם אירועים באזור התעשייה של אופקים עם גן וחלל פנימי, בשלוש תצורות: עד 300, עד 600 ועד 1,200 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/4118392309",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://palacio.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "boutique",
+          "name": "מתחם בוטיק",
+          "kind": "mixed",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "classic",
+          "name": "מתחם קלאסיק",
+          "kind": "mixed",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "premium",
+          "name": "מתחם פרימיום",
+          "kind": "mixed",
+          "capacity_max": 1200,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",

@@ -89,3 +89,11 @@
 - Closed: וינו סוקה הרצליה — its own Facebook page says it is closing, and its domain no longer exists.
 - Dead website links removed (domain gone or disconnected, no replacement found): oryana, aristo-events, westevents, lordim, vinosocca, classevents, garden-hall, duce, bezzelahahar, hamirpeset.com.
 - Venues to check: בית הלורדים תל מונד and דוצ'ה וילה show no current site or recent activity (maybe closed; בית מלצ'ט now operates in Tel Mond). אריסטו: Instagram says halls of 700 and 220, a portal says 800 and 220, so no sizes were recorded. Possible duplicate: אדל אירועים and מונסטון/מון are both at פלוטיצקי 18, ראשון לציון. Not searched yet: אולם אילת שרה בית שמש.
+
+## 2026-12-07 — verification pass 2, batch 3 (search queue, south)
+- Search queue (15, marked): the first 4 had just been done in batch 2. Of the other 11 (mostly OpenStreetMap entries in the south):
+  - פאלאסיו אופקים → palacio.co.il (high): three set-ups of 300, 600 and 1,200 guests; address הבנאים 23.
+  - לורד גארדן אשקלון (medium): garden and hall up to 700 (three directories agree).
+  - No official site: סיוויו אשקלון (Google suggests C View at Leonardo hotel, גולני 11, not confirmed as the same place), קונקורד אשדוד (conc.co.il is a different hall in Bnei Brak), אולמי פרידמאן אשדוד (directories say "אחוזת פרידמן", יהלום 4), האחוזה על הים אשדוד (only old pages). Not searched: the unnamed "אולם אירועים" in Shafir, גני בראשית תל שבע, לופט 114, צל מדבר.
+- Venues to check: דום אקספו (Dome X, Dead Sea) is a show and festival dome, probably not a wedding venue. The duplicate "המרפסת" (hmrpst-avlm-ayrvaym-vmsadh-bt-ym) and "המרפסת בת ים" are the same place.
+- Possible new venues for discovery (not in the data yet): טירה על הים אשדוד (tira-events.co.il, 50–380), אהובת הספן (sapanlove.co.il), קלואה אירועים אשדוד, אחוזת טל אשדוד (יהלום 4, up to 700).
