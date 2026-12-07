@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:09:13.124Z",
+  "updated": "2026-12-07T21:11:19.947Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -2450,7 +2450,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-alyzh-bnymynh-gbat-adh",
       "name": "אולמי אליזה",
@@ -2461,18 +2461,36 @@
       "lat": 32.546296,
       "lng": 34.957283,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://rocca-events.co.il/",
+        "facebook": "https://www.facebook.com/elysee.garden",
+        "instagram": "https://www.instagram.com/rocca_binyamina/"
+      },
       "features": [],
-      "description": "אולם בבנימינה - גבעת עדה.",
+      "description": "מתחם אירועים בין זכרון יעקב לבנימינה, שנקרא היום ROCCA (לשעבר גני אליזה). שני אולמות עם כניסות נפרדות, גנים וחופות מים, לאירועים עד 1,000 איש.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/286591194",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://rocca-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "שני האולמות",
+          "kind": "indoor",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-07",
@@ -2504,29 +2522,55 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-kalh-chyph",
       "name": "אולמי קאלה",
       "type": "hall",
-      "address": "יוליוס סימון",
+      "address": "יוליוס סימון 3, חיפה",
       "city": "חיפה",
       "region": "haifa",
       "lat": 32.81847,
       "lng": 35.053172,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.kala.co.il/",
+        "phone": "04-8725588",
+        "instagram": "https://www.instagram.com/kala_eruim/"
+      },
       "features": [],
-      "description": "אולם בחיפה.",
+      "description": "מתחם אירועים גדול במפרץ חיפה, עם אולם PRIME עד 1,000 מוזמנים, אולם MITOS באווירת קלאב עד 600, וגן לקבלת פנים וחופה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/191445308",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.kala.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "prime",
+          "name": "PRIME",
+          "kind": "indoor",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "mitos",
+          "name": "MITOS",
+          "kind": "indoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-07",
@@ -2627,37 +2671,6 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134075615F4F1C051B/",
           "name": "b144",
           "accessed": "2026-12-07"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
-      "status": "active",
-      "id": "gny-alyzh-bnymynh-gbat-adh",
-      "name": "גני אליזה",
-      "type": "garden",
-      "address": "אזור התעשיה, בנימינה גבעת עדה",
-      "city": "בנימינה גבעת עדה",
-      "region": "haifa",
-      "lat": 32.517078,
-      "lng": 34.955096,
-      "kashrut": "mehadrin",
-      "contact": {
-        "website": "https://ganey-elize.co.il/",
-        "phone": "076-8005832"
-      },
-      "features": [
-        "accessible"
-      ],
-      "description": "גן אירועים בבנימינה גבעת עדה, עם אפשרות לאירוע תחת כיפת השמים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C140115447465594C/",
-          "name": "b144",
-          "accessed": "2026-12-04"
         }
       ],
       "confidence": "low",
@@ -4016,45 +4029,6 @@
           "features": [
             "outdoor_chuppah"
           ],
-          "pricing": []
-        }
-      ]
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
-      "status": "active",
-      "id": "armvnvt-avr-yrvshlym",
-      "name": "ארמונות אור",
-      "type": "hall",
-      "address": "מרכז ספיר 5, ירושלים",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "lat": 31.768319,
-      "lng": 35.21371,
-      "kashrut": "mehadrin",
-      "contact": {
-        "phone": "076-8885493"
-      },
-      "features": [
-        "accessible"
-      ],
-      "description": "אולם בירושלים. לפי האינדקס: עד 400 אורחים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1C07114072645B4B/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "medium",
-      "spaces": [
-        {
-          "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
-          "capacity_max": 400,
-          "features": [],
           "pricing": []
         }
       ]

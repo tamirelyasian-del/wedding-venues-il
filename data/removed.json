@@ -16,5 +16,7 @@
   {"id": "mrkz-vvl-rmt-gn", "name": "מרכז וול", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"},
   {"id": "vvhal-knsym-vayrvaym-rmt-gn", "name": "ווהאל כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"},
   {"id": "avlmy-armvnvt-vvalf-yrvshlym", "name": "אולמי ארמונות וואלף", "city": "ירושלים", "duplicate_of": "avlmy-armvnvt-avr-yrvshlym", "reason": "ארמונות וולף was bought by Yad Ezra veShulamit and reopened as ארמונות אור, same building"},
-  {"id": "ay-sy-sy-yrvshlym-mbshrt-tzyvn", "name": "אי סי סי ירושלים", "city": "מבשרת ציון", "duplicate_of": "bnyyny-havmh-mrkz-hkvngrsym-hbyn-l-yrvshlym-yrvshlym", "reason": "ICC Jerusalem is the English name of בנייני האומה; searching found no separate venue by that name"}
+  {"id": "ay-sy-sy-yrvshlym-mbshrt-tzyvn", "name": "אי סי סי ירושלים", "city": "מבשרת ציון", "duplicate_of": "bnyyny-havmh-mrkz-hkvngrsym-hbyn-l-yrvshlym-yrvshlym", "reason": "ICC Jerusalem is the English name of בנייני האומה; searching found no separate venue by that name"},
+  {"id": "armvnvt-avr-yrvshlym", "name": "ארמונות אור", "city": "ירושלים", "duplicate_of": "avlmy-armvnvt-avr-yrvshlym", "reason": "Second listing of the same hall: Waze and directories give מרכז ספיר 5 for ארמונות אור and the former ארמונות וולף"},
+  {"id": "gny-alyzh-bnymynh-gbat-adh", "name": "גני אליזה", "city": "בנימינה גבעת עדה", "duplicate_of": "avlmy-alyzh-bnymynh-gbat-adh", "reason": "Same venue as אולמי אליזה, now called ROCCA; this b144 point is about 3 km off"}
 ]

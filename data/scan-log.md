@@ -187,3 +187,9 @@
 - Duplicate removed (352 → 351): "אי סי סי ירושלים" in Mevaseret Zion. ICC Jerusalem is the English name of בנייני האומה, and no separate venue by that name was found.
 - Not searched: היזדים, מונדיאל, סדיגורא, שירת הים, ספיר, סוכת דוד, תמיר, סאטמר (Jerusalem community halls), and "גן אירועים" in Gush Etzion (no name to search).
 - Venues to check: "The Pavilion Jerusalem" (pavilionjerusalem.com) may be a separate conference venue from פביליון מהדרין.
+
+## 2026-12-07 — verification pass 2, batch 18 (search queue, Jerusalem area and the north)
+- Search queue (15, marked). From own site (high): קאלה חיפה (kala.co.il, יוליוס סימון 3, PRIME up to 1,000 and MITOS up to 600, plus a garden), אולמי אליזה, now called ROCCA (rocca-events.co.il, two halls with separate entrances, up to 1,000).
+- Duplicates removed (351 → 349): a second "ארמונות אור" listing at מרכז ספיר 5, and "גני אליזה" (b144), the same venue as אולמי אליזה/ROCCA.
+- Venues to check: אסמביה בנימינה is a historic farm courtyard with small events, and easy suspects it closed for good. קאלה in Rishon LeZion (OpenStreetMap only) is probably unrelated to קאלה Haifa.
+- Not searched: טרקלין אירועים ברמה אחרת, מומנט and י.מ. אירועים (Ma'ale Adumim), ASTRA (Mevaseret), לה-בל, טנטור, אנטריקוט, שמחת יעקב, רב טובך (Jerusalem), על הים (Hof HaCarmel, no address), אדם וחוה (Haifa, no address).
