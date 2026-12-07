@@ -29,6 +29,8 @@ describe('link classification', () => {
     const { isDirectoryUrl, isSuspiciousUrl } = await import('../src/shared/extract');
     expect(isDirectoryUrl('https://www.barbatmitzva.co.il/places/x')).toBe(true);
     expect(isDirectoryUrl('https://www.facebook.com/venue')).toBe(true);
+    expect(isDirectoryUrl('https://mekomot-eruim.co.il/businesses/x')).toBe(true);
+    expect(isDirectoryUrl('https://www.linot.co.il/')).toBe(true);
     expect(isDirectoryUrl('https://www.vitrage.co.il/')).toBe(false);
     expect(isSuspiciousUrl('https://zeazo.cn/abc')).toBe(true);
     expect(isSuspiciousUrl('https://troya-garden.co.il/')).toBe(false);

@@ -4622,7 +4622,6 @@
       "kashrut": "rabbanut",
       "contact": {
         "phone": "076-8026702",
-        "website": "https://mekomot-eruim.co.il/businesses/Ahuzat-David-in-Gilboa",
         "instagram": "https://www.instagram.com/accounts/login/?next=/adavid.co.il/"
       },
       "features": [
@@ -4633,6 +4632,11 @@
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1601114371635C4F/",
           "name": "b144",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://mekomot-eruim.co.il/businesses/Ahuzat-David-in-Gilboa",
+          "name": "mekomot-eruim.co.il",
           "accessed": "2026-12-07"
         }
       ],
@@ -5045,8 +5049,7 @@
       "lng": 35.112629,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8620718",
-        "website": "https://www.linot.co.il/"
+        "phone": "076-8620718"
       },
       "features": [
         "accessible"
@@ -5056,6 +5059,11 @@
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4C1401104674665F40/",
           "name": "b144",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.linot.co.il/",
+          "name": "linot.co.il",
           "accessed": "2026-12-07"
         }
       ],

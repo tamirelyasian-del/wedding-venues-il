@@ -1,5 +1,5 @@
 import { mergeInto, mergeVenue } from '../scripts/merge';
-import { validateDb } from '../scripts/validate';
+import { validateDb, warnDb } from '../scripts/validate';
 import { loadDb } from '../scripts/lib';
 import { venue } from './fixtures';
 
@@ -52,6 +52,17 @@ describe('validation', () => {
   });
   it('rejects coordinates outside Israel', () => {
     expect(validateDb({ updated: 'x', venues: [venue({ lat: 40 })] }).length).toBeGreaterThan(0);
+  });
+  it('warns (without failing) when two venues share an exact address', () => {
+    const a = venue({ address: 'החרושת 6, רחובות' });
+    const b = venue({ id: 'other', name: 'שם אחר לגמרי', address: 'החרושת 6' });
+    const c = venue({ id: 'third', name: 'עוד שם', address: 'אזור התעשייה' });
+    const db = { updated: 'x', venues: [a, b, c] };
+    expect(validateDb(db)).toEqual([]);
+    const w = warnDb(db);
+    expect(w).toHaveLength(1);
+    expect(w[0]).toContain('other');
+    expect(w[0]).not.toContain('third');
   });
   it('the real database is valid', () => {
     expect(validateDb(loadDb())).toEqual([]);
