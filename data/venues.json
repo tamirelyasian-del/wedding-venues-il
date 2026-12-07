@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:54:48.717Z",
+  "updated": "2026-12-07T20:58:32.460Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -5454,7 +5454,7 @@
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avazys-ayrvaym-ad-200-aysh-chdrh",
       "name": "אואזיס - אירועים עד 200 איש",
@@ -5466,20 +5466,31 @@
       "lng": 34.916647,
       "kashrut": "mehadrin",
       "contact": {
-        "phone": "076-8105756"
+        "phone": "054-5502191",
+        "instagram": "https://www.instagram.com/oasis_events_/"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם בחדרה.",
+      "description": "מסעדה בחדרה שמארחת גם אירועים של עד כ-200 איש.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491002104675615A4E/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.instagram.com/oasis_events_/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -6018,7 +6029,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gn-ayrvaym-byar-chdrh",
       "name": "גן אירועים - ביער",
@@ -6028,9 +6039,16 @@
       "lat": 32.434726,
       "lng": 34.900702,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים בחדרה.",
+      "contact": {
+        "website": "https://www.bayaar.co.il/",
+        "phone": "1-700-50-30-10",
+        "facebook": "http://facebook.com/bayaar",
+        "instagram": "https://www.instagram.com/bayaar_events/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "גן אירועים בחדרה עם מדשאה גדולה, נגיש עם רמפה מהכניסה לאזור הדשא.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/1116740828",
@@ -6046,9 +6064,14 @@
           "url": "https://www.b144.co.il/b144_sip/4D1404134470655B4E110C16/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.bayaar.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [],
       "address": "ארבע האגודות 152, חדרה"
     },
@@ -6434,7 +6457,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "lvay-mvadvn-ayrvaym-rannh",
       "name": "לואי מועדון אירועים",
@@ -6445,18 +6468,35 @@
       "lat": 32.19487,
       "lng": 34.877717,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://louie-raanana.co.il/",
+        "phone": "072-3311058"
+      },
       "features": [],
-      "description": "אולם ברעננה.",
+      "description": "מתחם לאירועים קטנים ברעננה, ליד קניון רננים, עד 120 מוזמנים, עם קומה מרכזית של עד 90 איש. מטבח כשר בשרי. מוכר בעיקר כמועדון בר ובת מצווה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C0413407961594C120510/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://louie-raanana.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "המתחם",
+          "kind": "indoor",
+          "capacity_max": 120,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -6601,7 +6641,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "madna-chvvyt-ayrvch-byn-admh-lshmyym-rannh",
       "name": "מעדנא חווית אירוח בין אדמה לשמיים",
@@ -6613,21 +6653,40 @@
       "lng": 34.883239,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8015987"
+        "phone": "077-992-4300",
+        "website": "https://maadana.co.il/",
+        "email": "info@maadana.co.il",
+        "facebook": "https://www.facebook.com/maadana.co.il",
+        "instagram": "https://www.instagram.com/_maadana_/"
       },
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים ברעננה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "מתחם בקומה ה-11 ברעננה לסדנאות בישול עם שפים ולאירועים קטנים, עם נוף פתוח. כשר בהשגחת הרבנות רעננה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1707134D7267594D/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://maadana.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "המתחם",
+          "kind": "indoor",
+          "capacity_max": 120,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 20
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -6656,7 +6715,7 @@
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "mrlv-ayrvaym-chdrh",
       "name": "מרלו אירועים",
@@ -6666,26 +6725,42 @@
       "region": "sharon",
       "lat": 32.442785,
       "lng": 34.920878,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
-        "phone": "050-8773887"
+        "phone": "04-6350750",
+        "instagram": "https://www.instagram.com/merlo_events_boutique/"
       },
       "features": [],
-      "description": "אולם בחדרה. לפי האינדקס: עד 700 אורחים.",
+      "description": "אולם אירועים בוטיק בחדרה, לאירועים של עד כ-200 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491002114670615F4D/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.instagram.com/merlo_events_boutique/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://zooz360.co.il/",
+          "name": "zooz360",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://rsrv.rest/",
+          "name": "rsrv",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
           "kind": "indoor",
-          "capacity_max": 700,
+          "capacity_max": 200,
           "features": [],
           "pricing": []
         }
@@ -6693,7 +6768,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "mshkyt-3-ayrvaym-hrtzlyh",
       "name": "משכית 3 - אירועים",
@@ -6704,7 +6779,10 @@
       "lat": 32.16704,
       "lng": 34.811882,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "09-9576225",
+        "instagram": "https://www.instagram.com/_maskit3_/"
+      },
       "features": [],
       "description": "אולם בהרצליה.",
       "sources": [
@@ -6712,9 +6790,19 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413407363544D1C0017/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.instagram.com/_maskit3_/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.dunsguide.co.il/",
+          "name": "dunsguide",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -6924,7 +7012,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "pytayh-mrkz-ayrvaym-vknsym-kpr-sba",
       "name": "פיטאיה - מרכז אירועים וכנסים",
@@ -6935,18 +7023,39 @@
       "lat": 32.174835,
       "lng": 34.930494,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "facebook": "https://www.facebook.com/keramim"
+      },
       "features": [],
-      "description": "אולם בכפר סבא.",
+      "description": "מרכז אירועים וכנסים בכפר סבא לאירועים גדולים, עד כ-1,000 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134175665E49120C15/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.facebook.com/keramim",
+          "name": "עמוד הפייסבוק של המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.baeem.co.il/",
+          "name": "באים",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "המתחם",
+          "kind": "indoor",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -6990,7 +7099,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "kytrv-bgn-avlm-ayrvaym-hrtzlyh",
       "name": "קיטרו בגן - אולם אירועים",
@@ -7002,18 +7111,26 @@
       "lng": 34.842277,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "http://www.facebook.com/profile.php?id=100001293201114"
+        "facebook": "http://www.facebook.com/profile.php?id=100001293201114",
+        "phone": "09-9547272",
+        "email": "kitarob@bezeqint.net",
+        "instagram": "https://www.instagram.com/kitarobagan/"
       },
       "features": [],
-      "description": "גן אירועים בהרצליה.",
+      "description": "גן אירועים על גג בהרצליה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134074615A49120C13/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.instagram.com/kitarobagan/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -7044,7 +7161,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "shybvlym-ayrvaym-ntnyh",
       "name": "שיבולים אירועים",
@@ -7055,7 +7172,10 @@
       "lat": 32.286916,
       "lng": 34.866259,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "050-3705544",
+        "instagram": "https://www.instagram.com/shibolym__events/"
+      },
       "features": [],
       "description": "אולם בנתניה.",
       "sources": [
@@ -7063,9 +7183,14 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134073605F41120616/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://www.instagram.com/shibolym__events/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
