@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:22:18.160Z",
+  "updated": "2026-12-07T20:26:59.639Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -381,12 +381,12 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-nvf-alyt-mvatzh-azvryt-mth-bnymyn",
       "name": "אולמי נוף עלית",
       "type": "hall",
-      "address": "שדרות יחזקאל",
+      "address": "שדרות יחזקאל 2, מודיעין עילית",
       "city": "מועצה אזורית מטה בנימין",
       "region": "center",
       "lat": 31.93681,
@@ -402,9 +402,19 @@
           "url": "https://www.openstreetmap.org/node/11980654381",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "mitchatnim",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -544,7 +554,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "amdavs-ayrvaym-rmlh",
       "name": "אמדאוס אירועים",
@@ -554,29 +564,58 @@
       "region": "center",
       "lat": 31.921004,
       "lng": 34.862228,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה. לפי האינדקס: 50–150 אורחים.",
+      "kashrut": "rabbanut",
+      "contact": {
+        "website": "https://www.amadeus-events.co.il/",
+        "phone": "08-915-0139",
+        "email": "davidha1987@gmail.com"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "מתחם ברמלה עם שלושה אולמות בוטיק קטנים, מ-50 ועד כ-130 אורחים באולם. כשר בהשגחת רבנות רמלה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4114041B44/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.amadeus-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
-          "id": "main",
-          "name": "האולם",
+          "id": "hall-1",
+          "name": "אולם 1",
           "kind": "indoor",
-          "capacity_min": 50,
-          "capacity_max": 150,
+          "capacity_max": 120,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 50
+        },
+        {
+          "id": "hall-2",
+          "name": "אולם 2",
+          "kind": "indoor",
+          "capacity_max": 130,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall-3",
+          "name": "אולם 3",
+          "kind": "indoor",
+          "capacity_max": 60,
           "features": [],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "בהשגחת רבנות רמלה (אפשרות לגלאט)"
     },
     {
       "first_seen": "2026-12-01",
@@ -819,7 +858,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "brashyt-knsym-vayrvaym-rashvn-ltzyvn",
       "name": "בראשית כנסים ואירועים",
@@ -829,28 +868,58 @@
       "region": "center",
       "lat": 31.983246,
       "lng": 34.810279,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בראשון לציון. לפי האינדקס: עד 700 אורחים.",
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://bereshita-events.co.il/",
+        "phone": "073-7833290",
+        "email": "bereshita.events@gmail.com"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם בראשון לציון (בראשיתה) עם גן לחופה ושני אולמות, עד 250 ועד 600 אורחים. כשר למהדרין לאורך כל השנה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4C1C011744/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://bereshita-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
-          "id": "main",
-          "name": "האולם",
+          "id": "large-hall",
+          "name": "האולם הגדול",
           "kind": "indoor",
-          "capacity_max": 700,
+          "capacity_max": 600,
           "features": [],
           "pricing": []
+        },
+        {
+          "id": "small-hall",
+          "name": "האולם הקטן",
+          "kind": "indoor",
+          "capacity_max": 250,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "garden",
+          "name": "גן לחופה",
+          "kind": "outdoor",
+          "capacity_max": 600,
+          "features": [
+            "outdoor_chuppah"
+          ],
+          "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "בהשגחת הרב בנימין כהן; אפשרות למשגיח מכשרויות מהדרין אחרות"
     },
     {
       "first_seen": "2026-12-01",
@@ -1106,7 +1175,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
       "name": "המרפסת אירועים אור יהודה",
@@ -1117,7 +1186,10 @@
       "lat": 32.032375,
       "lng": 34.846977,
       "kashrut": "mehadrin",
-      "contact": {},
+      "contact": {
+        "phone": "054-8087060",
+        "instagram": "https://www.instagram.com/amerpset/"
+      },
       "features": [],
       "description": "אולם באור יהודה. לפי האינדקס: עד 80 אורחים.",
       "sources": [
@@ -1125,6 +1197,11 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4011071442/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/amerpset/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "medium",
@@ -1205,7 +1282,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hshdrh-15-avlm-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "השדרה 15 - אולם אירועים",
@@ -1216,25 +1293,39 @@
       "lat": 31.922732,
       "lng": 34.968062,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם במודיעין מכבים רעות. לפי האינדקס: עד 250 אורחים.",
+      "contact": {
+        "website": "https://s15.co.il/",
+        "phone": "08-971-9882",
+        "email": "hasdera15@gmail.com",
+        "facebook": "https://www.facebook.com/Hasdera.Modiin/",
+        "instagram": "https://www.instagram.com/hasdera_modiin/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "אולם בוטיק במודיעין בסגנון אורבני, לאירועים של 100 עד 300 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B1D051340/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://s15.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
           "kind": "indoor",
-          "capacity_max": 250,
+          "capacity_max": 300,
           "features": [],
-          "pricing": []
+          "pricing": [],
+          "capacity_min": 100
         }
       ]
     },
@@ -1585,26 +1676,42 @@
       "lng": 34.893795,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "http://www.maple-g.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
-        "phone": "076-8884858"
+        "website": "https://maple.evv.co.il/",
+        "phone": "055-4558659"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "גן אירועים בפתח תקווה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "מתחם בפתח תקווה המשלב גן ירוק ואולם מקורה, לאירועים של 50 עד 600 אורחים. האוכל כשר למהדרין.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C160116417065594B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://maple.evv.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "גן ואולם",
+          "kind": "mixed",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 50
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "myla-ayrvaym-ns-tzyvnh",
       "name": "מילא אירועים",
@@ -1615,23 +1722,35 @@
       "lat": 31.914405,
       "lng": 34.802274,
       "kashrut": "mehadrin",
-      "contact": {},
-      "features": [],
-      "description": "אולם בנס ציונה. לפי האינדקס: עד 200 אורחים.",
+      "contact": {
+        "website": "https://mila-events.co.il/",
+        "phone": "050-589-9919",
+        "email": "mila.nessziona@gmail.com",
+        "instagram": "https://www.instagram.com/mila_venue/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מועדון אירועים בפארק המדע בנס ציונה, בעיקר לבר ובת מצווה ומסיבות, עד 130 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D40170D1B4C/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://mila-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
-          "name": "האולם",
+          "name": "המועדון",
           "kind": "indoor",
-          "capacity_max": 200,
+          "capacity_max": 130,
           "features": [],
           "pricing": []
         }
@@ -1830,7 +1949,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "praysv-ayrvaym-rashvn-ltzyvn",
       "name": "פראיסו אירועים",
@@ -1842,24 +1961,29 @@
       "lng": 34.771287,
       "kashrut": "mehadrin",
       "contact": {
-        "phone": "076-8116756",
-        "website": "http://paraiso.co.il/"
+        "phone": "054-7333550",
+        "website": "https://paraiso.co.il/"
       },
       "features": [],
-      "description": "אולם בראשון לציון. לפי האינדקס: עד 350 אורחים.",
+      "description": "מתחם בוטיק בראשון לציון עם גן קבלת פנים, רחבה לחופה ואולם, לאירועים עד 350 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C140710477360544A/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://paraiso.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
+          "name": "אולם וגן קבלת פנים",
+          "kind": "mixed",
           "capacity_max": 350,
           "features": [],
           "pricing": []
@@ -1920,7 +2044,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -1935,7 +2059,8 @@
         "phone": "054-2037200"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "lodging"
       ],
       "description": "אולם במודיעין עילית. לפי האינדקס: עד 200 אורחים.",
       "sources": [
@@ -1943,6 +2068,11 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D144074675A4F/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://kolsimcha.co.il/",
+          "name": "קול שמחה",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "medium",
@@ -2152,7 +2282,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "fiesta-mtchm-ayrvaym-rashvn-ltzyvn",
       "name": "Fiesta- מתחם אירועים",
@@ -2169,16 +2299,37 @@
         "phone": "076-8026101"
       },
       "features": [],
-      "description": "אולם בראשון לציון, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "גג לאירועים פרטיים בראשון לציון, עד כ-120 משתתפים, מקורה ומחומם בחורף.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C140011407567554A/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://mekomot-eruim.co.il/",
+          "name": "מקומות לאירועים",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://rsrv.rest/rishon-lezion/place/Fiesta",
+          "name": "rsrv",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "roof",
+          "name": "הגג",
+          "kind": "mixed",
+          "capacity_max": 120,
+          "features": [
+            "winter_cover"
+          ],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8488,7 +8639,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "alyba-avpkym",
       "name": "אליבא",
@@ -8499,19 +8650,30 @@
       "lat": 31.320676,
       "lng": 34.621898,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://aliba.co.il/",
+        "phone": "1-700-550-777",
+        "email": "info@aliba.co.il",
+        "facebook": "https://www.facebook.com/alibaevents",
+        "instagram": "https://www.instagram.com/alibaevents/"
+      },
       "features": [
         "accessible"
       ],
-      "description": "אולם באופקים.",
+      "description": "מתחם אירועים גדול באופקים על שטח של כ-12 דונם, עם גן ושלושה אולמות, לאירועים עד 1,500 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/656061735",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://aliba.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
