@@ -166,3 +166,10 @@
 - Removed (356 → 355): "קאדילק - אולמות תצוגה", a car showroom, not a venue.
 - Not searched: אלישיוב אירועים, אולם שטרן and אולמי נאות ירושלים (Bnei Brak), עזריה אילן (looks like a person's name).
 - Venues to check: a February 2025 news item (אמס) says police warned that היכלי מלכות (verified in batch 13) faces closure over security faults; it still has a live site. נובה אירועים (Tel Aviv port), גן הלוטוס פתח תקווה and אולמי קינג דיויד appear only in old directories or company records, with no current Google listing, so they may have closed. בית הרופא is a b144 listing at the doctors' association building (הפטמן 1). הבית הירוק at רוקח 97 may be the old name of רוקח (רוקח 101, already on the map) or of קמילו - הבית הירוק at ג'ורג' וייז 24, a different venue that is not on the map yet. "אולמי ויזניץ" could be any of several halls in Kiryat Vizhnitz.
+
+## 2026-12-07 — verification pass 2, batch 15 (search queue, Tel Aviv, Bnei Brak, Ramat Gan)
+- Search queue (15, marked). From own site (high): אלגריה (alegriaevent.co.il; it is in קרית עקרון at המלך חסן השני 12, not Tel Aviv, so city, region and map point were moved by hand; the point is copied from שונס on the same street and is approximate; halls TEMPIO up to 900 and LUNA up to 600), הדודאים בני ברק (hadudaim.co.il, Badatz Edah HaCharedit and Beit Yosef, free parking), הגן האורבני תל אביב (haoman17tlv.co.il, address דרך שלמה 38; the site is aimed at company events up to 1,500).
+- Medium: TRIO תל אביב (up to 120, phone, Instagram).
+- Duplicates removed (355 → 353): "מרכז וול" and "ווהאל כנסים ואירועים" are both the Wohl Center at Bar-Ilan, already on the map as מרכז כנסים וואהל סנטר.
+- No site, nothing added: דוצ'ה וילה (directories only, and they disagree on capacity and phone; no current Google listing, so it may have closed).
+- Not searched: דן דיזיין סנטר (an office and shopping building with a hall), קהילת היכל מרן - אולמי בית רחל, אולמי עטרת, אוהלי אברהם, היכלי הרשב"י (Bnei Brak community halls), אולם ניקנור (Mateh Binyamin), אולמי אהבת תורה (Jerusalem). שנדליר was already medium.

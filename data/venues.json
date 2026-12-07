@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:03:36.461Z",
+  "updated": "2026-12-07T21:05:18.924Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -11492,31 +11492,60 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "algryh-ayrvaym-tl-abyb-ypv",
       "name": "אלגריה אירועים",
       "type": "hall",
-      "address": "תל אביב יפו",
-      "city": "תל אביב יפו",
-      "region": "tel-aviv",
-      "lat": 32.085972,
-      "lng": 34.788943,
+      "address": "המלך חסן השני 12, קרית עקרון",
+      "city": "קרית עקרון",
+      "region": "shfela",
+      "lat": 31.862166,
+      "lng": 34.816953,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "08-9477800"
+        "phone": "077-8040750",
+        "website": "https://alegriaevent.co.il/",
+        "email": "office@alegriaevent.co.il",
+        "facebook": "https://www.facebook.com/AlegriaEvents/",
+        "instagram": "https://www.instagram.com/alegriaevent/"
       },
-      "features": [],
-      "description": "אולם בתל אביב יפו.",
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "גן ואולמות אירועים בקרית עקרון ליד כביש 40, עם שני אולמות: TEMPIO עד 900 סועדים ו-LUNA עד 600, המוקף במסך של 360 מעלות. חניה פרטית גדולה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D1743776D5D49/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://alegriaevent.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "tempio",
+          "name": "TEMPIO",
+          "kind": "indoor",
+          "capacity_max": 900,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "luna",
+          "name": "LUNA",
+          "kind": "indoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-06",
@@ -11933,37 +11962,46 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hgn-havrbny-tl-abyb-ypv",
       "name": "הגן האורבני",
       "type": "garden",
-      "address": "אברבנאל 88, תל אביב יפו",
+      "address": "דרך שלמה 38, תל אביב",
       "city": "תל אביב יפו",
       "region": "tel-aviv",
       "lat": 32.053937,
       "lng": 34.766385,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8019485"
+        "phone": "052-560-7773",
+        "website": "https://haoman17tlv.co.il/",
+        "email": "h17.events@gmail.com",
+        "facebook": "https://www.facebook.com/haoman17tlv/",
+        "instagram": "https://www.instagram.com/urban_garden_tlv/"
       },
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים בתל אביב יפו.",
+      "description": "גן אירועים פתוח בין פלורנטין ליפו, המחובר לחלל המועדון של האומן 17. האתר מתמקד באירועי חברה, כנסים ומסיבות, עד 1,500 משתתפים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4A11051B4D71665C/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://haoman17tlv.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hdvdaym-avlm-ayrvaym-bny-brk",
       "name": "הדודאים אולם אירועים",
@@ -11973,18 +12011,30 @@
       "region": "tel-aviv",
       "lat": 32.09781,
       "lng": 34.830716,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבני ברק.",
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://www.hadudaim.co.il/",
+        "phone": "03-5786868",
+        "email": "hadudaim.manage@gmail.com",
+        "instagram": "https://www.instagram.com/hadudaim_hall/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "אולם אירועים גדול בגבול בני ברק ורמת גן, ליד קניון איילון, פועל מאז 2003. כשרות בד\"ץ העדה החרדית ולפי שיטת הבית יוסף, וחניה ללא תשלום.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134172655449120514/",
           "name": "b144",
           "accessed": "2026-12-06"
+        },
+        {
+          "url": "https://www.hadudaim.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -12025,58 +12075,6 @@
           "pricing": []
         }
       ]
-    },
-    {
-      "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "vvhal-knsym-vayrvaym-rmt-gn",
-      "name": "ווהאל כנסים ואירועים",
-      "type": "hall",
-      "address": "אונברסיטה בר אילן 1, רמת גן",
-      "city": "רמת גן",
-      "region": "tel-aviv",
-      "lat": 32.068424,
-      "lng": 34.824785,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמת גן.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C041340726354401D0D12/",
-          "name": "b144",
-          "accessed": "2026-12-06"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "mrkz-vvl-rmt-gn",
-      "name": "מרכז וול",
-      "type": "hall",
-      "address": "אונברסיטה בר אילן 1, רמת גן",
-      "city": "רמת גן",
-      "region": "tel-aviv",
-      "lat": 32.068424,
-      "lng": 34.824785,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמת גן.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C041340726354401D0D16/",
-          "name": "b144",
-          "accessed": "2026-12-06"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
     },
     {
       "first_seen": "2026-12-01",
@@ -12440,7 +12438,7 @@
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "trio-tl-abyb-ypv",
       "name": "TRIO",
@@ -12451,17 +12449,30 @@
       "lat": 32.041784,
       "lng": 34.77205,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "03-6202200",
+        "instagram": "https://www.instagram.com/trio_events/"
+      },
       "features": [],
-      "description": "אולם בתל אביב יפו. לפי האינדקס: עד 120 אורחים.",
+      "description": "אולם בוטיק לאירועים קטנים בבניין פנורמה בתל אביב, עד 120 איש, בהפעלת מסעדת פינת השלושה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4F10021245/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.instagram.com/trio_events/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.d.co.il/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": [
         {
           "id": "main",

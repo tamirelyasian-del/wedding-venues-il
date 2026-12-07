@@ -12,5 +12,7 @@
   {"id": "by-and-ayy-gny-ayrvaym-rchvbvt", "name": "בי אנד איי גני אירועים", "city": "רחובות", "duplicate_of": "hprds-byt-layrvaym-rchvbvt", "reason": "Company name (founded 2021) listed at the same spot as הפרדס בית לאירועים"},
   {"id": "avlmy-bny-bryt-hvd-hshrvn", "name": "אולמי בני ברית", "city": "הוד השרון", "duplicate_of": "achvzt-hshrvn-hvd-hshrvn", "reason": "Same hall as אחוזת השרון (בני ברית 7), about 100 m apart on the same street"},
   {"id": "ayryyt-hvd-hshrvn-hvd-hshrvn", "name": "עיריית הוד השרון", "city": "הוד השרון", "reason": "The Hod HaSharon municipality building, not a venue"},
-  {"id": "kadylk-avlmvt-ttzvgh-snyf-tl-abyb-tl-abyb-ypv", "name": "קאדילק - אולמות תצוגה , סניף תל אביב", "city": "תל אביב יפו", "reason": "A Cadillac car showroom, not a venue"}
+  {"id": "kadylk-avlmvt-ttzvgh-snyf-tl-abyb-tl-abyb-ypv", "name": "קאדילק - אולמות תצוגה , סניף תל אביב", "city": "תל אביב יפו", "reason": "A Cadillac car showroom, not a venue"},
+  {"id": "mrkz-vvl-rmt-gn", "name": "מרכז וול", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"},
+  {"id": "vvhal-knsym-vayrvaym-rmt-gn", "name": "ווהאל כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"}
 ]
