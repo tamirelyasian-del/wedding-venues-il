@@ -4980,6 +4980,11 @@
           "url": "https://www.mit4mit.co.il/",
           "name": "mit4mit",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://mekomot-eruim.co.il/businesses/Ahuzat-David-in-Gilboa",
+          "name": "mekomot-eruim.co.il",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "medium",
@@ -5415,6 +5420,11 @@
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4C1401104674665F40/",
           "name": "b144",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.linot.co.il/",
+          "name": "linot.co.il",
           "accessed": "2026-12-07"
         }
       ],

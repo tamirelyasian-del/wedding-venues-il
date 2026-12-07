@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { DATA, VENUES_PATH, readJson } from './lib';
 import { normalizeHebrew } from '../src/shared/search';
 import { isSuspiciousUrl } from '../src/shared/extract';
-import type { VenueDb } from '../src/shared/types';
+import type { Venue, VenueDb } from '../src/shared/types';
 
 export function validateDb(db: unknown): string[] {
   const errors: string[] = [];
@@ -55,14 +55,36 @@ export function validateDb(db: unknown): string[] {
   return errors;
 }
 
+/**
+ * Soft checks that never fail the build: venues that share an exact street address (with a house number)
+ * in the same city are often one venue listed twice under different names. A person decides.
+ */
+export function warnDb(db: VenueDb): string[] {
+  const warnings: string[] = [];
+  const byAddress = new Map<string, Venue[]>();
+  for (const v of db.venues) {
+    if (v.status === 'closed' || !v.address || !/\d/.test(v.address)) continue;
+    const street = v.address.split(',')[0];
+    const key = normalizeHebrew(street).replace(/\s+/g, ' ').trim() + '|' + normalizeHebrew(v.city);
+    byAddress.set(key, [...(byAddress.get(key) ?? []), v]);
+  }
+  for (const group of byAddress.values()) {
+    if (group.length < 2) continue;
+    warnings.push(`same address "${group[0].address}": ${group.map((v) => `${v.id} (${v.name})`).join(', ')} — possible duplicate`);
+  }
+  return warnings;
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const path = process.argv[2] ?? VENUES_PATH;
   const db = readJson<VenueDb>(path);
   const errors = validateDb(db);
+  const warnings = errors.length ? [] : warnDb(db);
+  for (const w of warnings) console.warn('  ! ' + w);
   if (errors.length) {
     console.error(`✗ ${errors.length} problem(s) in ${path}:`);
     for (const e of errors) console.error('  - ' + e);
     process.exit(1);
   }
-  console.log(`✓ ${db.venues.length} venues, ${db.venues.reduce((n, v) => n + v.spaces.length, 0)} spaces — valid`);
+  console.log(`✓ ${db.venues.length} venues, ${db.venues.reduce((n, v) => n + v.spaces.length, 0)} spaces — valid${warnings.length ? ` (${warnings.length} warning(s))` : ''}`);
 }
