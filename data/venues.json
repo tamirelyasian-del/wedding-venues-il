@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:05:18.924Z",
+  "updated": "2026-12-07T21:06:52.282Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -3336,64 +3336,63 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-armvnvt-avr-yrvshlym",
       "name": "אולמי ארמונות אור",
       "type": "hall",
-      "address": "בית הדפוס",
+      "address": "בית הדפוס 30, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.786191,
       "lng": 35.183064,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בירושלים.",
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://armonotor.co.il/",
+        "phone": "058-324-2162"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "שני אולמות בגבעת שאול בירושלים, עד 400 מוזמנים, עם חצר לחופה תחת כיפת השמיים. כשרות בד\"ץ העדה החרדית. לשעבר ארמונות וולף.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/256285549",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "status": "active",
-      "id": "avlmy-armvnvt-vvalf-yrvshlym",
-      "name": "אולמי ארמונות וואלף",
-      "type": "hall",
-      "address": "כנפי נשרים",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "lat": 31.786657,
-      "lng": 35.18307,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בירושלים.",
-      "sources": [
+        },
         {
-          "url": "https://www.openstreetmap.org/way/162763910",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
+          "url": "https://armonotor.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.jerusalem.muni.il/he/business/licenses/license-or-temporary/",
+          "name": "עיריית ירושלים - אולמות שמחה מורשים",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "שני האולמות",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-byt-harchh-byt-vgn-yrvshlym",
       "name": "אולמי בית הארחה בית וגן",
       "type": "garden",
-      "address": "הפיסגה",
+      "address": "הפסגה 6, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.770652,
@@ -3407,6 +3406,11 @@
           "url": "https://www.openstreetmap.org/way/231867862",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.jerusalem.muni.il/he/business/licenses/license-or-temporary/",
+          "name": "עיריית ירושלים - אולמות שמחה מורשים",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "low",
@@ -3543,7 +3547,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-gvtnyk-yrvshlym",
       "name": "אולמי גוטניק",
@@ -3553,34 +3557,47 @@
       "region": "jerusalem",
       "lat": 31.785777,
       "lng": 35.188392,
-      "kashrut": "unknown",
+      "kashrut": "badatz",
       "contact": {},
       "features": [],
-      "description": "אולם בירושלים.",
+      "description": "אולם עם קייטרינג במקום בגבעת שאול בירושלים, בהשגחת בד\"ץ העדה החרדית.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/256288522",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.ulam.co.il/",
+          "name": "אולם",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://simchabeclick.co.il/",
+          "name": "שמחה בקליק",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-grvzalm-plam-yrvshlym",
       "name": "אולמי גרוזאלם פלאם",
       "type": "hall",
-      "address": "אהליאב",
+      "address": "אהליאב 8, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.7924,
       "lng": 35.201144,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://jerusalemflam.com/",
+        "phone": "02-378-6514"
+      },
       "features": [],
       "description": "אולם בירושלים.",
       "sources": [
@@ -3588,9 +3605,14 @@
           "url": "https://www.openstreetmap.org/way/263729186",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://jerusalemflam.com/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -3678,12 +3700,12 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-hykl-dvd-yrvshlym",
       "name": "אולמי היכל דוד",
       "type": "hall",
-      "address": "אהליאב",
+      "address": "אהליאב 14, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.792415,
@@ -3697,6 +3719,11 @@
           "url": "https://www.openstreetmap.org/way/263729193",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.jerusalem.muni.il/he/business/licenses/license-or-temporary/",
+          "name": "עיריית ירושלים - אולמות שמחה מורשים",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "low",
@@ -7765,6 +7792,63 @@
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
+      "id": "algryh-ayrvaym-tl-abyb-ypv",
+      "name": "אלגריה אירועים",
+      "type": "hall",
+      "address": "המלך חסן השני 12, קרית עקרון",
+      "city": "קרית עקרון",
+      "region": "shfela",
+      "lat": 31.862166,
+      "lng": 34.816953,
+      "kashrut": "rabbanut",
+      "contact": {
+        "phone": "077-8040750",
+        "website": "https://alegriaevent.co.il/",
+        "email": "office@alegriaevent.co.il",
+        "facebook": "https://www.facebook.com/AlegriaEvents/",
+        "instagram": "https://www.instagram.com/alegriaevent/"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "גן ואולמות אירועים בקרית עקרון ליד כביש 40, עם שני אולמות: TEMPIO עד 900 סועדים ו-LUNA עד 600, המוקף במסך של 360 מעלות. חניה פרטית גדולה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D1743776D5D49/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://alegriaevent.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "tempio",
+          "name": "TEMPIO",
+          "kind": "indoor",
+          "capacity_max": 900,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "luna",
+          "name": "LUNA",
+          "kind": "indoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "status": "active",
       "id": "barkh-avlm-ayrvaym-gdrh",
       "name": "בארכה - אולם אירועים",
       "type": "hall",
@@ -11485,63 +11569,6 @@
           "name": "האולם והחצר",
           "kind": "mixed",
           "capacity_max": 500,
-          "features": [],
-          "pricing": []
-        }
-      ]
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
-      "status": "active",
-      "id": "algryh-ayrvaym-tl-abyb-ypv",
-      "name": "אלגריה אירועים",
-      "type": "hall",
-      "address": "המלך חסן השני 12, קרית עקרון",
-      "city": "קרית עקרון",
-      "region": "shfela",
-      "lat": 31.862166,
-      "lng": 34.816953,
-      "kashrut": "rabbanut",
-      "contact": {
-        "phone": "077-8040750",
-        "website": "https://alegriaevent.co.il/",
-        "email": "office@alegriaevent.co.il",
-        "facebook": "https://www.facebook.com/AlegriaEvents/",
-        "instagram": "https://www.instagram.com/alegriaevent/"
-      },
-      "features": [
-        "parking",
-        "accessible"
-      ],
-      "description": "גן ואולמות אירועים בקרית עקרון ליד כביש 40, עם שני אולמות: TEMPIO עד 900 סועדים ו-LUNA עד 600, המוקף במסך של 360 מעלות. חניה פרטית גדולה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D1743776D5D49/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://alegriaevent.co.il/",
-          "name": "אתר המקום",
-          "accessed": "2026-12-07"
-        }
-      ],
-      "confidence": "high",
-      "spaces": [
-        {
-          "id": "tempio",
-          "name": "TEMPIO",
-          "kind": "indoor",
-          "capacity_max": 900,
-          "features": [],
-          "pricing": []
-        },
-        {
-          "id": "luna",
-          "name": "LUNA",
-          "kind": "indoor",
-          "capacity_max": 600,
           "features": [],
           "pricing": []
         }

@@ -14,5 +14,6 @@
   {"id": "ayryyt-hvd-hshrvn-hvd-hshrvn", "name": "עיריית הוד השרון", "city": "הוד השרון", "reason": "The Hod HaSharon municipality building, not a venue"},
   {"id": "kadylk-avlmvt-ttzvgh-snyf-tl-abyb-tl-abyb-ypv", "name": "קאדילק - אולמות תצוגה , סניף תל אביב", "city": "תל אביב יפו", "reason": "A Cadillac car showroom, not a venue"},
   {"id": "mrkz-vvl-rmt-gn", "name": "מרכז וול", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"},
-  {"id": "vvhal-knsym-vayrvaym-rmt-gn", "name": "ווהאל כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"}
+  {"id": "vvhal-knsym-vayrvaym-rmt-gn", "name": "ווהאל כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "The Wohl Center at Bar-Ilan University, already on the map as מרכז כנסים וואהל סנטר"},
+  {"id": "avlmy-armvnvt-vvalf-yrvshlym", "name": "אולמי ארמונות וואלף", "city": "ירושלים", "duplicate_of": "avlmy-armvnvt-avr-yrvshlym", "reason": "ארמונות וולף was bought by Yad Ezra veShulamit and reopened as ארמונות אור, same building"}
 ]

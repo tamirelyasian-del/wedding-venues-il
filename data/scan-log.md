@@ -173,3 +173,10 @@
 - Duplicates removed (355 → 353): "מרכז וול" and "ווהאל כנסים ואירועים" are both the Wohl Center at Bar-Ilan, already on the map as מרכז כנסים וואהל סנטר.
 - No site, nothing added: דוצ'ה וילה (directories only, and they disagree on capacity and phone; no current Google listing, so it may have closed).
 - Not searched: דן דיזיין סנטר (an office and shopping building with a hall), קהילת היכל מרן - אולמי בית רחל, אולמי עטרת, אוהלי אברהם, היכלי הרשב"י (Bnei Brak community halls), אולם ניקנור (Mateh Binyamin), אולמי אהבת תורה (Jerusalem). שנדליר was already medium.
+
+## 2026-12-07 — verification pass 2, batch 16 (search queue, Jerusalem)
+- Search queue (15, marked). From own site (high): ארמונות אור (armonotor.co.il, two halls up to 400, Badatz Edah HaCharedit, courtyard for the chuppah, parking, accessible; address בית הדפוס 30), ג'רוזלם פלאם (jerusalemflam.com, phone; address אהליאב 8).
+- Medium: אולמי גוטניק (catering on site, Badatz Edah HaCharedit).
+- Duplicate removed (353 → 352): "אולמי ארמונות וואלף". Yad Ezra veShulamit bought ארמונות וולף and reopened it as ארמונות אור in the same building.
+- Addresses from the Jerusalem municipality's list of licensed halls (jerusalem.muni.il, "אולמות שמחה מורשים"): היכל דוד at אהליאב 14 and the Beit Vagan guest house at הפסגה 6. The list has only about 26 entries, so a hall missing from it is not a sign that it closed.
+- Not searched: אליהו הנביא, אורה (Mateh Yehuda), בעלז, בערגער, בנות ירושלים, בית יעקב הישן, בית ישראל, דרכי דוד, היהלום שבכתר (mostly community halls in Haredi neighbourhoods).
