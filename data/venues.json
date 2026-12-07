@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:40:03.345Z",
+  "updated": "2026-12-07T20:44:55.751Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -7040,7 +7040,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "agdta-mvatzh-azvryt-yvab",
       "name": "אגדתא",
@@ -7050,18 +7050,40 @@
       "lat": 31.759984,
       "lng": 34.791249,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://agadata.com/",
+        "phone": "08-858-6665",
+        "email": "info@agadata.com",
+        "facebook": "https://www.facebook.com/agdata/",
+        "instagram": "https://www.instagram.com/agadata/"
+      },
       "features": [],
-      "description": "אולם במועצה אזורית יואב.",
+      "description": "מתחם משפחתי בצומת ראם עם שני אולמות: האולם הראשי ל-400 עד 800 אורחים ואולם דקלים לאירועים מ-200 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/468017178",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://agadata.com/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "agadata",
+          "name": "אולם אגדתא",
+          "kind": "indoor",
+          "capacity_max": 800,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 400
+        }
+      ],
+      "address": "צומת ראם"
     },
     {
       "first_seen": "2026-12-01",
@@ -7096,7 +7118,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlm-ayrvaym-ahbtyh-kryt-mlaky",
       "name": "אולם אירועים אהבתיה",
@@ -7107,7 +7129,10 @@
       "lat": 31.73224,
       "lng": 34.75366,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "072-3307731",
+        "instagram": "https://www.instagram.com/ahavtiaevents/"
+      },
       "features": [],
       "description": "אולם בקרית מלאכי.",
       "sources": [
@@ -7115,9 +7140,19 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4016011B47/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://mazaltov.walla.co.il/",
+          "name": "וואלה מזל טוב",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://iplan.co.il/",
+          "name": "iPlan",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -7171,29 +7206,53 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-amrld-byt-shmsh",
       "name": "אולמי אמרלד",
       "type": "hall",
-      "address": "אזור תעשיה נשר 14, בית שמש",
+      "address": "פארק תעשיות שורק 14, בית שמש",
       "city": "בית שמש",
       "region": "shfela",
       "lat": 31.747041,
       "lng": 34.988099,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבית שמש.",
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://www.emeraldgarden.co.il/",
+        "phone": "02-9924445",
+        "email": "emeraldgarden2010@gmail.com",
+        "facebook": "https://www.facebook.com/emerald.event.garden",
+        "instagram": "https://www.instagram.com/emerald___garden/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "גן ואולם שקוף בפארק תעשיות שורק בבית שמש, מול הרי יהודה, ל-350 עד 950 מוזמנים. בחורף הגן נסגר בקירות שקופים וגג.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134175645D41100012/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.emeraldgarden.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "garden",
+          "name": "הגן השקוף",
+          "kind": "mixed",
+          "capacity_max": 950,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 350
+        }
+      ],
+      "kashrut_cert": "מהדרין חלק בית יוסף, באישור הרבנות"
     },
     {
       "first_seen": "2026-12-01",
@@ -7263,32 +7322,6 @@
         {
           "url": "https://www.openstreetmap.org/node/1116288348",
           "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "avlmy-kynvr-dvd-chzn-byt-shmsh",
-      "name": "אולמי כינור דוד - חזן",
-      "type": "hall",
-      "address": "תעשיה מזרח 9926, בית שמש",
-      "city": "בית שמש",
-      "region": "shfela",
-      "lat": 31.747041,
-      "lng": 34.988099,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבית שמש.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C041340766C594C13021B/",
-          "name": "b144",
           "accessed": "2026-12-01"
         }
       ],
@@ -7548,31 +7581,51 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "glvryh-ayrvaym-kryt-akrvn",
       "name": "גלוריה אירועים",
       "type": "hall",
-      "address": "בוסי סנט ג'ורג'",
+      "address": "בוסי סנט ג'ורג' 3, קרית עקרון",
       "city": "קרית עקרון",
       "region": "shfela",
       "lat": 31.860377,
       "lng": 34.813933,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://gloria-events.co.il/",
+        "phone": "050-6377123",
+        "email": "gloria.eruim@gmail.com",
+        "instagram": "https://www.instagram.com/gloria.events.il"
+      },
       "features": [
         "accessible"
       ],
-      "description": "אולם בקרית עקרון.",
+      "description": "אולם בוטיק חדש בצומת ביל\"ו, לחתונות קטנות, חינות ובריתות של 80 עד 200 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/12728428284",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://gloria-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 80
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -7607,7 +7660,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "dvran-rchvbvt",
       "name": "דוראן",
@@ -7618,7 +7671,9 @@
       "lat": 31.902818,
       "lng": 34.790494,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "instagram": "https://www.instagram.com/topduran_/"
+      },
       "features": [],
       "description": "אולם ברחובות.",
       "sources": [
@@ -7626,10 +7681,29 @@
           "url": "https://www.openstreetmap.org/way/86351121",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://baeem.co.il/",
+          "name": "באים",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://iplan.co.il/",
+          "name": "iPlan",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -7832,7 +7906,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "chvvt-drk-artz-mvatzh-azvryt-mth-yhvdh",
       "name": "חוות דרך ארץ",
@@ -7843,17 +7917,29 @@
       "lat": 31.74173,
       "lng": 35.00933,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "וילה / אחוזה במועצה אזורית מטה יהודה.",
+      "contact": {
+        "website": "https://www.deretz.co.il/",
+        "phone": "055-453-9248",
+        "facebook": "https://www.facebook.com/havatderecheretz/",
+        "instagram": "https://www.instagram.com/derech_eretz_event/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "חוות תבלינים לשעבר בעמק האלה, כ-5 דקות מצומת שער הגיא, שמארחת חתונות בטבע ממרץ עד דצמבר. ההפקה כוללת ספקים קבועים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/514756568",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.deretz.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -8068,7 +8154,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "sbrs-kryt-akrvn",
       "name": "סברס",
@@ -8078,7 +8164,10 @@
       "lat": 31.864177,
       "lng": 34.813813,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "08-9355305",
+        "instagram": "https://www.instagram.com/sabres_eruim/"
+      },
       "features": [],
       "description": "אולם בקרית עקרון.",
       "sources": [
@@ -8086,36 +8175,86 @@
           "url": "https://www.openstreetmap.org/way/966522219",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/sabres_eruim/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "address": "בוסי סנט ג'ורג' 1, קרית עקרון"
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "adyh-ybnh",
       "name": "עדיה",
       "type": "hall",
-      "address": "שידלובסקי",
+      "address": "שידלובסקי 3, יבנה",
       "city": "יבנה",
       "region": "shfela",
       "lat": 31.891162,
       "lng": 34.732948,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ביבנה.",
+      "contact": {
+        "website": "https://adia.co.il/",
+        "phone": "073-7533448",
+        "facebook": "https://www.facebook.com/adiaevents1/",
+        "instagram": "https://www.instagram.com/adia_events/"
+      },
+      "features": [
+        "parking",
+        "public_transport"
+      ],
+      "description": "מתחם של 7 דונם ליד מחלף שורק ביבנה, עם שני אולמות (עד 850 ועד 520 מוזמנים) וגן לקבלת פנים. תחנת רכבת צמודה וחניה גדולה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/12158200239",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://adia.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "palace",
+          "name": "עדיה פאלאס",
+          "kind": "indoor",
+          "capacity_max": 850,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "boutique",
+          "name": "עדיה בוטיק",
+          "kind": "indoor",
+          "capacity_max": 520,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8679,25 +8818,31 @@
       "id": "avlmy-papa-myshl-bar-shba",
       "name": "אולמי פאפא מישל",
       "type": "hall",
-      "address": "ההסתדרות 85, באר שבע",
+      "address": "מאיר שניידרוביץ' 6, באר שבע",
       "city": "באר שבע",
       "region": "south",
       "lat": 31.241678,
       "lng": 34.790677,
       "kashrut": "unknown",
       "contact": {
-        "phone": "08-6280033"
+        "phone": "072-394-5974",
+        "website": "https://papa.idoido.co.il/"
       },
       "features": [],
-      "description": "אולם בבאר שבע. לפי האינדקס: עד 300 אורחים.",
+      "description": "אולם משפחתי בקריית יהודית בבאר שבע לאירועים קטנים ובינוניים, פועל מאז 1999. רמת הכשרות לפי בקשה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C02114C70655E4A/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://papa.idoido.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
@@ -8995,7 +9140,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gardn-hvl-gn-vavlm-ayrvaym-bar-shba",
       "name": "גארדן הול גן ואולם אירועים",
@@ -9020,6 +9165,16 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4C10041244/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.bemazaltov.co.il/",
+          "name": "במזל טוב",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/",
+          "name": "b144",
+          "accessed": "2026-12-07"
         }
       ],
       "confidence": "medium",

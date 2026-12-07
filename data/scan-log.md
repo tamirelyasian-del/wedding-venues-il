@@ -120,3 +120,10 @@
 - Medium: קלרה קריית גת (phone, Instagram), אדורה דימונה (phone, Instagram), ליאם שדרות (up to 350, Facebook).
 - No official site: אולמי מרסל וניו (marcelle-venue.co.il does not exist), אולמי דניאל דימונה (directories only, המלאכה 3), איבנט אשדוד (b144 only).
 - Possible new venue for discovery: גני דניאל דימונה (ganeydaniel.com, התעשייה 1), a different business from אולמי דניאל. Not venues to search by name: בסונוב תמרה, דהן שלמה. Already done in batch 6: לשם, הינומה.
+
+## 2026-12-07 — verification pass 2, batch 8 (search queue, Shfela and Be'er Sheva)
+- Search queue (15, marked). From own site (high): עדיה יבנה (adia.co.il, עדיה פאלאס 850 and עדיה בוטיק 520, next to a train station), אגדתא (agadata.com, צומת ראם, main hall 400–800 plus אולם דקלים from 200), חוות דרך ארץ (deretz.co.il, weddings March to December), גלוריה (gloria-events.co.il, 80–200), אמרלד בית שמש (emeraldgarden.co.il, 350–950, mehadrin Beit Yosef), אולמי פפה מישל (papa.idoido.co.il).
+- Medium: גארדן הול באר שבע (phone, Instagram; garden-hall.co.il no longer exists), TOP דוראן רחובות (up to 600), סברס קרית עקרון (up to 200, phone; its email domain has no site), אהבתיה קרית מלאכי (phone, Instagram).
+- Duplicate removed: "אולמי כינור דוד - חזן" → אולמי כינור דוד (Beit Shemesh has one Kinor David hall, at האומן 2). 361 → 360.
+- No site, nothing added: אולם אילת שרה (a community hall in the Esh Kodesh synagogue building), א. תבל השקעות גדרה (looks like a company name, not a venue).
+- Venues to check: אולמי פפה מישל's own site gives מאיר שניידרוביץ' 6 in קריית יהודית, while b144 and directories still say ההסתדרות 85; the site's address was used. גני כנען (kibbutz Na'an) may have closed: its domain no longer answers and its Instagram bio says the place closed. Google also suggests "טופ דוראן נסגר", so TOP דוראן may have closed too. Alegria's own site gives המלך חסן 12, קריית עקרון, which supports moving it out of Tel Aviv (batch 6).
