@@ -9,5 +9,7 @@
   {"id": "zylbrmn-rchl-av-d-rmt-gn", "name": "זילברמן רחל (עו\"ד)", "city": "רמת גן", "reason": "A lawyer's office, not a venue"},
   {"id": "avlmy-kynvr-dvd-chzn-byt-shmsh", "name": "אולמי כינור דוד - חזן", "city": "בית שמש", "duplicate_of": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh", "reason": "Beit Shemesh has one Kinor David hall (האומן 2, east industrial zone); this b144 listing adds the owner's name"},
   {"id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh", "name": "חצר המלכה, גן ארועים , המלכה", "city": "גדרה", "duplicate_of": "chtzr-hmlkh-gn-arvaym-gdrh", "reason": "Second b144 listing of חצר המלכה at צומת כנות; there is one Queen's Court venue"},
-  {"id": "by-and-ayy-gny-ayrvaym-rchvbvt", "name": "בי אנד איי גני אירועים", "city": "רחובות", "duplicate_of": "hprds-byt-layrvaym-rchvbvt", "reason": "Company name (founded 2021) listed at the same spot as הפרדס בית לאירועים"}
+  {"id": "by-and-ayy-gny-ayrvaym-rchvbvt", "name": "בי אנד איי גני אירועים", "city": "רחובות", "duplicate_of": "hprds-byt-layrvaym-rchvbvt", "reason": "Company name (founded 2021) listed at the same spot as הפרדס בית לאירועים"},
+  {"id": "avlmy-bny-bryt-hvd-hshrvn", "name": "אולמי בני ברית", "city": "הוד השרון", "duplicate_of": "achvzt-hshrvn-hvd-hshrvn", "reason": "Same hall as אחוזת השרון (בני ברית 7), about 100 m apart on the same street"},
+  {"id": "ayryyt-hvd-hshrvn-hvd-hshrvn", "name": "עיריית הוד השרון", "city": "הוד השרון", "reason": "The Hod HaSharon municipality building, not a venue"}
 ]

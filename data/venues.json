@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:51:11.985Z",
+  "updated": "2026-12-07T20:54:48.717Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -5556,32 +5556,6 @@
       "spaces": []
     },
     {
-      "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
-      "status": "active",
-      "id": "avlmy-bny-bryt-hvd-hshrvn",
-      "name": "אולמי בני ברית",
-      "type": "hall",
-      "address": "בני ברית 2, הוד השרון",
-      "city": "הוד השרון",
-      "region": "sharon",
-      "lat": 32.155324,
-      "lng": 34.890511,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בהוד השרון.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/411404134470655D4A1D0210/",
-          "name": "b144",
-          "accessed": "2026-12-04"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
@@ -5710,7 +5684,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "achvzt-hshrvn-hvd-hshrvn",
       "name": "אחוזת השרון - אולם אירועים",
@@ -5721,9 +5695,17 @@
       "lat": 32.154486,
       "lng": 34.890768,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "וילה / אחוזה בהוד השרון.",
+      "contact": {
+        "website": "https://achuzat-hasharon.co.il/",
+        "phone": "09-7405851",
+        "email": "achuzat5@gmail.com",
+        "facebook": "https://www.facebook.com/hachuzat.Ha.Sharon.Events"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם ותיק בהוד השרון לבריתות, בר מצוות, חינות וחתונות עד כ-300 מוזמנים, עם חניה בחינם. אפשר להזמין כשרות גלאט מהדרין.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9433382230",
@@ -5734,10 +5716,24 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134079645B4A14021B/",
           "name": "b144",
           "accessed": "2026-12-04"
+        },
+        {
+          "url": "https://achuzat-hasharon.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -5840,7 +5836,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "bdvlynh-badolina-rannh",
       "name": "בדולינה - Badolina",
@@ -5851,18 +5847,38 @@
       "lat": 32.193923,
       "lng": 34.881559,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.badolinaevents.com/",
+        "phone": "09-8890055",
+        "facebook": "https://www.facebook.com/Badolina.events.rannana",
+        "instagram": "https://www.instagram.com/badolinaevents/"
+      },
       "features": [],
-      "description": "אולם ברעננה.",
+      "description": "אולם וגן אירועים ברעננה בסגנון ירוק ואורבני, לאירועים של 150 עד 450 איש.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/940467131",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.badolinaevents.com/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם והגן",
+          "kind": "mixed",
+          "capacity_max": 450,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 150
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -5926,29 +5942,49 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gayh-chdrh",
       "name": "גאיה",
       "type": "hall",
-      "address": "המסגר 14",
+      "address": "האומן 12, חדרה",
       "city": "חדרה",
       "region": "sharon",
       "lat": 32.447658,
       "lng": 34.915716,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://gaya-hadera.co.il/",
+        "phone": "055-4539422",
+        "email": "office@gaya-hadera.co.il",
+        "facebook": "https://www.facebook.com/gayya",
+        "instagram": "https://www.instagram.com/gayahadera/"
+      },
       "features": [],
-      "description": "אולם בחדרה.",
+      "description": "גן ואולם אירועים בחדרה, פועל מאז 2009 ושופץ ב-2025, לאירועים עד 800 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/93464995",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://gaya-hadera.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "הגן והאולם",
+          "kind": "mixed",
+          "capacity_max": 800,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-04",
@@ -6018,29 +6054,49 @@
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gn-ayrvaym-vyh-kslyv-chdrh",
       "name": "גן אירועים ויה קסליו",
       "type": "garden",
-      "address": "הזגג 5, חדרה",
+      "address": "הזגג 19, חדרה",
       "city": "חדרה",
       "region": "sharon",
       "lat": 32.449561,
       "lng": 34.916018,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "rabbanut",
+      "contact": {
+        "website": "http://www.viacaselio.co.il/",
+        "phone": "04-6306080",
+        "email": "viacaselio@gmail.com",
+        "facebook": "https://www.facebook.com/caselio/",
+        "instagram": "https://www.instagram.com/viacaselio/"
+      },
       "features": [],
-      "description": "גן אירועים בחדרה.",
+      "description": "גן ואולם אירועים בחדרה, דקות מכבישים 2 ו-4, עם חופה בגן ואולם לכל מזג אוויר, עד 700 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134175615E4D1D0215/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "http://www.viacaselio.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "הגן והאולם",
+          "kind": "mixed",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-04",
@@ -6193,28 +6249,38 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "vvaly-avlm-ayrvaym-vknsym-bshrvn-kpr-sba",
       "name": "וואלי - אולם אירועים וכנסים בשרון",
       "type": "hall",
-      "address": "זאב בלפר",
+      "address": "זאב בלפר 27, כפר סבא",
       "city": "כפר סבא",
       "region": "sharon",
       "lat": 32.188335,
       "lng": 34.952558,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.valley-events.co.il/",
+        "email": "office@valley-events.co.il",
+        "facebook": "https://www.facebook.com/valley.events.co.il/",
+        "instagram": "https://www.instagram.com/valley.events/"
+      },
       "features": [],
-      "description": "אולם בכפר סבא.",
+      "description": "מתחם אירועים אורבני בכפר סבא ליד כביש 6, מוקדש לחתונות.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/866595645",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.valley-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -6284,7 +6350,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "chvvt-rvnyt-rannh",
       "name": "חוות רונית",
@@ -6294,17 +6360,29 @@
       "lat": 32.229265,
       "lng": 34.839728,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "וילה / אחוזה ברעננה.",
+      "contact": {
+        "website": "https://ronitfarm.com/",
+        "phone": "09-9584181",
+        "facebook": "https://www.facebook.com/ronitfarm/",
+        "instagram": "https://www.instagram.com/ronitfarm/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "חווה ליד יקום עם אגם, אולם מקורה של 1,200 מ\"ר שאפשר לחלק לשלושה, מבנה זכוכית שנוסף בחורף ואמפיתיאטרון לאירועים גדולים בקיץ.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/403646360",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://ronitfarm.com/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -6768,34 +6846,8 @@
       ]
     },
     {
-      "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
-      "status": "active",
-      "id": "ayryyt-hvd-hshrvn-hvd-hshrvn",
-      "name": "עיריית הוד השרון",
-      "type": "hall",
-      "address": "דרך רמתיים 39, הוד השרון",
-      "city": "הוד השרון",
-      "region": "sharon",
-      "lat": 32.159031,
-      "lng": 34.894719,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בהוד השרון.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4014051644726155491405/",
-          "name": "b144",
-          "accessed": "2026-12-04"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-almh-abn-yhvdh",
       "name": "עלמה בית לאירועים",
@@ -6806,9 +6858,14 @@
       "lat": 32.279679,
       "lng": 34.892311,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://almahouse.co.il/",
+        "phone": "072-3302324",
+        "facebook": "https://www.facebook.com/almahouse1/",
+        "instagram": "https://www.instagram.com/alma_events_house/"
+      },
       "features": [],
-      "description": "אולם באבן יהודה.",
+      "description": "בית לאירועים באבן יהודה עם חצר של 7 דונם, בריכה ואולם בסגנון מודרני-קלאסי.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134077675B40170C11/",
@@ -6819,9 +6876,14 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340766C544D11031B/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://almahouse.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -6888,28 +6950,42 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "kdyta-chdrh",
       "name": "קדיתא",
       "type": "hall",
-      "address": "המסיק",
+      "address": "המסיק 5, עמק חפר",
       "city": "חדרה",
       "region": "sharon",
       "lat": 32.401857,
       "lng": 34.895513,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בחדרה.",
+      "contact": {
+        "website": "https://kadita-events.co.il/",
+        "phone": "055-453-9715",
+        "email": "info@kadita-events.co.il",
+        "facebook": "https://www.facebook.com/kadita.events",
+        "instagram": "https://www.instagram.com/kadita_events/"
+      },
+      "features": [
+        "accessible",
+        "parking"
+      ],
+      "description": "מתחם של 6 דונם בעמק חפר עם גן, חופה על המים ואולם בסגנון אירופאי, לאירועים מ-250 מוזמנים. נגיש, כולל רמפה לחופה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13412809627",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://kadita-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
