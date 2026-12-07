@@ -1,12 +1,30 @@
 // Merges scan results into data/venues.json without clobbering hand-made fixes.
 // Usage: npm run merge -- work/incoming-2026-12-01.json [more.json ...]
 // Each input file is a JSON array of (partial) venues. Matching order: id, google_place_id, name+city.
-import { VENUES_PATH, loadDb, readJson, today, writeJson } from './lib';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { DATA, VENUES_PATH, loadDb, readJson, today, writeJson } from './lib';
 import { normalizeHebrew } from '../src/shared/search';
 import { coreName, distanceKm } from '../src/shared/extract';
 import type { PriceRow, Space, Venue, VenueDb } from '../src/shared/types';
 
 type Incoming = Partial<Venue> & { name: string; city: string };
+
+/** A venue removed from the map by hand: a duplicate of another venue, or not a venue at all. */
+export type Removed = { id: string; name: string; city: string; duplicate_of?: string; reason: string };
+export const REMOVED_PATH = join(DATA, 'removed.json');
+export const loadRemoved = (): Removed[] => (existsSync(REMOVED_PATH) ? readJson<Removed[]>(REMOVED_PATH) : []);
+
+/** Routes scan results for a removed venue: to the venue it duplicates, or nowhere (null). */
+export function routeRemoved(inc: Incoming, removed: Removed[]): Incoming | null {
+  const key = normalizeHebrew(inc.name) + '|' + normalizeHebrew(inc.city);
+  const r = removed.find((x) => x.id === inc.id || normalizeHebrew(x.name) + '|' + normalizeHebrew(x.city) === key);
+  if (!r) return inc;
+  if (!r.duplicate_of) return null;
+  // Only facts carry over; the kept venue keeps its own id, name and location.
+  const { name: _n, city: _c, lat: _la, lng: _ln, address: _a, google_place_id: _g, ...rest } = inc;
+  return { ...rest, id: r.duplicate_of, name: '', city: '' };
+}
 
 const isObj = (x: unknown): x is Record<string, unknown> =>
   typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -129,11 +147,14 @@ export function findMatch(venues: Venue[], inc: Incoming): number {
   });
 }
 
-export function mergeInto(db: VenueDb, incoming: Incoming[]): { added: string[]; updated: string[] } {
+export function mergeInto(db: VenueDb, incoming: Incoming[], removed: Removed[] = []): { added: string[]; updated: string[] } {
   const added: string[] = [];
   const updated: string[] = [];
-  for (const inc of incoming) {
+  for (const raw of incoming) {
+    const inc = routeRemoved(raw, removed);
+    if (!inc) continue;
     const i = findMatch(db.venues, inc);
+    if (i < 0 && !inc.name) continue; // duplicate_of points at a venue that is gone
     if (i >= 0) {
       db.venues[i] = mergeVenue(db.venues[i], inc);
       updated.push(db.venues[i].id);
@@ -156,7 +177,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   const db = loadDb();
   const incoming = files.flatMap((f) => readJson<Incoming[]>(f));
-  const { added, updated } = mergeInto(db, incoming);
+  const { added, updated } = mergeInto(db, incoming, loadRemoved());
   writeJson(VENUES_PATH, db);
   console.log(`added ${added.length}: ${added.join(', ') || '-'}`);
   console.log(`updated ${updated.length}: ${updated.join(', ') || '-'}`);

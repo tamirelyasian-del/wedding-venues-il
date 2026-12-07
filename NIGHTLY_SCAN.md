@@ -73,6 +73,9 @@ respect robots.txt; never fill a field by guessing — omit it instead.
 How merging protects data: records with lower confidence than what is stored only fill gaps (they never
 overwrite, never lower confidence); "unknown"/empty values never replace known ones; fields listed in a
 venue's `locked` array are never touched; suspicious link domains are rejected by `validate`.
+Venues removed by hand are listed in `data/removed.json`: scan results for a duplicate are routed to the
+venue it duplicates, and results for a non-venue are dropped, so neither comes back. To remove another
+venue, add it there (with `duplicate_of` when it is a duplicate) and delete its record from `venues.json`.
 
 Then:
 ```bash

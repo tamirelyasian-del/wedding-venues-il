@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T20:32:30.788Z",
+  "updated": "2026-12-07T20:35:11.784Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "adl-ayrvaym-myvchdym-rashvn-ltzyvn",
       "name": "אדל אירועים מיוחדים",
@@ -15,19 +15,51 @@
       "lng": 34.81132,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "https://www.facebook.com/adelevents/"
+        "facebook": "https://www.facebook.com/adelevents",
+        "website": "https://www.adelevents.co.il/",
+        "phone": "077-2307191",
+        "email": "info@adelevents.co.il",
+        "instagram": "https://www.instagram.com/adel_events/"
       },
-      "features": [],
-      "description": "אולם בראשון לציון.",
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם בוטיק בראשון לציון לאירועים של 70 עד 130 אורחים, עם חניה פרטית.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B12041A47/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.adelevents.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 130,
+          "features": [],
+          "pricing": [
+            {
+              "day": "any",
+              "season": "any",
+              "price_per_guest": 195,
+              "min_guests": 80,
+              "source": "https://www.adelevents.co.il/",
+              "date": "2026-12-07",
+              "confidence": "high"
+            }
+          ],
+          "capacity_min": 70
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -232,32 +264,6 @@
         {
           "url": "https://www.openstreetmap.org/way/175196857",
           "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
-      "status": "active",
-      "id": "avlmy-alysvn-arvaym-vshmchvt-rmlh",
-      "name": "אולמי אליסון ארועים ושמחות",
-      "type": "hall",
-      "address": "אזור התעשיה, רמלה",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.931566,
-      "lng": 34.872938,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4F1404134470665D4B10001B/",
-          "name": "b144",
           "accessed": "2026-12-01"
         }
       ],
@@ -538,28 +544,42 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "alysvn-avlm-ayrvaym-rmlh",
       "name": "אליסון, אולם אירועים",
       "type": "hall",
-      "address": "היצירה, רמלה",
+      "address": "היצירה 21, רמלה",
       "city": "רמלה",
       "region": "center",
       "lat": 31.933037,
       "lng": 34.883115,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://alison-events.co.il/",
+        "phone": "08-9246292",
+        "facebook": "https://www.facebook.com/aleisonrmala/"
+      },
       "features": [],
-      "description": "אולם ברמלה.",
+      "description": "אולם ותיק באזור התעשייה של רמלה (משנת 1990), שופץ ב-2025. האוכל כשר למהדרין מהמטבח של המקום.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134072605C4B140517/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4F1404134470665D4B10001B/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://alison-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -701,28 +721,37 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "aksyyt-ayrvaym-avr-yhvdh",
       "name": "אקסייט אירועים",
       "type": "hall",
-      "address": "החרושת 6, אור יהודה",
+      "address": "החרושת 4, אור יהודה",
       "city": "אור יהודה",
       "region": "center",
       "lat": 32.020875,
       "lng": 34.861693,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם באור יהודה.",
+      "contact": {
+        "website": "https://www.excitehalls.co.il/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "אולם עם גן באזור התעשייה של אור יהודה, לאירועים של יותר מ-400 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340776C5D481D0D11/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.excitehalls.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -1152,42 +1181,6 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "hmrpst-avlm-ayrvaym-vmsadh-bt-ym",
-      "name": "המרפסת",
-      "type": "hall",
-      "address": "בן גוריון",
-      "city": "בת ים",
-      "region": "center",
-      "lat": 32.018617,
-      "lng": 34.738612,
-      "kashrut": "rabbanut",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבת ים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C0413407962584B13071B/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C0413407962584B13071A/",
-          "name": "b144",
-          "accessed": "2026-12-03"
-        },
-        {
-          "url": "https://www.openstreetmap.org/node/1938812801",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-06"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
@@ -1241,7 +1234,7 @@
       "region": "center",
       "lat": 32.018546,
       "lng": 34.73906,
-      "kashrut": "unknown",
+      "kashrut": "rabbanut",
       "contact": {
         "facebook": "https://he-il.facebook.com/hamirpesetbatyam/",
         "phone": "03-5521675"
@@ -1273,6 +1266,16 @@
           "url": "https://www.t.co.il/",
           "name": "T.co.il",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407962584B13071B/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407962584B13071A/",
+          "name": "b144",
+          "accessed": "2026-12-03"
         }
       ],
       "confidence": "medium",
@@ -1453,32 +1456,6 @@
       "kashrut_cert": "הרבנות נס ציונה ובד\"ץ \"יורה דעה\" (הרב שלמה מחפוד)"
     },
     {
-      "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "zylbrmn-rchl-av-d-rmt-gn",
-      "name": "זילברמן רחל (עו\"ד)",
-      "type": "hall",
-      "address": "העצמאות 12, רמת גן",
-      "city": "רמת גן",
-      "region": "center",
-      "lat": 32.060145,
-      "lng": 34.843078,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמת גן.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134073645A4F110613/",
-          "name": "b144",
-          "accessed": "2026-12-06"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
@@ -1573,6 +1550,11 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134170665849160516/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134170665849160611/",
+          "name": "b144",
+          "accessed": "2026-12-01"
         }
       ],
       "confidence": "low",
@@ -1598,32 +1580,6 @@
         {
           "url": "https://www.openstreetmap.org/way/357003535",
           "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
-      "status": "active",
-      "id": "m-s-r-shylt-ba-m-rmlh",
-      "name": "מ.ס.ר שילת בע''מ",
-      "type": "hall",
-      "address": "שמחה הולצברג 16, רמלה",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.931649,
-      "lng": 34.853049,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134170665849160611/",
-          "name": "b144",
           "accessed": "2026-12-01"
         }
       ],
@@ -2158,7 +2114,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-01",
       "status": "active",
       "id": "ksnadv-ayrvaym-ptch-tkvvh",
       "name": "קסנאדו - אירועים",
@@ -2177,28 +2133,7 @@
           "url": "https://www.b144.co.il/b144_sip/401C041341766359411D0C1A/",
           "name": "b144",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "status": "active",
-      "id": "ksndv-ptch-tkvvh",
-      "name": "קסנדו",
-      "type": "hall",
-      "address": "התבור",
-      "city": "פתח תקווה",
-      "region": "center",
-      "lat": 32.108064,
-      "lng": 34.887857,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בפתח תקווה.",
-      "sources": [
+        },
         {
           "url": "https://www.openstreetmap.org/node/9761795332",
           "name": "OpenStreetMap",
@@ -2206,16 +2141,7 @@
         }
       ],
       "confidence": "low",
-      "spaces": [
-        {
-          "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
-          "capacity_max": 1200,
-          "features": [],
-          "pricing": []
-        }
-      ]
+      "spaces": []
     },
     {
       "first_seen": "2026-12-01",
@@ -2325,29 +2251,50 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "tryn-ayrvaym-rashvn-ltzyvn",
       "name": "תרין אירועים",
       "type": "hall",
-      "address": "אליעזר מזל 16, ראשון לציון",
+      "address": "אליעזר מזל 6, ראשון לציון",
       "city": "ראשון לציון",
       "region": "center",
       "lat": 31.990997,
       "lng": 34.772266,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בראשון לציון.",
+      "contact": {
+        "website": "https://www.tarin.co.il/",
+        "phone": "055-4539324",
+        "facebook": "https://www.facebook.com/tarinevents/",
+        "instagram": "https://www.instagram.com/tarin_events/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם בראשון לציון המשלב גן ואולם, לאירועים עד 1,000 אורחים, עם חניה צמודה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041341756C5C41150612/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.tarin.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "גן ואולם",
+          "kind": "mixed",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8461,32 +8408,6 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "status": "active",
-      "id": "avlm-ayrvaym-syvvyv-ashklvn",
-      "name": "אולם אירועים סיוויו",
-      "type": "hall",
-      "address": "יפה נוף",
-      "city": "אשקלון",
-      "region": "south",
-      "lat": 31.683469,
-      "lng": 34.561798,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם באשקלון.",
-      "sources": [
-        {
-          "url": "https://www.openstreetmap.org/way/354663557",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-agmym-gn-ayrvaym-bar-shba",
@@ -8813,61 +8734,19 @@
           "url": "https://aliba.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
-        }
-      ],
-      "confidence": "high",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
-      "status": "active",
-      "id": "alybh-gn-vavlm-ayrvaym-avpkym",
-      "name": "אליבה - גן ואולם אירועים",
-      "type": "garden",
-      "address": "ירמיהו 34, אופקים",
-      "city": "אופקים",
-      "region": "south",
-      "lat": 31.303548,
-      "lng": 34.626365,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים באופקים.",
-      "sources": [
+        },
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134078675449110117/",
           "name": "b144",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
-      "status": "active",
-      "id": "alybh-mtchm-ayrvaym-vknsym-avpkym",
-      "name": "אליבה מתחם אירועים וכנסים",
-      "type": "hall",
-      "address": "מרכז מסחרי חדש 27, אופקים",
-      "city": "אופקים",
-      "region": "south",
-      "lat": 31.311337,
-      "lng": 34.622824,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם באופקים.",
-      "sources": [
+        },
         {
           "url": "https://www.b144.co.il/b144_sip/401C0413407962544E100D15/",
           "name": "b144",
           "accessed": "2026-12-01"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -9647,6 +9526,11 @@
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134079635D4A110D13/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/354663557",
+          "name": "OpenStreetMap",
           "accessed": "2026-12-01"
         }
       ],

@@ -1,0 +1,10 @@
+[
+  { "id": "avlmy-alysvn-arvaym-vshmchvt-rmlh", "name": "אולמי אליסון ארועים ושמחות", "city": "רמלה", "duplicate_of": "alysvn-avlm-ayrvaym-rmlh", "reason": "Same venue as אליסון, אולם אירועים (one site, alison-events.co.il, at היצירה 21)" },
+  { "id": "m-s-r-shylt-ba-m-rmlh", "name": "מ.ס.ר שילת בע''מ", "city": "רמלה", "duplicate_of": "kvkb-sgvl-ayrvaym-rmlh", "reason": "Company name registered at כוכב סגול's address" },
+  { "id": "ksndv-ptch-tkvvh", "name": "קסנדו", "city": "פתח תקווה", "duplicate_of": "ksnadv-ayrvaym-ptch-tkvvh", "reason": "OpenStreetMap spelling of קסנאדו, same spot" },
+  { "id": "hmrpst-avlm-ayrvaym-vmsadh-bt-ym", "name": "המרפסת", "city": "בת ים", "duplicate_of": "hmrpst-bt-ym-bt-ym", "reason": "Same hall as המרפסת בת ים (דרך בן גוריון 83)" },
+  { "id": "alybh-gn-vavlm-ayrvaym-avpkym", "name": "אליבה - גן ואולם אירועים", "city": "אופקים", "duplicate_of": "alyba-avpkym", "reason": "Misspelling of אליבא; Ofakim has one Aliba venue" },
+  { "id": "alybh-mtchm-ayrvaym-vknsym-avpkym", "name": "אליבה מתחם אירועים וכנסים", "city": "אופקים", "duplicate_of": "alyba-avpkym", "reason": "Misspelling of אליבא; Ofakim has one Aliba venue" },
+  { "id": "avlm-ayrvaym-syvvyv-ashklvn", "name": "אולם אירועים סיוויו", "city": "אשקלון", "duplicate_of": "sybyv-avlm-ayrvaym-ashklvn", "reason": "Both are C View at the Leonardo hotel, Golani St" },
+  { "id": "zylbrmn-rchl-av-d-rmt-gn", "name": "זילברמן רחל (עו\"ד)", "city": "רמת גן", "reason": "A lawyer's office, not a venue" }
+]

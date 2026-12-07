@@ -101,3 +101,11 @@
 ## 2026-12-07 — verification pass 2, batch 4 (search queue, south)
 - Search queue (12, marked). Medium: פפה נתיבות (rabbanut Netivot, on the religious council's list), רפאלי אשקלון (address ההסתדרות 40 and phone), שבא אשקלון (phone, Instagram). No official site found: טיבולי גרדן אשדוד. Not searched this time: שמיים כחולים, שוהם אירועים קרית גת, טרופי גן, זרריב אורן, אחוזת דניאל.
 - Possible duplicates: "אליבה - גן ואולם אירועים" and "אליבה מתחם אירועים וכנסים" (both Ofakim) are probably the same venue as אליבא; "סיביו אולם אירועים" (גולני 12) and "אולם אירועים סיוויו" (Ashkelon) are probably both C View.
+
+## 2026-12-07 — verification pass 2, batch 5 (duplicates)
+- New `data/removed.json` + merge rule: a removed duplicate's scan results go to the venue it duplicates, and a removed non-venue is dropped, so discovery does not add them back. 8 records removed (369 → 361):
+  - Duplicates merged into the kept venue: אולמי אליסון ארועים ושמחות → אליסון, אולם אירועים; מ.ס.ר שילת → כוכב סגול; קסנדו → קסנאדו; המרפסת → המרפסת בת ים; אליבה ×2 → אליבא; סיוויו → סיביו (C View).
+  - Not a venue: זילברמן רחל (עו"ד).
+- Checked and kept as separate venues: אדל אירועים and מון (ex-Moonstone) are two halls in the same building at פלוטיצקי 18; תרין is at אליעזר מזל 6 (address fixed), so אולמי הרודיון (16) stays until checked; גני סאם and אקסייט share an address but no source ties them.
+- Verified from own site while checking (high): אליסון רמלה (alison-events.co.il, mehadrin, היצירה 21), אדל אירועים (70–130 guests, 195 ₪ per guest from 80 guests), תרין (up to 1,000), אקסייט (excitehalls.co.il, החרושת 4).
+- Still for a person to decide (not removed): דום אקספו (show dome), מופת יהוד (culture hall), רוטשילד 57 (meeting rooms).
