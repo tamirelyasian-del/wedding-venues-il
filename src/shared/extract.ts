@@ -118,7 +118,7 @@ export function isSuspiciousUrl(u: string): boolean {
 }
 
 /** Directory / social / index pages: useful as sources, but never a venue's own website. */
-const DIRECTORY_HOST = /(^|\.)(facebook\.com|instagram\.com|linktr\.ee|b144\.co\.il|b144websites\.co\.il|d\.co\.il|easy\.co\.il|index\.co\.il|index\.org\.il|mit4mit\.co\.il|barbatmitzva\.co\.il|smahot\.co\.il|rol\.co\.il|zap\.co\.il|business\.site|wixsite\.com|tiuli\.com)$/i;
+const DIRECTORY_HOST = /(^|\.)(facebook\.com|instagram\.com|linktr\.ee|b144\.co\.il|b144websites\.co\.il|d\.co\.il|easy\.co\.il|index\.co\.il|index\.org\.il|mit4mit\.co\.il|barbatmitzva\.co\.il|smahot\.co\.il|rol\.co\.il|zap\.co\.il|business\.site|wixsite\.com|tiuli\.com|mekomot-eruim\.co\.il|linot\.co\.il|mitchatnim\.co\.il|mefik\.co\.il)$/i;
 
 export function isDirectoryUrl(u: string): boolean {
   try {

@@ -109,3 +109,8 @@
 - Checked and kept as separate venues: אדל אירועים and מון (ex-Moonstone) are two halls in the same building at פלוטיצקי 18; תרין is at אליעזר מזל 6 (address fixed), so אולמי הרודיון (16) stays until checked; גני סאם and אקסייט share an address but no source ties them.
 - Verified from own site while checking (high): אליסון רמלה (alison-events.co.il, mehadrin, היצירה 21), אדל אירועים (70–130 guests, 195 ₪ per guest from 80 guests), תרין (up to 1,000), אקסייט (excitehalls.co.il, החרושת 4).
 - Still for a person to decide (not removed): דום אקספו (show dome), מופת יהוד (culture hall), רוטשילד 57 (meeting rooms).
+
+## 2026-12-07 — verification pass 2, batch 6 (leftover unreachable sites)
+- Directory links stored as "website" removed (אחוזת דוד בגלבוע, סער חי נהריה, אלגריה, הגן האורבני); mekomot-eruim, linot, mitchatnim and mefik added to the directory-domain list so those venues go to the search queue.
+- Medium: אולמי לשם אשקלון (phone, Instagram), Pasha Palace (Instagram), הינומה באר שבע (address מקס נורדאו 1, phone, Facebook; hinooma.com is an unfinished template, not used), אחוזת דוד בגלבוע (phone, Instagram fixed: the stored link was an Instagram login page).
+- Venues to check: "אלגריה אירועים" is placed in Tel Aviv, but Alegria (alegriaevent.co.il, halls of 900 and 600) is on road 40 near Kiryat Ekron/Rehovot, matching its 08 phone. Its city and map position need fixing by hand. אחוזת דוד's own domain adavid.co.il did not respond.

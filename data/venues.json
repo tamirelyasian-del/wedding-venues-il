@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:35:11.784Z",
+  "updated": "2026-12-07T20:36:15.667Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -4803,9 +4803,8 @@
       "lng": 35.420637,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8026702",
-        "website": "https://mekomot-eruim.co.il/businesses/Ahuzat-David-in-Gilboa",
-        "instagram": "https://www.instagram.com/accounts/login/?next=/adavid.co.il/"
+        "phone": "04-8718728",
+        "instagram": "https://www.instagram.com/adavid.co.il/"
       },
       "features": [
         "accessible"
@@ -4815,6 +4814,16 @@
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1601114371635C4F/",
           "name": "b144",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.instagram.com/adavid.co.il/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.mit4mit.co.il/",
+          "name": "mit4mit",
           "accessed": "2026-12-07"
         }
       ],
@@ -5227,8 +5236,7 @@
       "lng": 35.112629,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8620718",
-        "website": "https://www.linot.co.il/"
+        "phone": "076-8620718"
       },
       "features": [
         "accessible"
@@ -5322,7 +5330,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "pasha-palace-banh",
       "name": "Pasha Palace",
@@ -5333,7 +5341,8 @@
       "lng": 35.277536,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "https://www.facebook.com/PashaPalace1992/"
+        "facebook": "https://www.facebook.com/PashaPalace1992/",
+        "instagram": "https://www.instagram.com/pasha.palace/"
       },
       "features": [],
       "description": "אולם בבענה.",
@@ -5342,9 +5351,14 @@
           "url": "https://www.openstreetmap.org/node/14366125089",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/pasha.palace/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -8541,7 +8555,10 @@
       "lat": 31.665137,
       "lng": 34.584287,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "08-6759697",
+        "instagram": "https://www.instagram.com/leshem_event/"
+      },
       "features": [],
       "description": "אולם באשקלון.",
       "sources": [
@@ -8554,9 +8571,19 @@
           "url": "https://smahot.co.il/business/%D7%90%D7%95%D7%9C%D7%9D-%D7%9C%D7%A9%D7%9D/",
           "name": "smahot.co.il",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/leshem_event/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "mitchatnim",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -9177,13 +9204,16 @@
       "id": "hynvmh-gn-ayrvaym-bar-shba",
       "name": "הינומה גן אירועים",
       "type": "garden",
-      "address": "נורדאו מקס 9, באר שבע",
+      "address": "מקס נורדאו 1, באר שבע",
       "city": "באר שבע",
       "region": "south",
       "lat": 31.241674,
       "lng": 34.799758,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "08-6239752",
+        "facebook": "https://www.facebook.com/hinumagarden"
+      },
       "features": [],
       "description": "גן אירועים בבאר שבע.",
       "sources": [
@@ -9196,9 +9226,19 @@
           "url": "http://hinuma.index.co.il/",
           "name": "hinuma.index.co.il",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "mitchatnim",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.eventplaces.co.il/",
+          "name": "eventplaces",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -10567,8 +10607,7 @@
       "lng": 34.788943,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "08-9477800",
-        "website": "http://alegria.mitchatnim.co.il/"
+        "phone": "08-9477800"
       },
       "features": [],
       "description": "אולם בתל אביב יפו.",
@@ -10945,7 +10984,6 @@
       "lng": 34.766385,
       "kashrut": "rabbanut",
       "contact": {
-        "website": "http://haoman17.mefik.co.il/",
         "phone": "076-8019485"
       },
       "features": [
