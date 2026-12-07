@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:44:55.751Z",
+  "updated": "2026-12-07T20:47:58.828Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -7468,7 +7468,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "barkh-avlm-ayrvaym-gdrh",
       "name": "בארכה - אולם אירועים",
@@ -7478,45 +7478,28 @@
       "region": "shfela",
       "lat": 31.808383,
       "lng": 34.766765,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://barakerestaurant.co.il/",
+        "phone": "050-8665112"
+      },
       "features": [],
-      "description": "אולם בגדרה.",
+      "description": "מסעדת בשרים כשרה בגדרה שמארחת גם אירועים קטנים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C0413407965594A170C14/",
           "name": "b144",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "by-and-ayy-gny-ayrvaym-rchvbvt",
-      "name": "בי אנד איי גני אירועים",
-      "type": "garden",
-      "address": "דרך גד פיינשטיין 815, רחובות",
-      "city": "רחובות",
-      "region": "shfela",
-      "lat": 31.897826,
-      "lng": 34.790541,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים ברחובות.",
-      "sources": [
+        },
         {
-          "url": "https://www.b144.co.il/b144_sip/401C041341766C5D4B1D0614/",
-          "name": "b144",
-          "accessed": "2026-12-01"
+          "url": "https://barakerestaurant.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [],
+      "kashrut_cert": "מהדרין, רבנות גדרה"
     },
     {
       "first_seen": "2026-12-01",
@@ -7553,7 +7536,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gvshn-ayrvaym-avlm-ayrvaym-rchvbvt",
       "name": "גושן אירועים - אולם אירועים",
@@ -7563,21 +7546,41 @@
       "region": "shfela",
       "lat": 31.892773,
       "lng": 34.811272,
-      "kashrut": "unknown",
+      "kashrut": "mehadrin",
       "contact": {
-        "facebook": "https://www.facebook.com/pages/%D7%92%D7%95%D7%A9%D7%9F-%D7%90%D7%95%D7%9C%D7%9D-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/772528939485800?ref=hl"
+        "facebook": "https://www.facebook.com/pages/%D7%92%D7%95%D7%A9%D7%9F-%D7%90%D7%95%D7%9C%D7%9D-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/772528939485800?ref=hl",
+        "website": "https://www.rimonim-rehovot.co.il/",
+        "phone": "052-9346432",
+        "email": "rimonim13@gmail.com"
       },
-      "features": [],
-      "description": "אולם ברחובות.",
+      "features": [
+        "parking"
+      ],
+      "description": "אולם בוטיק ברחובות, בין פארק המדע למכון ויצמן, לבריתות, בר מצוות ואירועים קטנים עד 150 מוזמנים, עם פטיו לחופה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340776C5848130315/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.rimonim-rehovot.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "מהדרין, הרבנות הראשית רחובות"
     },
     {
       "first_seen": "2026-12-01",
@@ -7741,7 +7744,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hprds-byt-layrvaym-rchvbvt",
       "name": "הפרדס בית לאירועים",
@@ -7752,18 +7755,37 @@
       "lat": 31.897826,
       "lng": 34.790541,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://hapardesevents.co.il/",
+        "phone": "052-730-2777",
+        "facebook": "https://facebook.com/Hapardes.events",
+        "instagram": "https://www.instagram.com/hapardes_events/"
+      },
       "features": [],
-      "description": "אולם ברחובות.",
+      "description": "בית לאירועים ברחובות עם אולם זכוכית וגנים עם מים ועצי הדר, עד 1,000 מוזמנים בשני המתחמים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134177655A49110D14/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://hapardesevents.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "אולמי הפרדס וגן הפרדס",
+          "kind": "mixed",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -7944,57 +7966,52 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "chtzr-hmlkh-gn-arvaym-gdrh",
       "name": "חצר המלכה, גן ארועים",
       "type": "garden",
-      "address": "אזור תעשיה כנות, גדרה",
+      "address": "אדום 2, צומת כנות",
       "city": "גדרה",
       "region": "shfela",
       "lat": 31.817531,
       "lng": 34.785101,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "http://www.facebook.com/qce.co.il?sk=app_166656763390575"
+        "facebook": "https://www.facebook.com/qce.co.il/",
+        "website": "https://qce.co.il/",
+        "phone": "08-3819073",
+        "email": "office@qce.co.il",
+        "instagram": "https://www.instagram.com/queen_court_events/"
       },
-      "features": [],
-      "description": "גן אירועים בגדרה.",
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם בצומת כנות עם גן ושלושה אולמות שאפשר לחבר ולהפריד, לאירועים של 400 עד 1,200 אורחים. חניה צמודה בחינם.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/411C021A4074615C491405/",
           "name": "b144",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh",
-      "name": "חצר המלכה, גן ארועים , המלכה",
-      "type": "garden",
-      "address": "גדרה",
-      "city": "גדרה",
-      "region": "shfela",
-      "lat": 31.812699,
-      "lng": 34.79622,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים בגדרה.",
-      "sources": [
+        },
         {
-          "url": "https://www.b144.co.il/b144_sip/401C0413407762544F130311/",
-          "name": "b144",
-          "accessed": "2026-12-01"
+          "url": "https://qce.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "שלושה אולמות וגן",
+          "kind": "mixed",
+          "capacity_max": 1200,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 400
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8102,7 +8119,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "maglym-avlm-ayrvaym-ybnh",
       "name": "מעגלים - אולם אירועים",
@@ -8121,14 +8138,33 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134074675E49170015/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://baeem.co.il/",
+          "name": "באים",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://iplan.co.il/",
+          "name": "iPlan",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "nsyh-mtchm-ayrvaym-kryt-mlaky",
       "name": "נסיה מתחם אירועים",
@@ -8139,18 +8175,39 @@
       "lat": 31.730202,
       "lng": 34.746996,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://nesyaevent.co.il/",
+        "phone": "08-8535353",
+        "email": "kabala@nesyaevent.co.il",
+        "facebook": "https://www.facebook.com/nesya.event.israel",
+        "instagram": "https://www.instagram.com/nesya_event"
+      },
       "features": [],
-      "description": "אולם בקרית מלאכי.",
+      "description": "מתחם בצומת ראם עם שני אולמות בעיצוב אורבני, לאירועים של 250 עד 1,000 איש.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134172665E4A110115/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://nesyaevent.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "שני אולמות",
+          "kind": "indoor",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 250
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8293,13 +8350,15 @@
       "id": "pnynt-tmr-avlm-ayrvaym-byt-shmsh",
       "name": "פנינת תמר - אולם אירועים",
       "type": "hall",
-      "address": "תעשיה מזרח 9926, בית שמש",
+      "address": "שדרות יגאל אלון 17, בית שמש",
       "city": "בית שמש",
       "region": "shfela",
       "lat": 31.747041,
       "lng": 34.988099,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "02-9917767"
+      },
       "features": [],
       "description": "אולם בבית שמש.",
       "sources": [
@@ -8307,9 +8366,19 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340766C594C130C12/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.d.co.il/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -8382,24 +8451,54 @@
       "id": "shvns-ayrvaym-kryt-akrvn",
       "name": "שונס אירועים",
       "type": "hall",
-      "address": "בוסי סנט 8, קרית עקרון",
+      "address": "המלך חסן 6, קרית עקרון",
       "city": "קרית עקרון",
       "region": "shfela",
       "lat": 31.862166,
       "lng": 34.816953,
       "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בקרית עקרון.",
+      "contact": {
+        "website": "https://shons-events.co.il/",
+        "email": "shonsevents@gmail.com",
+        "facebook": "https://www.facebook.com/shons.events/",
+        "instagram": "https://www.instagram.com/shonsevents/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "אולם בצומת ביל\"ו לאירועים עד 300 מוזמנים, ועוד חדר גלריה לאירועים קטנים של 50 עד 120. חניה בחינם ומטבח כשר.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340776C5E4A150211/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://shons-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "gallery",
+          "name": "הגלריה",
+          "kind": "indoor",
+          "capacity_max": 120,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 50
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",

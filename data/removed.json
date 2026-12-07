@@ -7,5 +7,7 @@
   {"id": "alybh-mtchm-ayrvaym-vknsym-avpkym", "name": "אליבה מתחם אירועים וכנסים", "city": "אופקים", "duplicate_of": "alyba-avpkym", "reason": "Misspelling of אליבא; Ofakim has one Aliba venue"},
   {"id": "avlm-ayrvaym-syvvyv-ashklvn", "name": "אולם אירועים סיוויו", "city": "אשקלון", "duplicate_of": "sybyv-avlm-ayrvaym-ashklvn", "reason": "Both are C View at the Leonardo hotel, Golani St"},
   {"id": "zylbrmn-rchl-av-d-rmt-gn", "name": "זילברמן רחל (עו\"ד)", "city": "רמת גן", "reason": "A lawyer's office, not a venue"},
-  {"id": "avlmy-kynvr-dvd-chzn-byt-shmsh", "name": "אולמי כינור דוד - חזן", "city": "בית שמש", "duplicate_of": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh", "reason": "Beit Shemesh has one Kinor David hall (האומן 2, east industrial zone); this b144 listing adds the owner's name"}
+  {"id": "avlmy-kynvr-dvd-chzn-byt-shmsh", "name": "אולמי כינור דוד - חזן", "city": "בית שמש", "duplicate_of": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh", "reason": "Beit Shemesh has one Kinor David hall (האומן 2, east industrial zone); this b144 listing adds the owner's name"},
+  {"id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh", "name": "חצר המלכה, גן ארועים , המלכה", "city": "גדרה", "duplicate_of": "chtzr-hmlkh-gn-arvaym-gdrh", "reason": "Second b144 listing of חצר המלכה at צומת כנות; there is one Queen's Court venue"},
+  {"id": "by-and-ayy-gny-ayrvaym-rchvbvt", "name": "בי אנד איי גני אירועים", "city": "רחובות", "duplicate_of": "hprds-byt-layrvaym-rchvbvt", "reason": "Company name (founded 2021) listed at the same spot as הפרדס בית לאירועים"}
 ]
