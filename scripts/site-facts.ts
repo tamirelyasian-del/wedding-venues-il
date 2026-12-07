@@ -44,7 +44,8 @@ async function main() {
   const args = process.argv.slice(2);
   const start = args.find((a) => /^https?:/.test(a));
   if (!start) { console.error('usage: npm run site-facts -- <url> [--pages 4]'); process.exit(2); }
-  const maxPages = Number(args[args.indexOf('--pages') + 1] || 4);
+  const pagesAt = args.indexOf('--pages');
+  const maxPages = pagesAt >= 0 ? Number(args[pagesAt + 1]) || 4 : 4;
 
   const first = await get(start);
   if (!first) { console.log(JSON.stringify({ url: start, error: 'unreachable' })); return; }

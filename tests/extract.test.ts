@@ -31,6 +31,9 @@ describe('link classification', () => {
     expect(isDirectoryUrl('https://www.facebook.com/venue')).toBe(true);
     expect(isDirectoryUrl('https://mekomot-eruim.co.il/businesses/x')).toBe(true);
     expect(isDirectoryUrl('https://www.linot.co.il/')).toBe(true);
+    expect(isDirectoryUrl('https://alegria.mitchatnim.co.il/')).toBe(true);
+    expect(isDirectoryUrl('https://mitchatnim.co.il/venues/x')).toBe(true);
+    expect(isDirectoryUrl('https://notmitchatnim.co.il/')).toBe(false);
     expect(isDirectoryUrl('https://www.vitrage.co.il/')).toBe(false);
     expect(isSuspiciousUrl('https://zeazo.cn/abc')).toBe(true);
     expect(isSuspiciousUrl('https://troya-garden.co.il/')).toBe(false);
