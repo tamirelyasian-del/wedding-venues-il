@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:13:35.249Z",
+  "updated": "2026-12-07T21:14:43.573Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -4998,28 +4998,42 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "aydylyh-rash-pynh",
       "name": "אידיליה",
       "type": "hall",
-      "address": "90",
+      "address": "מתחם בית המכס, ראש פינה",
       "city": "ראש פינה",
       "region": "north",
       "lat": 32.9708,
       "lng": 35.552568,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בראש פינה.",
+      "kashrut": "rabbanut",
+      "contact": {
+        "website": "https://www.eidilya.com/",
+        "phone": "04-9965655",
+        "email": "eidiliya@gmail.com",
+        "facebook": "https://www.facebook.com/eidiliya/",
+        "instagram": "https://www.instagram.com/eidiliya/"
+      },
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם אירועים במושבה ראש פינה, עם גן מטופח צמוד לקבלת פנים בקיץ. כשרות רבנות ראש פינה, חלק בית יוסף, וחניה בשפע.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/5920221704",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.eidilya.com/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {

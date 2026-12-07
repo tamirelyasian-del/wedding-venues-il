@@ -199,3 +199,8 @@
 - Removed (349 → 348): "גדר וגן חיפה", a stage and event-equipment supplier, not a venue.
 - Venues to check: חצר הבאר זכרון יעקב's own Facebook page links to agadat-deshe.co.il, so it may belong to the owners of אגדת דשא (a separate place, about 13 km away).
 - Not searched: LUNA אור עקיבא, White פרדס חנה, אחוזת הכרמל, אולמי אלמוג and אודיטוריום רפופורט (Haifa), and הגן בעתיקות קיסריה, כוכב הים and שונית (Hof HaCarmel, no address).
+
+## 2026-12-07 — verification pass 2, batch 20 (search queue, Haifa and the north)
+- Search queue (15, marked). From own site (high): אידיליה ראש פינה (eidilya.com, in the בית המכס compound, rabbanut Rosh Pina, accessible, parking).
+- Venues to check: אולמי אלמוג is at דוד אלעזר 10, Haifa, the same address as ימה - בית אירועים על הים (in the Leonardo hotel complex, up to about 550); אלמוג may be an old name, or ימה may be a missing venue. הרקיע (שד' ההסתדרות 247) appears only in directories with no current Google listing. טנג'יר (הדשנים 13) appears only on b144, and a Facebook page by that name is a henna-event producer, not a hall.
+- Not searched: לבן קרית אתא, מרום, נוביה, פליקס (Haifa and the Krayot), Druze and Arab village halls in Daliyat al-Karmel, Isfiya and Eilabun (no street addresses), כחול וירוק (Jezreel Valley, no address).
