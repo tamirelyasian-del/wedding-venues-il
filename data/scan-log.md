@@ -204,3 +204,8 @@
 - Search queue (15, marked). From own site (high): אידיליה ראש פינה (eidilya.com, in the בית המכס compound, rabbanut Rosh Pina, accessible, parking).
 - Venues to check: אולמי אלמוג is at דוד אלעזר 10, Haifa, the same address as ימה - בית אירועים על הים (in the Leonardo hotel complex, up to about 550); אלמוג may be an old name, or ימה may be a missing venue. הרקיע (שד' ההסתדרות 247) appears only in directories with no current Google listing. טנג'יר (הדשנים 13) appears only on b144, and a Facebook page by that name is a henna-event producer, not a hall.
 - Not searched: לבן קרית אתא, מרום, נוביה, פליקס (Haifa and the Krayot), Druze and Arab village halls in Daliyat al-Karmel, Isfiya and Eilabun (no street addresses), כחול וירוק (Jezreel Valley, no address).
+
+## 2026-12-07 — verification pass 2, batch 21 (last of the search queue, the north)
+- Search queue (12, marked; the queue is now empty). אחוזת דוד בגלבוע: its Instagram name points to adavid.co.il, but that domain does not exist (NXDOMAIN), so it stays medium.
+- Not searched: גני הסולטן, הנופש הפעיל, הצריף, פארק אוסטרליה, שפיק, טופז עכו, Pasha Palace, מאגיה טבריה, אולם מרום (קריסטל לשעבר) עכו, סער חי נהריה, and "גן אירועים" in Upper Galilee (no name to search).
+- Venues to check: the new same-address check flags אולמי דונולו at שלמה המלך 31. donolo.co.il is the site of היכלי מלכות (שלמה המלך 18), and a phone list gives דונולו the same phone (03-5792552), so דונולו and היכלי מלכות may be one business.
