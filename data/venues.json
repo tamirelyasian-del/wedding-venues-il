@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:36:15.667Z",
+  "updated": "2026-12-07T20:40:03.345Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -8382,7 +8382,10 @@
       "lat": 31.069419,
       "lng": 35.033363,
       "kashrut": "rabbanut",
-      "contact": {},
+      "contact": {
+        "phone": "08-6312244",
+        "instagram": "https://www.instagram.com/adora.web/"
+      },
       "features": [],
       "description": "אולם בדימונה.",
       "sources": [
@@ -8390,9 +8393,19 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0210457267594D/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/adora.web/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://easy.co.il/",
+          "name": "easy",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -8427,26 +8440,62 @@
       "id": "avlmy-agmym-gn-ayrvaym-bar-shba",
       "name": "אולמי אגמים גן אירועים",
       "type": "garden",
-      "address": "קישון 22, באר שבע",
+      "address": "הקישון 32, באר שבע",
       "city": "באר שבע",
       "region": "south",
       "lat": 31.224337,
       "lng": 34.818542,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "http://www.facebook.com/pages/%D7%90%D7%92%D7%9E%D7%99%D7%9D-%D7%92%D7%9F-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/165620960151063"
+        "facebook": "https://www.facebook.com/agamimevents/",
+        "website": "https://www.agamim-events.co.il/",
+        "phone": "08-620-2500",
+        "instagram": "https://www.instagram.com/agamim_events/"
       },
-      "features": [],
-      "description": "גן אירועים בבאר שבע.",
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "מתחם אירועים וכנסים בבאר שבע עם שני אולמות, עד 1,000 ועד 500 מוזמנים, וגן פתוח לקבלת פנים, חופה ואירועי צהריים. חניה גדולה עם סדרנים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134074625D4D100616/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.agamim-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "big",
+          "name": "האולם הגדול",
+          "kind": "indoor",
+          "capacity_max": 1000,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "small",
+          "name": "האולם הקטן",
+          "kind": "indoor",
+          "capacity_max": 500,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "garden",
+          "name": "הגן",
+          "kind": "outdoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -8455,31 +8504,42 @@
       "id": "avlmy-avdysah-bar-shba",
       "name": "אולמי אודיסאה",
       "type": "hall",
-      "address": "מלון לאונרדו, באר שבע",
+      "address": "הנרייטה סאלד 4, באר שבע",
       "city": "באר שבע",
       "region": "south",
       "lat": 31.257095,
       "lng": 34.804786,
       "kashrut": "unknown",
       "contact": {
-        "phone": "08-6272730"
+        "phone": "050-3133001",
+        "website": "https://odisea.idoido.co.il/",
+        "instagram": "https://www.instagram.com/odisea_event/"
       },
-      "features": [],
-      "description": "אולם בבאר שבע. לפי האינדקס: עד 1200 אורחים.",
+      "features": [
+        "lodging",
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם וגן לקבלת פנים ומרכז כנסים בבאר שבע, ליד מלון ליאונרדו, לאירועים עד 1,100 אורחים. אפשר לשלב לינה במלון.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D411206144677665D/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://odisea.idoido.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
           "kind": "indoor",
-          "capacity_max": 1200,
+          "capacity_max": 1100,
           "features": [],
           "pricing": []
         }
@@ -8788,19 +8848,32 @@
       "region": "south",
       "lat": 31.594079,
       "lng": 34.779742,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בקרית גת.",
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://apiryon-events.co.il/",
+        "phone": "08-6810999",
+        "email": "apiryon10@gmail.com"
+      },
+      "features": [
+        "accessible",
+        "parking"
+      ],
+      "description": "אולם בקריית גת שמתמחה בחתונות דתיות בכשרות מהודרת, עם כניסה ומעלית נגישות וחניות נכים סמוכות.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/41120C1244796C54491405/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://apiryon-events.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [],
+      "kashrut_cert": "בד\"ץ בית יוסף, הרב מחפוד (גלאט מהדרין)"
     },
     {
       "first_seen": "2026-12-01",
@@ -8814,23 +8887,41 @@
       "region": "south",
       "lat": 31.252973,
       "lng": 34.791462,
-      "kashrut": "mehadrin",
+      "kashrut": "rabbanut",
       "contact": {
-        "phone": "0505249091"
+        "phone": "050-5666786",
+        "website": "https://www.zahara.co.il/",
+        "email": "armonzara@gmail.com",
+        "instagram": "https://www.instagram.com/armonzahara/"
       },
       "features": [
         "accessible"
       ],
-      "description": "אולם בבאר שבע.",
+      "description": "אולם בוטיק בקריית יהודית בבאר שבע לחתונות, חינות, בריתות ובר מצוות עד 400 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C140115427662554F/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.zahara.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        }
+      ],
+      "kashrut_cert": "רבנות באר שבע; אפשר להזמין קייטרינג בהשגחת בד\"ץ"
     },
     {
       "first_seen": "2026-12-01",
@@ -9176,26 +9267,68 @@
       "id": "htyrh-hkchvlh-avlm-ayrvaym-ashdvd",
       "name": "הטירה הכחולה - אולם אירועים",
       "type": "hall",
-      "address": "שדרות משה דיין 20, אשדוד",
+      "address": "נורדאו 20, אשדוד",
       "city": "אשדוד",
       "region": "south",
       "lat": 31.784845,
       "lng": 34.626646,
-      "kashrut": "unknown",
+      "kashrut": "mehadrin",
       "contact": {
-        "facebook": "http://www.facebook.com/profile.php?id=100001651698647"
+        "facebook": "https://www.facebook.com/bluecasel/",
+        "website": "https://www.bluecastle.co.il/",
+        "phone": "053-7932225"
       },
-      "features": [],
-      "description": "אולם באשדוד.",
+      "features": [
+        "accessible"
+      ],
+      "description": "מתחם בלו קאסל באשדוד, עם נוף לים, גן לקבלת פנים ושלושה אולמות לאירועים של 300 עד 800 מוזמנים, ועוד אולם בסגנון מרוקאי לחינות. אפשר לערוך אירוע בהפרדה מלאה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C0413407565584E100012/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.bluecastle.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "big",
+          "name": "האולם הגדול",
+          "kind": "indoor",
+          "capacity_max": 800,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "cielo",
+          "name": "Cielo",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "rivr",
+          "name": "RIVR",
+          "kind": "indoor",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "mimouna",
+          "name": "לה מימונה",
+          "kind": "indoor",
+          "capacity_max": 280,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -9396,7 +9529,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "lyam-ayrvaym-shdrvt",
       "name": "ליאם אירועים",
@@ -9409,7 +9542,7 @@
       "kashrut": "rabbanut",
       "contact": {
         "phone": "076-8005005",
-        "facebook": "https://www.facebook.com/liameruim/"
+        "facebook": "https://www.facebook.com/liameruim"
       },
       "features": [],
       "description": "אולם בשדרות.",
@@ -9418,10 +9551,29 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1403154074605D49/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://sderot-online.com/liam",
+          "name": "שדרות אונליין",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://iruimbetaam.co.il/liam-events-sderot",
+          "name": "אירועים בטעם",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 350,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -9733,7 +9885,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "klrh-byt-layrvaym-kryyt-gt",
       "name": "קלרה בית לאירועים",
@@ -9746,7 +9898,8 @@
       "kashrut": "unknown",
       "contact": {
         "instagram": "https://www.instagram.com/klara_events/",
-        "facebook": "https://www.facebook.com/profile.php?id=61570823939852"
+        "facebook": "https://www.facebook.com/profile.php?id=61570823939852",
+        "phone": "050-6273736"
       },
       "features": [],
       "description": "אולם בקריית גת. לפי האינדקס: עד 500, עד 200 אורחים.",
@@ -9755,9 +9908,19 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D41130C174C/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.instagram.com/klara_events/",
+          "name": "Instagram",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "מתחתנים",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": [
         {
           "id": "space-1",
