@@ -11,5 +11,6 @@
   {"id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh", "name": "חצר המלכה, גן ארועים , המלכה", "city": "גדרה", "duplicate_of": "chtzr-hmlkh-gn-arvaym-gdrh", "reason": "Second b144 listing of חצר המלכה at צומת כנות; there is one Queen's Court venue"},
   {"id": "by-and-ayy-gny-ayrvaym-rchvbvt", "name": "בי אנד איי גני אירועים", "city": "רחובות", "duplicate_of": "hprds-byt-layrvaym-rchvbvt", "reason": "Company name (founded 2021) listed at the same spot as הפרדס בית לאירועים"},
   {"id": "avlmy-bny-bryt-hvd-hshrvn", "name": "אולמי בני ברית", "city": "הוד השרון", "duplicate_of": "achvzt-hshrvn-hvd-hshrvn", "reason": "Same hall as אחוזת השרון (בני ברית 7), about 100 m apart on the same street"},
-  {"id": "ayryyt-hvd-hshrvn-hvd-hshrvn", "name": "עיריית הוד השרון", "city": "הוד השרון", "reason": "The Hod HaSharon municipality building, not a venue"}
+  {"id": "ayryyt-hvd-hshrvn-hvd-hshrvn", "name": "עיריית הוד השרון", "city": "הוד השרון", "reason": "The Hod HaSharon municipality building, not a venue"},
+  {"id": "kadylk-avlmvt-ttzvgh-snyf-tl-abyb-tl-abyb-ypv", "name": "קאדילק - אולמות תצוגה , סניף תל אביב", "city": "תל אביב יפו", "reason": "A Cadillac car showroom, not a venue"}
 ]

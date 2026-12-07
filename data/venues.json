@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:01:27.313Z",
+  "updated": "2026-12-07T21:03:36.461Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -10973,7 +10973,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-hshmchvt-avlm-ayrvaym-bny-brk",
       "name": "אולמי השמחות - אולם אירועים",
@@ -10984,7 +10984,9 @@
       "lat": 32.082228,
       "lng": 34.838476,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "03-5743599"
+      },
       "features": [],
       "description": "אולם בבני ברק.",
       "sources": [
@@ -10992,27 +10994,39 @@
           "url": "https://www.b144.co.il/b144_sip/401C041345746D5A4D110312/",
           "name": "b144",
           "accessed": "2026-12-06"
+        },
+        {
+          "url": "https://www.dunsguide.co.il/",
+          "name": "dunsguide",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://mhb.co.il/",
+          "name": "המדריך החרדי",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-vvgshal-bny-brk",
       "name": "אולמי וגשל",
       "type": "hall",
-      "address": "מלצר, הרב",
+      "address": "הרב מלצר 13, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.082227,
       "lng": 34.838223,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "badatz",
+      "contact": {
+        "phone": "03-579-9959"
+      },
       "features": [],
-      "description": "אולם בבני ברק.",
+      "description": "מלון ואולמות בבני ברק, באולם בקומת הקרקע עד כ-500 מקומות ישיבה. קייטרינג במקום בהכשר בד\"ץ העדה החרדית.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13265255755",
@@ -11028,10 +11042,39 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340736D5440130511/",
           "name": "b144",
           "accessed": "2026-12-06"
+        },
+        {
+          "url": "https://www.waze.com/",
+          "name": "Waze",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://meshelanu.co.il/",
+          "name": "משלנו",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.ulam.co.il/",
+          "name": "אולם",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.kosharot.co.il/",
+          "name": "כושרות",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 500,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -11263,18 +11306,20 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-kyng-dyvyd-bny-brk",
       "name": "אולמי קינג דיויד",
       "type": "hall",
-      "address": "זאב ז'בוטינסקי",
+      "address": "ז'בוטינסקי 9, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.091896,
       "lng": 34.825818,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "03-6163333"
+      },
       "features": [],
       "description": "אולם בבני ברק.",
       "sources": [
@@ -11287,9 +11332,19 @@
           "url": "https://www.openstreetmap.org/node/13265239782",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.eventplaces.co.il/",
+          "name": "eventplaces",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.t.co.il/",
+          "name": "t.co.il",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -11562,7 +11617,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "brkt-mshh-avlm-layrvaym-ktnym-bny-brk",
       "name": "ברכת משה אולם לאירועים קטנים",
@@ -11573,7 +11628,9 @@
       "lat": 32.088523,
       "lng": 34.836073,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "053-3124042"
+      },
       "features": [],
       "description": "אולם בבני ברק.",
       "sources": [
@@ -11581,36 +11638,79 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4F1D051240/",
           "name": "b144",
           "accessed": "2026-12-06"
+        },
+        {
+          "url": "https://www.d.co.il/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.mitchatnim.co.il/",
+          "name": "mitchatnim",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://mhb.co.il/",
+          "name": "המדריך החרדי",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "glryyh-mayrvf-avlm-ayrvaym-tl-abyb-ypv",
       "name": "גלרייה מאירוף - אולם אירועים",
       "type": "hall",
-      "address": "דובנוב 8, תל אביב יפו",
+      "address": "דובנוב 8, תל אביב",
       "city": "תל אביב יפו",
       "region": "tel-aviv",
       "lat": 32.074626,
       "lng": 34.783915,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.dubnovgallery.co.il/",
+        "phone": "077-8045344",
+        "email": "morin@dynamogroup.co.il",
+        "facebook": "https://www.facebook.com/DubnovGallery/",
+        "instagram": "https://www.instagram.com/dubnov_gallery/"
+      },
       "features": [],
-      "description": "אולם בתל אביב יפו.",
+      "description": "מתחם אירועים אורבני בלב תל אביב, שנקרא היום גלריה דובנוב (לשעבר גלריה מאירהוף). חלל מרכזי לעד 250 איש בישיבה ופטיו עם צמחייה, פתוח בקיץ ומקורה ומחומם בחורף.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340796D5D49130D15/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.dubnovgallery.co.il/about-us/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall",
+          "name": "החלל המרכזי",
+          "kind": "indoor",
+          "capacity_max": 250,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "patio",
+          "name": "הפטיו",
+          "kind": "mixed",
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-03",
@@ -12053,32 +12153,6 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413407761544E160617/",
           "name": "b144",
           "accessed": "2026-12-06"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
-      "status": "active",
-      "id": "kadylk-avlmvt-ttzvgh-snyf-tl-abyb-tl-abyb-ypv",
-      "name": "קאדילק - אולמות תצוגה , סניף תל אביב",
-      "type": "hall",
-      "address": "דרך מנחם בגין 76, תל אביב יפו",
-      "city": "תל אביב יפו",
-      "region": "tel-aviv",
-      "lat": 32.066906,
-      "lng": 34.785148,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בתל אביב יפו.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134077645D481C0715/",
-          "name": "b144",
-          "accessed": "2026-12-05"
         }
       ],
       "confidence": "low",
