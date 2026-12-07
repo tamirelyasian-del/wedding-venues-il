@@ -73,3 +73,13 @@
 - No usable facts: Maskit 3 (empty page), Gan HaPekan (site describes catering / ready food only).
 - Unreachable: 28 sites (listed in `data/scan-state.json` → `unreachable_sites`). 25 give no response through the proxy or block the scanner; Kalipso returns a 500 page; Ulamey Lesham's link redirects to a blocklist page; Pasha Palace is a Facebook page behind login.
 - b144 cards: 115 read → no new kashrut, contact or capacity (first pass already took them); 16 venues got the accessible tag.
+
+## 2026-12-07 — own-site pass (33 sites) and b144 cards
+- Sites checked with `site-facts`: 33 (every venue with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum and Riverside are already high, and Luk Rehovot has no website stored, so none of them were in the set). All 33 marked as tried in `attempts.site`.
+- Enriched from own site: סקויה מעלה החמישה (confidence high): badatz Yoreh De'ah (Rav Mahfud), phone and email, accessible (ground floor, 8 accessible parking spaces), parking. The site gives a 150-guest minimum but no maximum, so no hall was recorded. סער חי נופש ואירועים: the stored link linot.co.il 301-redirects to the group's own site inbalpool.co.il (so it is not a lodging portal, as noted earlier tonight). From that site: website, phone for events, Facebook, Instagram, lodging. No capacity is given. Confidence stays low.
+- Unreachable: 27 sites (no HTML response through the proxy), plus city-hall.online (redirects to an expired-domain marketplace) and maskit3.co.il (empty page). All 29 are in `data/scan-state.json` → `unreachable_sites`, dated 2026-12-07.
+- No new facts: בוגי קלאב (boogy.co.il is still a bat-mitzvah portal; status already uncertain). אחוזת דוד בגלבוע: its mekomot-eruim directory link now redirects to a generic listing page.
+- b144 cards (`--n 300`): 43 read (the rest were read within 30 days) → 0 kashrut, 1 contact (TRIO Facebook), 0 spaces; 4 venues got the accessible tag.
+- Enriched: 2 (+43 from b144 cards). New: 0.
+- Venues to check: סער חי is stored at "נהריה", but its own site places the hall at Hof Betzet. A person should check the address and coordinates. סיטי הול ירושלים is still on an expired domain; the venue may have closed.
+- Code to fix: `site-facts` read 50 pages for the mekomot-eruim link, although the default is 4 pages. Check the `--pages` handling. Add mekomot-eruim.co.il and mitchatnim.co.il to the directory-domain list.
