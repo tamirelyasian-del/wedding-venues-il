@@ -56,6 +56,15 @@
 - Venues to check: סיטי הול ירושלים — city-hall.online now redirects to an expired-domain marketplace. The venue may have closed, but its status was not changed. Possible duplicates for a person to review (validate does not catch them): "אולמי אליסון ארועים ושמחות" and "אליסון, אולם אירועים" (both in Ramla); "אולמי הרודיון" and "תרין אירועים" (both at אליעזר מזל 16, ראשון לציון — maybe a rename).
 - Code to fix: the site queue had only 6 candidates tonight, so most venues that have a website are now on their 14-day retry wait. Expect smaller site batches until those waits run out.
 
+## 2026-12-07
+- b144 rotation (מעלה אדומים, גוש עציון, מטה יהודה, חיפה, קריית ביאליק, קריית אתא): 22 venues found → 16 new, 6 updated. Total now 369 venues, 71 spaces.
+- b144 business cards: 40 read → 1 contact detail.
+- Site queue (4 offered, marked): 2 skipped because the stored "website" is a directory (mekomot-eruim.co.il for אחוזת דוד בגלבוע; linot.co.il, a lodging portal, for סער חי נהריה). hamirpeset.com was unreachable. Enriched 1: אצולת העמק עפולה (parking incl. underground, accessible, bridal suites, contact details). The site runs 3 venues in Afula and Beit She'an without saying clearly which hall is where, so no hall sizes were recorded.
+- Search queue (10, marked): מ.ס.ר שילת בע"מ was skipped (a company name at the same address as כוכב סגול). For the other 9, no official site was found and nothing was written.
+- Enriched: 1. New: 16.
+- Venues to check: מופת יהוד is the Mofet culture hall (a venue for shows), probably not a wedding venue. Possible duplicates: "המרפסת" and "המרפסת בת ים" (both Bat Yam); "גני סאם", "אקסייט אירועים" and "דניאל את מייקל" (all at החרושת 6, אור יהודה); "כוכב סגול" and "מ.ס.ר שילת" (both at שמחה הולצברג 16, רמלה). Earlier ones are still open: אליסון ×2 in Ramla, הרודיון/תרין.
+- Code to fix: add mekomot-eruim.co.il and linot.co.il to the directory-domain list so they go to the search queue. Consider a validate warning for two venues that share an exact address. The site queue is nearly empty while venues wait for their 14-day retry, so most of the night's value now comes from discovery.
+
 ## 2026-12-01 — own-site verification pass (41 sites)
 - Sites checked with `site-facts`: 41 (venues with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum, Riverside done earlier; Luk Rehovot skipped, its link goes to zeazo.cn).
 - Verified from own site with capacity (confidence high): Ulamey HaSharon (3 halls, 200/400/700), Kedma Neve Ilan (900), Louie Pardesia (160), Story Afula (150).
