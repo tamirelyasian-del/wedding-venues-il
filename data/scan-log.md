@@ -180,3 +180,10 @@
 - Duplicate removed (353 → 352): "אולמי ארמונות וואלף". Yad Ezra veShulamit bought ארמונות וולף and reopened it as ארמונות אור in the same building.
 - Addresses from the Jerusalem municipality's list of licensed halls (jerusalem.muni.il, "אולמות שמחה מורשים"): היכל דוד at אהליאב 14 and the Beit Vagan guest house at הפסגה 6. The list has only about 26 entries, so a hall missing from it is not a sign that it closed.
 - Not searched: אליהו הנביא, אורה (Mateh Yehuda), בעלז, בערגער, בנות ירושלים, בית יעקב הישן, בית ישראל, דרכי דוד, היהלום שבכתר (mostly community halls in Haredi neighbourhoods).
+
+## 2026-12-07 — verification pass 2, batch 17 (search queue, Jerusalem area)
+- Search queue (15, marked). From own site (high): פביליון מהדרין (pavilion-mehadrin.co.il, האומן 14, three halls of 650, 500 and 400, Badatz Edah HaCharedit, free parking), בנייני האומה (iccjer.co.il), הבוסתן אבו גוש (bustanbacfar.co.il, about 10 dunams of garden), יער עין חמד (ein-hemed.co.il, grove for 250–600 and terrace for 150–300, mehadrin, free parking).
+- Medium: הדריה ירושלים (up to about 1,100; address set to האומן 2, which Google, directories and its Facebook page agree on). Its site hadarya.evv.co.il shows a bot check, so it was not read.
+- Duplicate removed (352 → 351): "אי סי סי ירושלים" in Mevaseret Zion. ICC Jerusalem is the English name of בנייני האומה, and no separate venue by that name was found.
+- Not searched: היזדים, מונדיאל, סדיגורא, שירת הים, ספיר, סוכת דוד, תמיר, סאטמר (Jerusalem community halls), and "גן אירועים" in Gush Etzion (no name to search).
+- Venues to check: "The Pavilion Jerusalem" (pavilionjerusalem.com) may be a separate conference venue from פביליון מהדרין.

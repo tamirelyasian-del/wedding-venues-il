@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:06:52.282Z",
+  "updated": "2026-12-07T21:09:13.124Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -3870,29 +3870,64 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-pbylyvn-yrvshlym",
       "name": "אולמי פביליון",
       "type": "hall",
-      "address": "האומן",
+      "address": "האומן 14, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.750057,
       "lng": 35.210375,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בירושלים.",
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://pavilion-mehadrin.co.il/",
+        "phone": "02-6482482"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "מתחם אולמות גדול בתלפיות, ירושלים, עם שלושה אולמות של עד 650, 500 ו-400 מוזמנים ושתי קומות חניה חינם. בהשגחת בד\"ץ העדה החרדית, בשר חלק בית יוסף.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13267635432",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://pavilion-mehadrin.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "hall1",
+          "name": "אולם א'",
+          "kind": "indoor",
+          "capacity_max": 650,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall2",
+          "name": "אולם ב'",
+          "kind": "indoor",
+          "capacity_max": 500,
+          "features": [],
+          "pricing": []
+        },
+        {
+          "id": "hall3",
+          "name": "אולם ג'",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -3941,32 +3976,6 @@
           "url": "https://www.openstreetmap.org/way/263140129",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "ay-sy-sy-yrvshlym-mbshrt-tzyvn",
-      "name": "אי סי סי ירושלים",
-      "type": "hall",
-      "address": "כרמים 24, מבשרת ציון",
-      "city": "מבשרת ציון",
-      "region": "jerusalem",
-      "lat": 31.790117,
-      "lng": 35.145771,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם במבשרת ציון.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4815021B40/",
-          "name": "b144",
-          "accessed": "2026-12-06"
         }
       ],
       "confidence": "low",
@@ -4052,7 +4061,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "bvstn-abv-gvsh-abv-gvsh",
       "name": "בוסתן אבו גוש",
@@ -4062,17 +4071,28 @@
       "lat": 31.807964,
       "lng": 35.100987,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://bustanbacfar.co.il/",
+        "phone": "072-390-2235",
+        "email": "habustan2020@gmail.com",
+        "facebook": "https://www.facebook.com/habustan.events",
+        "instagram": "https://www.instagram.com/bustan.bacfar/"
+      },
       "features": [],
-      "description": "גן אירועים באבו גוש.",
+      "description": "גן אירועים של כ-10 דונם בין כרמים ועצי פרי באבו גוש, כרבע שעה מירושלים, לחתונות ולאירועים פרטיים ועסקיים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/8769747917",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://bustanbacfar.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -4135,7 +4155,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "bnyyny-havmh-mrkz-hkvngrsym-hbyn-l-yrvshlym-yrvshlym",
       "name": "בנייני האומה מרכז הקונגרסים הבינ\"ל ירושלים",
@@ -4147,18 +4167,27 @@
       "lng": 35.201312,
       "kashrut": "unknown",
       "contact": {
-        "facebook": "http://www.facebook.com/Iccjer?sk=info"
+        "facebook": "https://www.facebook.com/iccjerusalem/",
+        "website": "https://www.iccjer.co.il/",
+        "phone": "02-6558558",
+        "email": "info@iccjer.co.il",
+        "instagram": "https://www.instagram.com/iccjerusalem/"
       },
       "features": [],
-      "description": "אולם בירושלים.",
+      "description": "מרכז הקונגרסים הבינלאומי בכניסה לירושלים, עם 27 אולמות וחדרים ושטחי תצוגה של 12,000 מ\"ר. מארח כנסים ומופעים וגם אירועים פרטיים, מעשרות משתתפים ועד אלפים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4B12061646746D5C491405/",
           "name": "b144",
           "accessed": "2026-12-06"
+        },
+        {
+          "url": "https://www.iccjer.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -4238,7 +4267,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "gn-ayrvaym-btba-ayn-chmd-mvatzh-azvryt-mth-yhvdh",
       "name": "גן אירועים בטבע עין חמד",
@@ -4248,45 +4277,102 @@
       "region": "jerusalem",
       "lat": 31.797297,
       "lng": 35.126587,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "גן אירועים במועצה אזורית מטה יהודה.",
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://ein-hemed.co.il/",
+        "email": "office@ein-hemed.co.il",
+        "facebook": "https://www.facebook.com/Einhemed",
+        "instagram": "https://www.instagram.com/einhemed.events/"
+      },
+      "features": [
+        "parking"
+      ],
+      "description": "גן אירועים ביער ליד מחלף עין חמד בכביש 1, עם שני מתחמים: החורשה ל-250 עד 600 אורחים והטרסה ל-150 עד 300. מטבח כשר מהדרין (רבנות מטה יהודה) וחניה חינם.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/6675774243",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://ein-hemed.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "grove",
+          "name": "החורשה",
+          "kind": "outdoor",
+          "capacity_max": 600,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 250
+        },
+        {
+          "id": "terrace",
+          "name": "הטרסה",
+          "kind": "mixed",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": [],
+          "capacity_min": 150
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "hdryh-yrvshlym",
       "name": "הדריה",
       "type": "hall",
-      "address": "האומן",
+      "address": "האומן 2, ירושלים",
       "city": "ירושלים",
       "region": "jerusalem",
       "lat": 31.746907,
       "lng": 35.213537,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "instagram": "https://www.instagram.com/hadarya_garden/"
+      },
       "features": [],
-      "description": "אולם בירושלים.",
+      "description": "אולם וגן אירועים באזור התעשייה תלפיות בירושלים, לאירועים של עד כ-1,100 אורחים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/203010094",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://iplan.co.il/",
+          "name": "iPlan",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://rsrv.rest/",
+          "name": "rsrv",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.instagram.com/hadarya_garden/",
+          "name": "האינסטגרם של המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם והגן",
+          "kind": "mixed",
+          "capacity_max": 1100,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-06",
