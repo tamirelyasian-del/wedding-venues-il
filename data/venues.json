@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:58:32.460Z",
+  "updated": "2026-12-07T21:01:27.313Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -10786,7 +10786,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-gny-hdkl-bny-brk",
       "name": "אולמי גני הדקל",
@@ -10797,7 +10797,9 @@
       "lat": 32.080295,
       "lng": 34.838869,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "phone": "03-5781088"
+      },
       "features": [],
       "description": "גן אירועים בבני ברק.",
       "sources": [
@@ -10805,9 +10807,19 @@
           "url": "https://www.openstreetmap.org/node/12301608265",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.waze.com/",
+          "name": "Waze",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://meshelanu.co.il/",
+          "name": "משלנו",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
@@ -10817,7 +10829,7 @@
       "id": "avlmy-grnd-hvl-bny-brk",
       "name": "אולמי גרנד הול",
       "type": "hall",
-      "address": "שלמה המלך 31",
+      "address": "הרב כהנמן 111, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.078627,
@@ -10926,28 +10938,37 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-hykly-mlkvt-bny-brk",
       "name": "אולמי היכלי מלכות",
       "type": "hall",
-      "address": "שלמה המלך",
+      "address": "שלמה המלך 18, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.079135,
       "lng": 34.839257,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://donolo.co.il/",
+        "phone": "03-5792552",
+        "email": "d035792552@gmail.com"
+      },
       "features": [],
-      "description": "אולם בבני ברק.",
+      "description": "מתחם אולמות בבני ברק, בהכשר הרב לנדא, לחתונות, בריתות ושמחות משפחתיות.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/way/356596248",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://donolo.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -11045,28 +11066,35 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-ktr-hrymvn-bny-brk",
       "name": "אולמי כתר הרימון",
       "type": "hall",
-      "address": "אהרונוביץ'",
+      "address": "אהרונוביץ' 10, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.090742,
       "lng": 34.838816,
-      "kashrut": "unknown",
-      "contact": {},
+      "kashrut": "badatz",
+      "contact": {
+        "website": "https://www.keter-harimon.co.il/"
+      },
       "features": [],
-      "description": "אולם בבני ברק.",
+      "description": "מרכז אירועים בבני ברק בעיצוב אירופי-קלאסי, עם גן קבלת פנים של כ-3,500 מ\"ר. גלאט כשר בהכשר הרב לנדא.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13265269074",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.keter-harimon.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -11157,8 +11185,8 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "status": "active",
+      "last_verified": "2026-12-07",
+      "status": "closed",
       "id": "avlmy-kvntynntl-bny-brk",
       "name": "אולמי קונטיננטל",
       "type": "hall",
@@ -11170,7 +11198,7 @@
       "kashrut": "unknown",
       "contact": {},
       "features": [],
-      "description": "אולם בבני ברק.",
+      "description": "אולם ותיק בבני ברק שנסגר בתחילת 2020.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13265255754",
@@ -11181,35 +11209,56 @@
           "url": "https://www.openstreetmap.org/way/355297692",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.bhol.co.il/",
+          "name": "בחדרי חרדים (דצמבר 2019)",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://bizzness.net/",
+          "name": "ביזנעס (דצמבר 2019)",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "spaces": []
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-kvnkvrd-bny-brk",
       "name": "אולמי קונקורד",
       "type": "hall",
-      "address": "פורצי כלא עכו",
+      "address": "כנרת 2, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
       "lat": 32.09336,
       "lng": 34.825435,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבני ברק.",
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "https://conc.co.il/",
+        "phone": "03-6776600",
+        "email": "office@conc.co.il"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "משכן אירועים באזור העסקים של בני ברק, עם אולם גדול וגן ירוק לצידו, הכל במפלס אחד. כשרות מהודרת, גם לשיטת הבית יוסף.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/13265255753",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://conc.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
+      "confidence": "high",
       "spaces": []
     },
     {
@@ -11245,7 +11294,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "avlmy-rvyal-bny-brk",
       "name": "אולמי רויאל",
@@ -11257,24 +11306,46 @@
       "lng": 34.838771,
       "kashrut": "unknown",
       "contact": {},
-      "features": [],
-      "description": "אולם בבני ברק.",
+      "features": [
+        "parking",
+        "accessible"
+      ],
+      "description": "אולם בקומה הראשונה ברחוב שלמה המלך בבני ברק, עם מעלית וחניה, לכ-400 מקומות ישיבה. הקייטרינג כלול.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/12301597873",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.ulam.co.il/",
+          "name": "אולם",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://simchabeclick.co.il/",
+          "name": "שמחה בקליק",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 400,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
       "id": "avlmy-shmcht-avlmavlmy-shmcht-avlm-bny-brk",
-      "name": "אולמי שמחת עולםאולמי שמחת עולם",
+      "name": "אולמי שמחת עולם",
       "type": "hall",
       "address": "רוזנהיים",
       "city": "בני ברק",
@@ -11323,29 +11394,46 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "ayst-tl-abyb-ypv",
       "name": "איסט",
       "type": "hall",
-      "address": "מיטב",
+      "address": "מיטב 13, תל אביב",
       "city": "תל־אביב–יפו",
       "region": "tel-aviv",
       "lat": 32.066492,
       "lng": 34.794895,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://east-tlv.co.il/",
+        "phone": "055-4539274"
+      },
       "features": [],
-      "description": "אולם בתל־אביב–יפו.",
+      "description": "אולם אירועים אורבני במרכז תל אביב עם מתחם חיצוני לקבלת פנים, לאירועים משפחתיים ועסקיים של עד כ-500 מוזמנים.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9377743048",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://east-tlv.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם והחצר",
+          "kind": "mixed",
+          "capacity_max": 500,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -11429,29 +11517,48 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "status": "active",
       "id": "byt-hshmchvt-tl-abyb-ypv",
       "name": "בית השמחות",
       "type": "hall",
-      "address": "טיומקין",
+      "address": "דרך מנחם בגין 21, תל אביב",
       "city": "תל־אביב–יפו",
       "region": "tel-aviv",
       "lat": 32.06376,
       "lng": 34.779156,
       "kashrut": "unknown",
-      "contact": {},
+      "contact": {
+        "website": "https://www.beithasmachot.com/",
+        "phone": "053-2413589",
+        "facebook": "https://www.facebook.com/beithasmachot/",
+        "instagram": "https://www.instagram.com/beit__hasmachot/"
+      },
       "features": [],
-      "description": "אולם בתל־אביב–יפו.",
+      "description": "מתחם אירועים בבניין משנות השלושים שעבר שימור בדאון טאון של תל אביב, עם אולם של 600 מ\"ר בסגנון תעשייתי (עם מעלית), חצר לקבלת פנים ולחופה של עד 350 איש, וגלריה.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9482309374",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.beithasmachot.com/about",
+          "name": "אתר המקום",
+          "accessed": "2026-12-07"
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "confidence": "high",
+      "spaces": [
+        {
+          "id": "yard",
+          "name": "החצר",
+          "kind": "outdoor",
+          "capacity_max": 350,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-06",
