@@ -73,3 +73,12 @@
 - No usable facts: Maskit 3 (empty page), Gan HaPekan (site describes catering / ready food only).
 - Unreachable: 28 sites (listed in `data/scan-state.json` → `unreachable_sites`). 25 give no response through the proxy or block the scanner; Kalipso returns a 500 page; Ulamey Lesham's link redirects to a blocklist page; Pasha Palace is a Facebook page behind login.
 - b144 cards: 115 read → no new kashrut, contact or capacity (first pass already took them); 16 venues got the accessible tag.
+
+## 2026-12-08
+- b144 rotation (טירת כרמל, עתלית, זכרון יעקב, בנימינה, נהריה, עכו): 22 venues found → 8 new, 14 updated. Total now 377 venues, 76 spaces.
+- b144 business cards: 40 read → 5 contact details. The two venues whose directory links were removed yesterday (mekomot-eruim, linot) did not get them back.
+- Site queue (4 offered, marked): 2 skipped as directories (halls.co.il, the "venue" פורטל halls in Nahariya, which is probably the portal itself; rest.co.il for מסעדת אינדיאנה). Enriched 2: בורג' בנימינה (lawn terraces 600 seated; external vendors allowed; parking, accessible), טופז על הים עכו (3 halls of 100–1,000; upper hall 1,000; several kashrut options).
+- Search queue (10, marked): "זילברמן רחל (עו"ד)" was skipped because it is a lawyer's office, not a venue. For the other 9, no official site was found and nothing was written.
+- Enriched: 2. New: 8.
+- Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
+- Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
