@@ -209,3 +209,12 @@
 - Search queue (12, marked; the queue is now empty). אחוזת דוד בגלבוע: its Instagram name points to adavid.co.il, but that domain does not exist (NXDOMAIN), so it stays medium.
 - Not searched: גני הסולטן, הנופש הפעיל, הצריף, פארק אוסטרליה, שפיק, טופז עכו, Pasha Palace, מאגיה טבריה, אולם מרום (קריסטל לשעבר) עכו, סער חי נהריה, and "גן אירועים" in Upper Galilee (no name to search).
 - Venues to check: the new same-address check flags אולמי דונולו at שלמה המלך 31. donolo.co.il is the site of היכלי מלכות (שלמה המלך 18), and a phone list gives דונולו the same phone (03-5792552), so דונולו and היכלי מלכות may be one business.
+
+## 2026-12-08
+- b144 rotation (טירת כרמל, עתלית, זכרון יעקב, בנימינה, נהריה, עכו): 22 venues found → 8 new, 14 updated. Total now 377 venues, 76 spaces.
+- b144 business cards: 40 read → 5 contact details. The two venues whose directory links were removed yesterday (mekomot-eruim, linot) did not get them back.
+- Site queue (4 offered, marked): 2 skipped as directories (halls.co.il, the "venue" פורטל halls in Nahariya, which is probably the portal itself; rest.co.il for מסעדת אינדיאנה). Enriched 2: בורג' בנימינה (lawn terraces 600 seated; external vendors allowed; parking, accessible), טופז על הים עכו (3 halls of 100–1,000; upper hall 1,000; several kashrut options).
+- Search queue (10, marked): "זילברמן רחל (עו"ד)" was skipped because it is a lawyer's office, not a venue. For the other 9, no official site was found and nothing was written.
+- Enriched: 2. New: 8.
+- Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
+- Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
