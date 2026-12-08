@@ -218,3 +218,8 @@
 - Enriched: 2. New: 8.
 - Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
 - Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
+
+## Merge of the 2026-12-08 nightly scan into the verification branch
+- Removed "פורטל halls - אולמות אירועים" (נהריה): its only link is the halls.co.il directory, so it is the portal, not a venue.
+- Added halls.co.il and rest.co.il to the directory-domain list.
+- The lawyer's office and the קסנדו duplicate flagged by the nightly scan were already in removed.json on this branch.

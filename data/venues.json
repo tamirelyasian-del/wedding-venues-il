@@ -12836,34 +12836,6 @@
       "first_seen": "2026-12-08",
       "last_verified": "2026-12-08",
       "status": "active",
-      "id": "pvrtl-halls-avlmvt-ayrvaym-nhryh",
-      "name": "פורטל halls - אולמות אירועים",
-      "type": "hall",
-      "address": "ויצמן, נהריה",
-      "city": "נהריה",
-      "region": "north",
-      "lat": 32.996512,
-      "lng": 35.090671,
-      "kashrut": "unknown",
-      "contact": {
-        "website": "https://www.halls.co.il/"
-      },
-      "features": [],
-      "description": "אולם בנהריה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4D1200154D/",
-          "name": "b144",
-          "accessed": "2026-12-08"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-08",
-      "last_verified": "2026-12-08",
-      "status": "active",
       "id": "krltvn-mlvn-krltvn-nhryh-avlm-nhryh",
       "name": "קרלטון, מלון",
       "type": "hall",

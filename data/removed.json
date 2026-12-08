@@ -19,5 +19,6 @@
   {"id": "ay-sy-sy-yrvshlym-mbshrt-tzyvn", "name": "אי סי סי ירושלים", "city": "מבשרת ציון", "duplicate_of": "bnyyny-havmh-mrkz-hkvngrsym-hbyn-l-yrvshlym-yrvshlym", "reason": "ICC Jerusalem is the English name of בנייני האומה; searching found no separate venue by that name"},
   {"id": "armvnvt-avr-yrvshlym", "name": "ארמונות אור", "city": "ירושלים", "duplicate_of": "avlmy-armvnvt-avr-yrvshlym", "reason": "Second listing of the same hall: Waze and directories give מרכז ספיר 5 for ארמונות אור and the former ארמונות וולף"},
   {"id": "gny-alyzh-bnymynh-gbat-adh", "name": "גני אליזה", "city": "בנימינה גבעת עדה", "duplicate_of": "avlmy-alyzh-bnymynh-gbat-adh", "reason": "Same venue as אולמי אליזה, now called ROCCA; this b144 point is about 3 km off"},
-  {"id": "gdr-vgn-chyph-shyrvty-bmh-vtzyvd-layrvaym-chyph", "name": "גדר וגן חיפה - שירותי במה וציוד לאירועים", "city": "חיפה", "reason": "A stage and event-equipment supplier, not a venue"}
+  {"id": "gdr-vgn-chyph-shyrvty-bmh-vtzyvd-layrvaym-chyph", "name": "גדר וגן חיפה - שירותי במה וציוד לאירועים", "city": "חיפה", "reason": "A stage and event-equipment supplier, not a venue"},
+  {"id": "pvrtl-halls-avlmvt-ayrvaym-nhryh", "name": "פורטל halls - אולמות אירועים", "city": "נהריה", "reason": "The halls.co.il venue directory, not a venue"}
 ]
