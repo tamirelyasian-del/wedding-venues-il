@@ -219,7 +219,17 @@
 - Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
 - Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
 
+<<<<<<< HEAD
 ## Merge of the 2026-12-08 nightly scan into the verification branch
 - Removed "פורטל halls - אולמות אירועים" (נהריה): its only link is the halls.co.il directory, so it is the portal, not a venue.
 - Added halls.co.il and rest.co.il to the directory-domain list.
 - The lawyer's office and the קסנדו duplicate flagged by the nightly scan were already in removed.json on this branch.
+=======
+## 2026-12-09
+- b144 rotation (כרמיאל, צפת, טבריה, עפולה, נצרת, יקנעם): 20 venues found → 13 new, 7 updated. Total now 390 venues, 82 spaces.
+- b144 business cards: 25 read → 8 contact details.
+- Site queue (2 offered, marked): tetvav.co.il was unreachable. Enriched 1: אלבי מגדל העמק. Its own site gives capacity up to 250, replacing the 300 from b144, and says external vendors are allowed.
+- Search queue (10, marked): the generic "אולם אירועים" in מועצה אזורית שפיר was skipped. For the other 9, no official site was found and nothing was written.
+- Enriched: 1. New: 13.
+- Venues to check: דום אקספו (מועצה אזורית תמר) is an inflatable concert and conference dome in Ein Bokek for about 5,000 people, probably not a wedding venue. גני בראשית is listed in תל שבע, but the one article found places it at the foot of Tel Be'er Sheva near Omer, so check its city. Still open from earlier nights: 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing in Ramat Gan.
+>>>>>>> origin/main
