@@ -4,7 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 74,
+  "b144_cursor": 1,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-03",
@@ -79,7 +79,11 @@
       "tvpz-al-hym-akv": "2026-12-08",
       "msadt-ayndyanh-krmyal": "2026-12-08",
       "hbyt-btv-ayrvaym-btzpt-hatykh-tzpt": "2026-12-09",
-      "alby-albi-avlm-ayrvaym-mgdl-hamk": "2026-12-09"
+      "alby-albi-avlm-ayrvaym-mgdl-hamk": "2026-12-09",
+      "rio-rashvn-ltzyvn": "2026-12-10",
+      "kpr-nvpsh-byankyny-klyh": "2026-12-10",
+      "bkth-byar-avlm-ayrvaym-byt-avrn": "2026-12-10",
+      "sypvr-ahbh-kryt-shmvnh": "2026-12-10"
     },
     "search": {
       "avlm-ayrvaym-lvd": "2026-12-03",
@@ -151,7 +155,17 @@
       "avlmy-kvnkvrd-ashdvd": "2026-12-09",
       "avlmy-prydman-ashdvd": "2026-12-09",
       "dvm-akspv-mvatzh-azvryt-tmr": "2026-12-09",
-      "gny-brashyt-tl-shba": "2026-12-09"
+      "gny-brashyt-tl-shba": "2026-12-09",
+      "gvld-ayrvaym-rashvn-ltzyvn": "2026-12-10",
+      "shkmv-yzmvt-vnyhvl-ba-m-mvdyayn-aylyt": "2026-12-10",
+      "hachvzh-al-hym-ashdvd": "2026-12-10",
+      "lvpt-114-mvatzh-azvryt-chvf-ashklvn": "2026-12-10",
+      "palasyv-ayrvaym-avpkym": "2026-12-10",
+      "achvzt-dnyal-khn-dny-ayrvaym-ba-ntybvt": "2026-12-10",
+      "alybh-gn-vavlm-ayrvaym-avpkym": "2026-12-10",
+      "alybh-mtchm-ayrvaym-vknsym-avpkym": "2026-12-10",
+      "apryvn-mrkz-ayrvaym-kryt-gt": "2026-12-10",
+      "avlmy-agmym-gn-ayrvaym-bar-shba": "2026-12-10"
     },
     "card": {
       "adl-ayrvaym-myvchdym-rashvn-ltzyvn": "2026-12-04",
@@ -378,7 +392,21 @@
       "khylt-hykl-mrn-avlmy-byt-rchl-vhhykl-bny-brk": "2026-12-09",
       "rvtshyld-57-tl-abyb-ypv": "2026-12-09",
       "shndlyr-avlm-ayrvaym-bny-brk": "2026-12-09",
-      "trio-tl-abyb-ypv": "2026-12-09"
+      "trio-tl-abyb-ypv": "2026-12-09",
+      "gvld-ayrvaym-rashvn-ltzyvn": "2026-12-10",
+      "shkmv-yzmvt-vnyhvl-ba-m-mvdyayn-aylyt": "2026-12-10",
+      "rio-rashvn-ltzyvn": "2026-12-10",
+      "mtchm-hayrvaym-snaryv-aylt-aylt": "2026-12-10",
+      "bkth-byar-avlm-ayrvaym-byt-avrn": "2026-12-10",
+      "kpr-nvpsh-byankyny-klyh": "2026-12-10",
+      "avlmy-thylh-zab-shavl-kryt-shmvnh": "2026-12-10",
+      "ayrvaym-brvn-dhn-yvntn-kryt-shmvnh": "2026-12-10",
+      "al-kmpv-kryt-shmvnh": "2026-12-10",
+      "gn-bgvma-ayrvaym-kryt-shmvnh": "2026-12-10",
+      "kchvl-vyrvk-gn-ayrvaym-tl-adshym": "2026-12-10",
+      "sypvr-ahbh-kryt-shmvnh": "2026-12-10",
+      "sh-z-t-avlmy-ar-kryt-shmvnh": "2026-12-10",
+      "arvaym-btrvyh-bny-drvm": "2026-12-10"
     }
   },
   "unreachable_sites": {

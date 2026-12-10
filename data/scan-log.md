@@ -90,3 +90,12 @@
 - Search queue (10, marked): the generic "אולם אירועים" in מועצה אזורית שפיר was skipped. For the other 9, no official site was found and nothing was written.
 - Enriched: 1. New: 13.
 - Venues to check: דום אקספו (מועצה אזורית תמר) is an inflatable concert and conference dome in Ein Bokek for about 5,000 people, probably not a wedding venue. גני בראשית is listed in תל שבע, but the one article found places it at the foot of Tel Be'er Sheva near Omer, so check its city. Still open from earlier nights: 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing in Ramat Gan.
+
+## 2026-12-10
+- b144 rotation (קריית שמונה, רמת ישי, גליל עליון, עמק יזרעאל, אילת, ראשון לציון): 57 venues found → 14 new, 43 updated. Total now 404 venues, 84 spaces.
+- b144 business cards: 14 read → 4 contact details.
+- Site queue (4 offered, marked): 3 unreachable (ruoclub.co.il, biankini.co.il, sipur-ahava.co.il). Enriched 1: בקתה ביער, בית אורן (garden up to 600; rabbanut Hof HaCarmel).
+- Search queue (10, marked): שקמו יזמות וניהול בע"מ was skipped (a company, not a venue). No official site found for the rest, and nothing was written.
+- Enriched: 1. New: 14.
+- Venues to check: שקמו יזמות וניהול בע"מ (מודיעין עילית) is not a venue (from b144 discovery). Possible duplicates in Ofakim: "אליבה - גן ואולם אירועים" (ירמיהו 34), "אליבה מתחם אירועים וכנסים" (מרכז מסחרי חדש 27) and "אליבא" (המסגר). Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing, Dome Expo, פורטל halls.
+- Code to fix: b144 discovery keeps adding non-venues whose names end in בע"מ / עו"ד; filter them out.
