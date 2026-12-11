@@ -99,3 +99,12 @@
 - Enriched: 1. New: 14.
 - Venues to check: שקמו יזמות וניהול בע"מ (מודיעין עילית) is not a venue (from b144 discovery). Possible duplicates in Ofakim: "אליבה - גן ואולם אירועים" (ירמיהו 34), "אליבה מתחם אירועים וכנסים" (מרכז מסחרי חדש 27) and "אליבא" (המסגר). Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing, Dome Expo, פורטל halls.
 - Code to fix: b144 discovery keeps adding non-venues whose names end in בע"מ / עו"ד; filter them out.
+
+## 2026-12-11
+- b144 rotation (פתח תקווה, חולון, בת ים, ראש העין, שוהם, מודיעין): the rotation has wrapped back to the center. 32 venues found → 1 new (אולמי אמור, פתח תקווה), 31 updated. Total now 405 venues, 84 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty. Every venue with a website is waiting out its 14-day retry window.
+- Search queue (10, marked): 3 skipped because the names are people, not venues (בסונוב תמרה, דהן שלמה, עמרן; all Ashdod). No official site was found for the other 7, and nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: בסונוב תמרה, דהן שלמה and עמרן (Ashdod) look like private people's or businesses' names rather than venues. Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, Aliva ×3, the lawyer's listing, the company names (שכמו, מ.ס.ר שילת), Dome Expo, פורטל halls.
+- Code to fix: with the site queue empty and the b144 rotation repeating cities, nightly yield is now close to zero. Suggest extending the b144 city list (more northern and southern towns), or running enrichment only every few days until retry windows open again.
