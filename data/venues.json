@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:20:08.991Z",
+  "updated": "2026-12-11T00:18:43.692Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -166,7 +166,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "avlm-shrt-ptch-tkvvh",
       "name": "אולם שרת",
@@ -218,7 +218,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "avlm-tpylt-achym-bt-ym",
       "name": "אולם תפילת אחים",
@@ -272,7 +272,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "avlmy-bt-kvl-bt-ym",
       "name": "אולמי בת קול",
@@ -649,7 +649,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "anygmh-ayrvaym-bt-ym",
       "name": "אניגמה אירועים",
@@ -850,7 +850,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "blv-mvn-avlm-gn-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "בלו - מון אולם גן אירועים",
@@ -1155,7 +1155,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "hbryah-mrkz-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "הבריאה - מרכז אירועים",
@@ -1224,7 +1224,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "hmrpst-bt-ym-bt-ym",
       "name": "המרפסת בת ים",
@@ -1309,7 +1309,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "hshdrh-15-avlm-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "השדרה 15 - אולם אירועים",
@@ -1689,7 +1689,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -1896,7 +1896,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "nhvra-bshvhm-a-m-shvhm",
       "name": "נהורא בשוהם א.מ",
@@ -1948,7 +1948,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "plash-bk-lvpt-bt-ym",
       "name": "פלאש בק לופט",
@@ -2074,7 +2074,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -2119,7 +2119,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "ksnadv-ayrvaym-ptch-tkvvh",
       "name": "קסנאדו - אירועים",
@@ -2150,7 +2150,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "rvyal-grdn-gn-arvaym-ptch-tkvvh",
       "name": "רויאל גרדן גן ארועים",
@@ -2171,6 +2171,11 @@
           "url": "https://www.b144.co.il/b144_sip/4A1D04174073615D491405/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4B1404134470635E48100113/",
+          "name": "b144",
+          "accessed": "2026-12-11"
         }
       ],
       "confidence": "low",
@@ -2178,7 +2183,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "shanl-ayrvaym-chvlvn",
       "name": "שאנל אירועים",
@@ -2204,7 +2209,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "shmyym-kchvlym-mvdyayn-mkbym-ravt",
       "name": "שמיים כחולים",
@@ -2230,7 +2235,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "tatrv-art-mvdyayn-mkbym-ravt",
       "name": "תאטרו ארט",
@@ -2303,7 +2308,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "fiesta-mtchm-ayrvaym-rashvn-ltzyvn",
       "name": "Fiesta- מתחם אירועים",
@@ -2354,7 +2359,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -7821,7 +7826,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "avlmy-lvk-ayrvay-bvtyk-rchvbvt",
       "name": "אולמי לוק אירועי בוטיק",
@@ -7968,7 +7973,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "algryh-ayrvaym-tl-abyb-ypv",
       "name": "אלגריה אירועים",
@@ -9160,7 +9165,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "vasilio-vsylyv-ayrvaym-ybnh",
       "name": "vasilio וסיליו אירועים",
@@ -11948,7 +11953,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "gn-hlvtvs-ptch-tkvvh",
       "name": "גן הלוטוס",
@@ -11974,7 +11979,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "gpna-ayrvaym-mlvn-bvtyk-bny-brk",
       "name": "גפנא אירועים מלון בוטיק",
@@ -12167,7 +12172,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "hgn-havrbny-tl-abyb-ypv",
       "name": "הגן האורבני",
@@ -12558,7 +12563,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-11",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
@@ -13711,6 +13716,32 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655C4114041B44706D5A49/",
           "name": "b144",
           "accessed": "2026-12-10"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "status": "active",
+      "id": "avlmy-amvr-ptch-tkvvh",
+      "name": "אולמי אמור",
+      "type": "hall",
+      "address": "בן ציון גליס 28, פתח תקווה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "lat": 32.104777,
+      "lng": 34.892779,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בפתח תקווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134175635B4A170514/",
+          "name": "b144",
+          "accessed": "2026-12-11"
         }
       ],
       "confidence": "low",
