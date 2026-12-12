@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:18:43.692Z",
+  "updated": "2026-12-12T00:19:17.842Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -425,7 +425,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "kyytryng-klypsv-rmlh",
       "name": "אולמי קליפסו",
@@ -438,7 +438,7 @@
       "kashrut": "unknown",
       "contact": {},
       "features": [],
-      "description": "אולם ברמלה.",
+      "description": "אולם ברמלה. לפי האינדקס: 100–700 אורחים.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051741/",
@@ -497,7 +497,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "avryanh-ayrva-mhagdvt-avr-yhvdh",
       "name": "אוריאנה - אירוע מהאגדות , מהאגדות, אולם ארועים",
@@ -544,7 +544,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "alysvn-avlm-ayrvaym-rmlh",
       "name": "אליסון, אולם אירועים",
@@ -577,6 +577,11 @@
           "url": "https://alison-events.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134072605C4B140514/",
+          "name": "b144",
+          "accessed": "2026-12-12"
         }
       ],
       "confidence": "high",
@@ -584,7 +589,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "amdavs-ayrvaym-rmlh",
       "name": "אמדאוס אירועים",
@@ -615,6 +620,11 @@
           "url": "https://www.amadeus-events.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340736D5A4A14061B/",
+          "name": "b144",
+          "accessed": "2026-12-12"
         }
       ],
       "confidence": "high",
@@ -721,7 +731,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "aksyyt-ayrvaym-avr-yhvdh",
       "name": "אקסייט אירועים",
@@ -789,7 +799,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "achvzt-ashr-avlm-ayrvaym-vkyytryng-rmlh",
       "name": "אשר אירועים",
@@ -1072,7 +1082,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "gny-sam-avr-yhvdh",
       "name": "גני סאם",
@@ -1098,7 +1108,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "avlm-dnyal-avr-yhvdh",
       "name": "דניאל את מייקל",
@@ -1181,7 +1191,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
       "name": "המרפסת אירועים אור יהודה",
@@ -1531,7 +1541,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "kvkb-sgvl-ayrvaym-rmlh",
       "name": "כוכב סגול אירועים",
@@ -1663,7 +1673,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "mvpt-yhvd-yhvd-mvnvsvn",
       "name": "מופת יהוד",
@@ -1689,7 +1699,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -1870,7 +1880,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "mtn-s-avr-yhvdh-a-sh-pyrst-vprlmn-avlm-spvrt-gavn-avr-yhvdh",
       "name": "מתנ\"ס אור יהודה ע\"ש פירסט ופרלמן , אולם ספורט גאון",
@@ -2359,7 +2369,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -9165,7 +9175,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "vasilio-vsylyv-ayrvaym-ybnh",
       "name": "vasilio וסיליו אירועים",
@@ -11979,7 +11989,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "gpna-ayrvaym-mlvn-bvtyk-bny-brk",
       "name": "גפנא אירועים מלון בוטיק",
@@ -12172,7 +12182,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "hgn-havrbny-tl-abyb-ypv",
       "name": "הגן האורבני",
@@ -12563,7 +12573,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
