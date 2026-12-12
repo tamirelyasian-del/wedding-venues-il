@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:18:43.692Z",
+  "updated": "2026-12-12T00:19:17.842Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -76,6 +76,37 @@
           "url": "https://www.b144.co.il/b144_sip/4B1404134470625A4817031B/",
           "name": "b144",
           "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-12",
+      "status": "active",
+      "id": "avlm-dnyal-avr-yhvdh",
+      "name": "אולם דניאל",
+      "type": "hall",
+      "address": "הסדנה 16, אור יהודה",
+      "city": "אור יהודה",
+      "region": "center",
+      "lat": 32.033428,
+      "lng": 34.850323,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם באור יהודה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134076615F4B13061A/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A11071046746D5D491405/",
+          "name": "b144",
+          "accessed": "2026-12-01"
         }
       ],
       "confidence": "low",
@@ -240,16 +271,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "avlmy-alysvn-arvaym-vshmchvt-rmlh",
       "name": "אולמי אליסון ארועים ושמחות",
       "type": "hall",
-      "address": "אזור התעשיה, רמלה",
+      "address": "היצירה, רמלה",
       "city": "רמלה",
       "region": "center",
-      "lat": 31.931566,
-      "lng": 34.872938,
+      "lat": 31.933037,
+      "lng": 34.883115,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -259,6 +290,11 @@
           "url": "https://www.b144.co.il/b144_sip/4F1404134470665D4B10001B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/411D061742726C5F491407/",
+          "name": "b144",
+          "accessed": "2026-12-12"
         }
       ],
       "confidence": "low",
@@ -435,52 +471,6 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
-      "status": "active",
-      "id": "kyytryng-klypsv-rmlh",
-      "name": "אולמי קליפסו",
-      "type": "hall",
-      "address": "המעפילים",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.92554,
-      "lng": 34.871614,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051741/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.openstreetmap.org/way/359840003",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "http://kalipso.b144websites.co.il/",
-          "name": "kalipso.b144websites.co.il",
-          "accessed": "2026-12-03"
-        }
-      ],
-      "confidence": "low",
-      "spaces": [
-        {
-          "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
-          "capacity_min": 100,
-          "capacity_max": 700,
-          "features": [],
-          "pricing": []
-        }
-      ]
-    },
-    {
-      "first_seen": "2026-12-01",
       "last_verified": "2026-12-11",
       "status": "active",
       "id": "rvyal-grdn-gn-arvaym-ptch-tkvvh",
@@ -540,12 +530,12 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "avryanh-ayrva-mhagdvt-avr-yhvdh",
-      "name": "אוריאנה - אירוע מהאגדות",
+      "name": "אוריאנה - אירוע מהאגדות , מהאגדות, אולם ארועים",
       "type": "hall",
-      "address": "נותן שירות באזור אור יהודה",
+      "address": "היוצרים 16, אור יהודה",
       "city": "אור יהודה",
       "region": "center",
       "lat": 32.034062,
@@ -577,16 +567,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "alysvn-avlm-ayrvaym-rmlh",
       "name": "אליסון, אולם אירועים",
       "type": "hall",
-      "address": "היצירה, רמלה",
+      "address": "אזור התעשיה, רמלה",
       "city": "רמלה",
       "region": "center",
-      "lat": 31.933037,
-      "lng": 34.883115,
+      "lat": 31.931566,
+      "lng": 34.872938,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -596,46 +586,15 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134072605C4B140517/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134072605C4B140514/",
+          "name": "b144",
+          "accessed": "2026-12-12"
         }
       ],
       "confidence": "low",
       "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
-      "status": "active",
-      "id": "amdavs-ayrvaym-rmlh",
-      "name": "אמדאוס אירועים",
-      "type": "hall",
-      "address": "הלילך 1, רמלה",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.921004,
-      "lng": 34.862228,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה. לפי האינדקס: 50–150 אורחים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4114041B44/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": [
-        {
-          "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
-          "capacity_min": 50,
-          "capacity_max": 150,
-          "features": [],
-          "pricing": []
-        }
-      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -711,7 +670,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "aksyyt-ayrvaym-avr-yhvdh",
       "name": "אקסייט אירועים",
@@ -765,7 +724,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "achvzt-ashr-avlm-ayrvaym-vkyytryng-rmlh",
       "name": "אשר אירועים",
@@ -1044,7 +1003,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "gny-sam-avr-yhvdh",
       "name": "גני סאם",
@@ -1061,37 +1020,6 @@
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134675605A4115071A/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
-      "status": "active",
-      "id": "avlm-dnyal-avr-yhvdh",
-      "name": "דניאל את מייקל",
-      "type": "hall",
-      "address": "הסדנה 16, אור יהודה",
-      "city": "אור יהודה",
-      "region": "center",
-      "lat": 32.033428,
-      "lng": 34.850323,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם באור יהודה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134076615F4B13061A/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.b144.co.il/b144_sip/4A11071046746D5D491405/",
           "name": "b144",
           "accessed": "2026-12-01"
         }
@@ -1153,6 +1081,47 @@
     },
     {
       "first_seen": "2026-12-01",
+      "last_verified": "2026-12-12",
+      "status": "active",
+      "id": "amdavs-ayrvaym-rmlh",
+      "name": "היכלי אמדאוס - מסעדה ואולם אירועים",
+      "type": "hall",
+      "address": "שדרות דוד רזיאל 38, רמלה",
+      "city": "רמלה",
+      "region": "center",
+      "lat": 31.921876,
+      "lng": 34.861477,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמלה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4114041B44/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340736D5A4A14061B/",
+          "name": "b144",
+          "accessed": "2026-12-12"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 50,
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
+      "first_seen": "2026-12-01",
       "last_verified": "2026-12-11",
       "status": "active",
       "id": "hmrpst-avlm-ayrvaym-vmsadh-bt-ym",
@@ -1191,7 +1160,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
       "name": "המרפסת אירועים אור יהודה",
@@ -1484,7 +1453,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "kvkb-sgvl-ayrvaym-rmlh",
       "name": "כוכב סגול אירועים",
@@ -1536,7 +1505,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "m-s-r-shylt-ba-m-rmlh",
       "name": "מ.ס.ר שילת בע''מ",
@@ -1632,7 +1601,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "mvpt-yhvd-yhvd-mvnvsvn",
       "name": "מופת יהוד",
@@ -1658,7 +1627,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -1811,7 +1780,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "mtn-s-avr-yhvdh-a-sh-pyrst-vprlmn-avlm-spvrt-gavn-avr-yhvdh",
       "name": "מתנ\"ס אור יהודה ע\"ש פירסט ופרלמן , אולם ספורט גאון",
@@ -2007,6 +1976,52 @@
       ],
       "confidence": "low",
       "spaces": []
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-12",
+      "status": "active",
+      "id": "kyytryng-klypsv-rmlh",
+      "name": "קייטרינג קליפסו",
+      "type": "hall",
+      "address": "קהילת דטרויט 1, רמלה",
+      "city": "רמלה",
+      "region": "center",
+      "lat": 31.926304,
+      "lng": 34.869789,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמלה. לפי האינדקס: 100–700 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051741/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/359840003",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "http://kalipso.b144websites.co.il/",
+          "name": "kalipso.b144websites.co.il",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 100,
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -2300,7 +2315,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "riya-ptch-tkvvh",
       "name": "RIYA",
@@ -9260,7 +9275,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "vasilio-vsylyv-ayrvaym-ybnh",
       "name": "vasilio וסיליו אירועים",
@@ -11616,7 +11631,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "gpna-ayrvaym-mlvn-bvtyk-bny-brk",
       "name": "גפנא אירועים מלון בוטיק",
@@ -11783,7 +11798,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "hgn-havrbny-tl-abyb-ypv",
       "name": "הגן האורבני",
@@ -12232,7 +12247,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",

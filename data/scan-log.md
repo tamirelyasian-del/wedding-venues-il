@@ -108,3 +108,12 @@
 - Enriched: 0. New: 1.
 - Venues to check: בסונוב תמרה, דהן שלמה and עמרן (Ashdod) look like private people's or businesses' names rather than venues. Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, Aliva ×3, the lawyer's listing, the company names (שכמו, מ.ס.ר שילת), Dome Expo, פורטל halls.
 - Code to fix: with the site queue empty and the b144 rotation repeating cities, nightly yield is now close to zero. Suggest extending the b144 city list (more northern and southern towns), or running enrichment only every few days until retry windows open again.
+
+## 2026-12-12
+- b144 rotation (לוד, רמלה, יהוד, אור יהודה, גני תקווה, קריית אונו): 26 venues found → 0 new, 26 updated. Total stays at 405 venues, 84 spaces.
+- b144 business cards: none due (all read within the last 30 days).
+- Site queue: empty (all on retry wait).
+- Search queue (10, marked): no official site found for any; nothing written.
+- Enriched: 0. New: 0.
+- Venues to check: "סיביו" (גולני 12) and "סיוויו" (יפה נוף), both Ashkelon, are probably the same venue. b144 lists רפאלי מרכז אירועים at צהל 5, which is the stored address of "שבא מתחם לאירועי בוטיק", so they may be related. Everything listed on earlier nights is still open.
+- Code to fix: for the second night in a row the scan produced nothing. The b144 city list has been exhausted and the site queue is on retry wait. Until the city list is extended or the retry windows open (around 2026-12-17 for the first site batch), the nightly run mostly repeats work.
