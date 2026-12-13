@@ -4,7 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 13,
+  "b144_cursor": 19,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-03",
@@ -83,7 +83,9 @@
       "rio-rashvn-ltzyvn": "2026-12-10",
       "kpr-nvpsh-byankyny-klyh": "2026-12-10",
       "bkth-byar-avlm-ayrvaym-byt-avrn": "2026-12-10",
-      "sypvr-ahbh-kryt-shmvnh": "2026-12-10"
+      "sypvr-ahbh-kryt-shmvnh": "2026-12-10",
+      "mrkz-avr-mnchm-ashdvd": "2026-12-13",
+      "tyrh-ayrvaym-al-hym-ashdvd": "2026-12-13"
     },
     "search": {
       "avlm-ayrvaym-lvd": "2026-12-03",
@@ -402,7 +404,11 @@
       "achvzt-dvd-bglbva-gn-vavlm-ayrvaym-malh-glbva": "2026-12-07",
       "gvld-ayrvaym-rashvn-ltzyvn": "2026-12-10",
       "shkmv-yzmvt-vnyhvl-ba-m-mvdyayn-aylyt": "2026-12-10",
-      "avlmy-amvr-ptch-tkvvh": "2026-12-11"
+      "avlmy-amvr-ptch-tkvvh": "2026-12-11",
+      "ltd-pharmaceutical-steba-ns-tzyvnh": "2026-12-13",
+      "avlmy-agmym-bar-shba": "2026-12-13",
+      "avlmy-ayzvtvs-ashdvd": "2026-12-13",
+      "blh-vydh-arvaym-ashdvd": "2026-12-13"
     },
     "card": {
       "adl-ayrvaym-myvchdym-rashvn-ltzyvn": "2026-12-04",
@@ -644,7 +650,13 @@
       "sypvr-ahbh-kryt-shmvnh": "2026-12-10",
       "sh-z-t-avlmy-ar-kryt-shmvnh": "2026-12-10",
       "arvaym-btrvyh-bny-drvm": "2026-12-10",
-      "avlmy-amvr-ptch-tkvvh": "2026-12-11"
+      "avlmy-amvr-ptch-tkvvh": "2026-12-11",
+      "ltd-pharmaceutical-steba-ns-tzyvnh": "2026-12-13",
+      "avlmy-agmym-bar-shba": "2026-12-13",
+      "avlmy-ayzvtvs-ashdvd": "2026-12-13",
+      "blh-vydh-arvaym-ashdvd": "2026-12-13",
+      "tyrh-ayrvaym-al-hym-ashdvd": "2026-12-13",
+      "mrkz-avr-mnchm-ashdvd": "2026-12-13"
     }
   },
   "unreachable_sites": {
