@@ -117,3 +117,12 @@
 - Enriched: 0. New: 0.
 - Venues to check: "סיביו" (גולני 12) and "סיוויו" (יפה נוף), both Ashkelon, are probably the same venue. b144 lists רפאלי מרכז אירועים at צהל 5, which is the stored address of "שבא מתחם לאירועי בוטיק", so they may be related. Everything listed on earlier nights is still open.
 - Code to fix: for the second night in a row the scan produced nothing. The b144 city list has been exhausted and the site queue is on retry wait. Until the city list is extended or the retry windows open (around 2026-12-17 for the first site batch), the nightly run mostly repeats work.
+
+## 2026-12-13
+- b144 rotation (נס ציונה, באר יעקב, באר שבע, אשדוד, אשקלון, קריית גת): 42 venues found → 6 new, 36 updated. Total now 411 venues, 85 spaces.
+- OpenStreetMap (Sunday): failed twice ("all Overpass mirrors failed"); skipped for tonight.
+- b144 business cards: 6 read → 1 contact detail.
+- Site queue (2 offered, marked): enriched 2: טירה על הים אשדוד (garden and hall, 50–380; contact details), מרכז אור מנחם אשדוד (Instagram; a community center with an events hall).
+- Search queue (10, marked): 3 skipped: LTD PHARMACEUTICAL STEBA (a company), זרריב אורן (a person's name, same address as אולמי דניאל), אולמי אגמים (searched on 12-10 with no result). No official site was found for the other 7, and nothing was written.
+- Enriched: 2. New: 6.
+- Venues to check: "LTD PHARMACEUTICAL STEBA" (נס ציונה) is a pharmaceutical company, not a venue, and should be removed. Possible duplicates: "אולמי אגמים" (נהריים) and "אולמי אגמים גן אירועים" (קישון 22), Beersheba; "טירה - אירועים על הים" (מפקורה 2) and "הטירה הכחולה" (משה דיין 20), Ashdod. Everything listed on earlier nights is still open.
