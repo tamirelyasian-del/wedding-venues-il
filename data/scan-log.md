@@ -126,3 +126,12 @@
 - Search queue (10, marked): 3 skipped: LTD PHARMACEUTICAL STEBA (a company), זרריב אורן (a person's name, same address as אולמי דניאל), אולמי אגמים (searched on 12-10 with no result). No official site was found for the other 7, and nothing was written.
 - Enriched: 2. New: 6.
 - Venues to check: "LTD PHARMACEUTICAL STEBA" (נס ציונה) is a pharmaceutical company, not a venue, and should be removed. Possible duplicates: "אולמי אגמים" (נהריים) and "אולמי אגמים גן אירועים" (קישון 22), Beersheba; "טירה - אירועים על הים" (מפקורה 2) and "הטירה הכחולה" (משה דיין 20), Ashdod. Everything listed on earlier nights is still open.
+
+## 2026-12-14
+- b144 rotation (שדרות, נתיבות, אופקים, דימונה, ערד, ירוחם): 16 venues found → 1 new (גני דניאל, דימונה), 15 updated. Total now 412 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue (1 offered, marked): skipped because daniel.indexm.co.il is a directory mini-site (indexm), not the venue's own site.
+- Search queue (10, marked): "א .תבל השקעות" (Gedera) was skipped because it is an investment company. For the other 9, only directory listings came up and no official site, so nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: א .תבל השקעות (גדרה) is not a venue. Possible duplicate: "גני דניאל" and "אולמי דניאל", both in Dimona. Everything listed on earlier nights is still open.
+- Code to fix: add indexm.co.il to the directory-domain list (with halls.co.il and rest.co.il from 12-08).

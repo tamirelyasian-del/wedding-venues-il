@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:20:37.021Z",
+  "updated": "2026-12-14T00:19:28.704Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1627,7 +1627,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -9332,7 +9332,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "advrh-mkvm-shl-ayrvaym-dymvnh",
       "name": "אדורה מקום של אירועים",
@@ -9500,7 +9500,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "achvzt-dnyal-khn-dny-ayrvaym-ba-ntybvt",
       "name": "אולמי אחוזת דניאל",
@@ -9588,7 +9588,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "avlmy-dnyal-dymvnh",
       "name": "אולמי דניאל",
@@ -9814,7 +9814,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "alybh-gn-vavlm-ayrvaym-avpkym",
       "name": "אליבה - גן ואולם אירועים",
@@ -9840,7 +9840,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "alybh-mtchm-ayrvaym-vknsym-avpkym",
       "name": "אליבה מתחם אירועים וכנסים",
@@ -9866,7 +9866,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "armvn-zhrh-bar-shba",
       "name": "ארמון זהרה",
@@ -9878,7 +9878,7 @@
       "lng": 34.791462,
       "kashrut": "mehadrin",
       "contact": {
-        "phone": "0505249091"
+        "phone": "076-8017564"
       },
       "features": [
         "accessible"
@@ -10111,6 +10111,43 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "status": "active",
+      "id": "gny-dnyal-dymvnh",
+      "name": "גני דניאל",
+      "type": "garden",
+      "address": "דימונה",
+      "city": "דימונה",
+      "region": "south",
+      "lat": 31.069419,
+      "lng": 35.033363,
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "http://daniel.indexm.co.il/"
+      },
+      "features": [],
+      "description": "גן אירועים בדימונה. לפי האינדקס: עד 300 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C02164175655C4B/",
+          "name": "b144",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "הגן",
+          "kind": "mixed",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
@@ -10324,7 +10361,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "zrryb-avrn-dymvnh",
       "name": "זרריב אורן",
@@ -10499,7 +10536,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "lyam-ayrvaym-shdrvt",
       "name": "ליאם אירועים",
@@ -10528,7 +10565,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -10542,7 +10579,8 @@
       "contact": {
         "website": "https://mamila.co.il/",
         "instagram": "https://www.instagram.com/mamila_ashdod/",
-        "facebook": "https://www.facebook.com/mamila.events/posts"
+        "facebook": "https://www.facebook.com/mamila.events/posts",
+        "phone": "076-8621960"
       },
       "features": [
         "accessible"
@@ -10764,7 +10802,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "pph-avlm-ayrvaym-ntybvt",
       "name": "פפה - אולם אירועים",
@@ -10954,7 +10992,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "shmyym-kchvlym-ntybvt",
       "name": "שמיים כחולים",
