@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:20:37.021Z",
+  "updated": "2026-12-14T00:19:28.704Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1699,7 +1699,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -7520,32 +7520,6 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "a-tbl-hshkavt-gdrh",
-      "name": "א .תבל השקעות",
-      "type": "hall",
-      "address": "הביל\"ויים 10, גדרה",
-      "city": "גדרה",
-      "region": "shfela",
-      "lat": 31.815345,
-      "lng": 34.772015,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בגדרה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134170675C4A1C0D13/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
       "id": "agdta-mvatzh-azvryt-yvab",
@@ -9223,7 +9197,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "advrh-mkvm-shl-ayrvaym-dymvnh",
       "name": "אדורה מקום של אירועים",
@@ -9399,7 +9373,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "achvzt-dnyal-khn-dny-ayrvaym-ba-ntybvt",
       "name": "אולמי אחוזת דניאל",
@@ -9430,7 +9404,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "avlmy-dnyal-dymvnh",
       "name": "אולמי דניאל",
@@ -9740,7 +9714,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "armvn-zhrh-bar-shba",
       "name": "ארמון זהרה",
@@ -10254,7 +10228,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "zrryb-avrn-dymvnh",
       "name": "זרריב אורן",
@@ -10407,7 +10381,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "lyam-ayrvaym-shdrvt",
       "name": "ליאם אירועים",
@@ -10455,7 +10429,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -10469,7 +10443,8 @@
       "contact": {
         "website": "https://mamila.co.il/",
         "instagram": "https://www.instagram.com/mamila_ashdod/",
-        "facebook": "https://www.facebook.com/mamila.events/posts"
+        "facebook": "https://www.facebook.com/mamila.events/posts",
+        "phone": "076-8621960"
       },
       "features": [
         "accessible"
@@ -10695,7 +10670,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "pph-avlm-ayrvaym-ntybvt",
       "name": "פפה - אולם אירועים",
@@ -10935,7 +10910,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-14",
       "status": "active",
       "id": "shmyym-kchvlym-ntybvt",
       "name": "שמיים כחולים",
@@ -13931,6 +13906,43 @@
       ],
       "confidence": "high",
       "spaces": []
+    },
+    {
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "status": "active",
+      "id": "gny-dnyal-dymvnh",
+      "name": "גני דניאל",
+      "type": "garden",
+      "address": "דימונה",
+      "city": "דימונה",
+      "region": "south",
+      "lat": 31.069419,
+      "lng": 35.033363,
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "http://daniel.indexm.co.il/"
+      },
+      "features": [],
+      "description": "גן אירועים בדימונה. לפי האינדקס: עד 300 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C02164175655C4B/",
+          "name": "b144",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "הגן",
+          "kind": "mixed",
+          "capacity_max": 300,
+          "features": [],
+          "pricing": []
+        }
+      ]
     }
   ]
 }
