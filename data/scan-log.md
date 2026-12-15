@@ -284,3 +284,12 @@
 - Venues to check: א .תבל השקעות (גדרה) is not a venue. Possible duplicate: "גני דניאל" and "אולמי דניאל", both in Dimona. Everything listed on earlier nights is still open.
 - Code to fix: add indexm.co.il to the directory-domain list (with halls.co.il and rest.co.il from 12-08).
 - Merged into the verification branch: removed "א .תבל השקעות" (an investment company, not a venue) and added indexm.co.il to the directory-domain list.
+
+## 2026-12-15
+- b144 rotation (מצפה רמון, עומר, להבים, שער הנגב, חוף אשקלון, רחובות): 19 venues found → 1 new (אולמי ויקס - היכל תרבות, רחובות), 18 updated. Total now 413 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty (retry windows still closed).
+- Search queue (10, marked): 8 searched (two pairs were duplicates, see below). Only directory listings came up and no official site, so nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: near-certain duplicates: "אולמי כינור דוד - חזן" (תעשיה מזרח 9926) and "אולמי כינור דוד" (האומן), Beit Shemesh; "חצר המלכה, גן ארועים" (אזור תעשיה כנות) and "חצר המלכה, גן ארועים , המלכה" (גדרה). Everything listed on earlier nights is still open.
+- Merged into the verification branch: both duplicate pairs above are already resolved there (one כינור דוד record in Beit Shemesh, one חצר המלכה record).

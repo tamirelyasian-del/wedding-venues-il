@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:19:28.704Z",
+  "updated": "2026-12-15T00:19:00.518Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1699,7 +1699,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -2318,7 +2318,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "fiesta-mtchm-ayrvaym-rashvn-ltzyvn",
       "name": "Fiesta- מתחם אירועים",
@@ -7810,7 +7810,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "avlmy-lvk-ayrvay-bvtyk-rchvbvt",
       "name": "אולמי לוק אירועי בוטיק",
@@ -7881,7 +7881,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "avlmy-rose-rchvbvt",
       "name": "אולמי ROSE",
@@ -7929,7 +7929,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "aygns-br-rchvbvt",
       "name": "איגנס בר",
@@ -7957,7 +7957,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "algryh-ayrvaym-tl-abyb-ypv",
       "name": "אלגריה אירועים",
@@ -8082,7 +8082,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "gvshn-ayrvaym-avlm-ayrvaym-rchvbvt",
       "name": "גושן אירועים - אולם אירועים",
@@ -8113,6 +8113,11 @@
           "url": "https://www.rimonim-rehovot.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134171615841160012/",
+          "name": "b144",
+          "accessed": "2026-12-15"
         }
       ],
       "confidence": "high",
@@ -8290,7 +8295,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "hprds-byt-layrvaym-rchvbvt",
       "name": "הפרדס בית לאירועים",
@@ -8861,7 +8866,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "papvs-rchvbvt",
       "name": "פאפוס",
@@ -9714,7 +9719,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "armvn-zhrh-bar-shba",
       "name": "ארמון זהרה",
@@ -10429,7 +10434,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -10707,7 +10712,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "kbvtzt-tzl-mdbr-ytzchky-myh-chvvt-hmdbr-myh-bmdbr-mtzph-rmvn",
       "name": "קבוצת צל מדבר - יצחקי מיה, חוות המדבר",
@@ -11979,7 +11984,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-15",
       "status": "active",
       "id": "gpna-ayrvaym-mlvn-bvtyk-bny-brk",
       "name": "גפנא אירועים מלון בוטיק",
@@ -13943,6 +13948,32 @@
           "pricing": []
         }
       ]
+    },
+    {
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "status": "active",
+      "id": "avlmy-vyks-hykl-trbvt-rchvbvt",
+      "name": "אולמי ויקס היכל תרבות",
+      "type": "hall",
+      "address": "רחובות",
+      "city": "רחובות",
+      "region": "shfela",
+      "lat": 31.891221,
+      "lng": 34.827629,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברחובות.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4F1404134470665E4B120715/",
+          "name": "b144",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     }
   ]
 }
