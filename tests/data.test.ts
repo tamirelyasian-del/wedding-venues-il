@@ -1,5 +1,5 @@
 import { mergeInto, mergeVenue } from '../scripts/merge';
-import { validateDb } from '../scripts/validate';
+import { validateDb, warnDb } from '../scripts/validate';
 import { loadDb } from '../scripts/lib';
 import { venue } from './fixtures';
 
@@ -42,6 +42,24 @@ describe('merge', () => {
     expect(r.updated).toEqual(['garden-a']);
     expect(r.added).toEqual(['new-one']);
   });
+
+  it('routes removed duplicates to the kept venue and drops non-venues', () => {
+    const db = { updated: 'x', venues: [venue({ id: 'kept', name: 'אולמי אליסון', city: 'רמלה', kashrut: 'unknown' })] };
+    const removed = [
+      { id: 'dup', name: 'אליסון אירועים', city: 'רמלה', duplicate_of: 'kept', reason: 'duplicate' },
+      { id: 'lawyer', name: 'משרד עו"ד', city: 'רמלה', reason: 'not a venue' },
+    ];
+    const r = mergeInto(db, [
+      { name: 'אליסון  אירועים', city: 'רמלה', kashrut: 'mehadrin', address: 'אחר 1' },
+      { name: 'משרד עו"ד', city: 'רמלה' },
+    ], removed);
+    expect(r.updated).toEqual(['kept']);
+    expect(r.added).toEqual([]);
+    expect(db.venues).toHaveLength(1);
+    expect(db.venues[0].name).toBe('אולמי אליסון');
+    expect(db.venues[0].kashrut).toBe('mehadrin');
+    expect(db.venues[0].address).not.toBe('אחר 1');
+  });
 });
 
 describe('validation', () => {
@@ -52,6 +70,17 @@ describe('validation', () => {
   });
   it('rejects coordinates outside Israel', () => {
     expect(validateDb({ updated: 'x', venues: [venue({ lat: 40 })] }).length).toBeGreaterThan(0);
+  });
+  it('warns (without failing) when two venues share an exact address', () => {
+    const a = venue({ address: 'החרושת 6, רחובות' });
+    const b = venue({ id: 'other', name: 'שם אחר לגמרי', address: 'החרושת 6' });
+    const c = venue({ id: 'third', name: 'עוד שם', address: 'אזור התעשייה' });
+    const db = { updated: 'x', venues: [a, b, c] };
+    expect(validateDb(db)).toEqual([]);
+    const w = warnDb(db);
+    expect(w).toHaveLength(1);
+    expect(w[0]).toContain('other');
+    expect(w[0]).not.toContain('third');
   });
   it('the real database is valid', () => {
     expect(validateDb(loadDb())).toEqual([]);

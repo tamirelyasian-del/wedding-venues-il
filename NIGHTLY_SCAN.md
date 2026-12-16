@@ -73,6 +73,9 @@ respect robots.txt; never fill a field by guessing — omit it instead.
 How merging protects data: records with lower confidence than what is stored only fill gaps (they never
 overwrite, never lower confidence); "unknown"/empty values never replace known ones; fields listed in a
 venue's `locked` array are never touched; suspicious link domains are rejected by `validate`.
+Venues removed by hand are listed in `data/removed.json`: scan results for a duplicate are routed to the
+venue it duplicates, and results for a non-venue are dropped, so neither comes back. To remove another
+venue, add it there (with `duplicate_of` when it is a duplicate) and delete its record from `venues.json`.
 
 Then:
 ```bash
@@ -83,6 +86,9 @@ npm run merge -- work/enrich-$(date +%F).json
 ```bash
 npm run validate && npm test && npm run build
 ```
+`validate` also prints `!` warnings for venues that share an exact street address. They never fail the
+build: list new ones in the scan log for a person to review, and don't merge them yourself (one building can
+hold several real halls).
 Fix any validation error you introduced (usually a duplicate: merge the two records into one and
 delete the other). Then append a short entry to `data/scan-log.md`:
 `## YYYY-MM-DD` · new venues · enriched venues · problems.

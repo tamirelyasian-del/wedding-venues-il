@@ -29,8 +29,24 @@ describe('link classification', () => {
     const { isDirectoryUrl, isSuspiciousUrl } = await import('../src/shared/extract');
     expect(isDirectoryUrl('https://www.barbatmitzva.co.il/places/x')).toBe(true);
     expect(isDirectoryUrl('https://www.facebook.com/venue')).toBe(true);
+    expect(isDirectoryUrl('https://mekomot-eruim.co.il/businesses/x')).toBe(true);
+    expect(isDirectoryUrl('https://www.linot.co.il/')).toBe(true);
     expect(isDirectoryUrl('https://www.vitrage.co.il/')).toBe(false);
     expect(isSuspiciousUrl('https://zeazo.cn/abc')).toBe(true);
     expect(isSuspiciousUrl('https://troya-garden.co.il/')).toBe(false);
+  });
+});
+
+describe('b144 non-venues', () => {
+  it('flags lawyers and companies, keeps venues', async () => {
+    const { isNonVenueName, isLegalEntityName, realAddress } = await import('../src/shared/extract');
+    expect(isNonVenueName('זילברמן רחל (עו"ד)')).toBe(true);
+    expect(isNonVenueName("שקמו יזמות וניהול בע''מ")).toBe(true);
+    expect(isLegalEntityName("שקמו יזמות וניהול בע''מ")).toBe(true);
+    expect(isNonVenueName('אולמי הדר בע"מ')).toBe(false);
+    expect(isNonVenueName('עודד אירועים')).toBe(false);
+    expect(isNonVenueName('גולד אירועים')).toBe(false);
+    expect(realAddress('נותן שירות באזור חדרה')).toBeUndefined();
+    expect(realAddress(' הזגג 22, חדרה ')).toBe('הזגג 22, חדרה');
   });
 });

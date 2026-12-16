@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { DATA, ROOT, fetchText, readJson, sleep, today, writeJson } from './lib';
 import { COVERAGE_ORDER, REGION_CITIES, nearestCity, type City } from './regions';
 import {
-  cleanName, coreName, extractCapacities, guessType, isDirectoryUrl, isLegalEntityName, isSuspiciousUrl, makeId,
+  cleanName, coreName, extractCapacities, guessType, isDirectoryUrl, isLegalEntityName, isNonVenueName, isSuspiciousUrl, realAddress, makeId,
 } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import type { Kashrut, Region, Space, Venue } from '../src/shared/types';
@@ -76,6 +76,7 @@ function toVenue(item: B144Item, facets: Set<Facet>, cities: City[], fallbackReg
   if (!rawName) return null;
   const text = [item.Description, item.shortDescription].filter(Boolean).join(' ');
   if (isLegalEntityName(rawName) && !text) return null; // duplicate legal-entity listing
+  if (isNonVenueName(rawName)) return null; // a lawyer or a company, not a venue
   const name = cleanName(rawName);
   // Caterers / production companies listed in the venue category, with no venue of their own.
   if (/קייטרינג|הפקות|קולינ/.test(name) && !/אולם|גן|מתחם/.test(name) && !extractCapacities(text).length) return null;
@@ -115,7 +116,7 @@ function toVenue(item: B144Item, facets: Set<Facet>, cities: City[], fallbackReg
     id: makeId(name, city),
     name,
     type,
-    address: (item.Service_Location ?? item.FAddress ?? '').trim() || undefined,
+    address: realAddress(item.Service_Location) ?? realAddress(item.FAddress),
     city,
     region,
     lat: Math.round(lat * 1e6) / 1e6,

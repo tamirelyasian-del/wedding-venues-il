@@ -83,3 +83,232 @@
 - Enriched: 2 (+43 from b144 cards). New: 0.
 - Venues to check: סער חי is stored at "נהריה", but its own site places the hall at Hof Betzet. A person should check the address and coordinates. סיטי הול ירושלים is still on an expired domain; the venue may have closed.
 - Code to fix: `site-facts` read 50 pages for the mekomot-eruim link, although the default is 4 pages. Without `--pages`, `args[args.indexOf('--pages') + 1]` is the URL itself, so `maxPages` becomes NaN and there is no page limit. Every run tonight was affected (up to 12 pages per site), which is over the ~60-fetch budget. Add mekomot-eruim.co.il and mitchatnim.co.il to the directory-domain list.
+## 2026-12-07 — verification pass 2, batch 1 (Google search + own sites)
+- Method change: the web-search tool in the cloud session rarely finds Israeli venue sites, so searches were run on Google through the user's browser; official sites were then read with `site-facts` (or the browser when the sandbox could not reach them). Same acceptance rules as NIGHTLY_SCAN.md.
+- Retried the 28 unreachable sites: 13 domains no longer exist (DNS NXDOMAIN: oryana, aristo-events, westevents, moon-stone, riya, lordim, vinosocca, harmoniabaga, classevents, garden-hall, tevel10, gafna.net, duce). hamirpeset.com is an unpublished Lovable page, bezzelahahar.com a disconnected Wix domain, the Beit Shemesh business.site page is 404, alenby and maale5 still give no response. These venues may have closed or moved to new domains; they are queued for a Google search in the next batch.
+- Verified from own site (high): מייפל פתח תקווה (new domain maple.evv.co.il; 50–600, mehadrin), פראיסו (up to 350), אמדאוס רמלה (3 halls 120/130/60; rabbanut Ramla), בראשית ראשל"צ (site bereshita-events.co.il at the same address; halls 600 + 250, garden chuppah; mehadrin), השדרה 15 מודיעין (s15.co.il; 100–300), מילא נס ציונה (mila-events.co.il; up to 130, mainly bar/bat mitzvah), אליבא אופקים (aliba.co.il; up to 1,500).
+- Medium (two sources agree): Fiesta ראשל"צ rooftop up to ~120, covered in winter; המרפסת אור יהודה Instagram + phone; נוף עלית address שדרות יחזקאל 2, מודיעין עילית; קמפוס ראדין has guest rooms (lodging).
+- No official site found: בת קול בת ים, עמרן אשדוד, בית הדבש נס ציונה. Skipped: זילברמן רחל (עו"ד) is a lawyer's office, not a venue (should be removed); קסנדו פתח תקווה is probably a duplicate of קסאנאדו.
+- Venues to check: אולמי קליפסו רמלה — several directories and Waze give קהילת דטרויט 1 while המעפילים is stored. מילא's site says it works with kosher caterers, while mehadrin is stored from the index. נוף עלית is filed under מטה בנימין but its address is in Modiin Illit.
+
+## 2026-12-07 — verification pass 2, batch 2 (venues whose sites were gone)
+- Googled the venues behind the dead or unreachable sites from batch 1.
+- New official sites found and read (high): מונסטון → moon-events.co.il (now "מון אירועים", up to 300); RIYA → riya-events.co.il (up to 300); הרמוניה בגן → harmoniabagan.co.il (the stored domain had a typo; halls קלאס 900 and קלאב 450, weddings from 250); תבל באר שבע → tevel-event.co.il (rabbanut per the Beer Sheva religious council list; no capacity on the site); גפנא → gafna.org.il (2 halls of 270 and 170, 60 rooms, mehadrin Rav Landau); חוות אלנבי → alenby-events.co.il (Netzer Sereni, up to 350, Gezer rabbanut); סקויה → sakoya-events.co.il (badatz Yoreh Deah).
+- Medium (two sources agree, or the venue's own social account): אוריאנה (phone, Instagram), אריסטו (Instagram), ווסט (up to 150, Instagram), קלאס גן יבנה (phone), המרפסת בת ים (phone), הקיו (garden up to 700 at Kibbutz Glil Yam, Instagram, Facebook), בצלע ההר (Instagram).
+- Closed: וינו סוקה הרצליה — its own Facebook page says it is closing, and its domain no longer exists.
+- Dead website links removed (domain gone or disconnected, no replacement found): oryana, aristo-events, westevents, lordim, vinosocca, classevents, garden-hall, duce, bezzelahahar, hamirpeset.com.
+- Venues to check: בית הלורדים תל מונד and דוצ'ה וילה show no current site or recent activity (maybe closed; בית מלצ'ט now operates in Tel Mond). אריסטו: Instagram says halls of 700 and 220, a portal says 800 and 220, so no sizes were recorded. Possible duplicate: אדל אירועים and מונסטון/מון are both at פלוטיצקי 18, ראשון לציון. Not searched yet: אולם אילת שרה בית שמש.
+
+## 2026-12-07 — verification pass 2, batch 3 (search queue, south)
+- Search queue (15, marked): the first 4 had just been done in batch 2. Of the other 11 (mostly OpenStreetMap entries in the south):
+  - פאלאסיו אופקים → palacio.co.il (high): three set-ups of 300, 600 and 1,200 guests; address הבנאים 23.
+  - לורד גארדן אשקלון (medium): garden and hall up to 700 (three directories agree).
+  - No official site: סיוויו אשקלון (Google suggests C View at Leonardo hotel, גולני 11, not confirmed as the same place), קונקורד אשדוד (conc.co.il is a different hall in Bnei Brak), אולמי פרידמאן אשדוד (directories say "אחוזת פרידמן", יהלום 4), האחוזה על הים אשדוד (only old pages). Not searched: the unnamed "אולם אירועים" in Shafir, גני בראשית תל שבע, לופט 114, צל מדבר.
+- Venues to check: דום אקספו (Dome X, Dead Sea) is a show and festival dome, probably not a wedding venue. The duplicate "המרפסת" (hmrpst-avlm-ayrvaym-vmsadh-bt-ym) and "המרפסת בת ים" are the same place.
+- Possible new venues for discovery (not in the data yet): טירה על הים אשדוד (tira-events.co.il, 50–380), אהובת הספן (sapanlove.co.il), קלואה אירועים אשדוד, אחוזת טל אשדוד (יהלום 4, up to 700).
+
+## 2026-12-07 — verification pass 2, batch 4 (search queue, south)
+- Search queue (12, marked). Medium: פפה נתיבות (rabbanut Netivot, on the religious council's list), רפאלי אשקלון (address ההסתדרות 40 and phone), שבא אשקלון (phone, Instagram). No official site found: טיבולי גרדן אשדוד. Not searched this time: שמיים כחולים, שוהם אירועים קרית גת, טרופי גן, זרריב אורן, אחוזת דניאל.
+- Possible duplicates: "אליבה - גן ואולם אירועים" and "אליבה מתחם אירועים וכנסים" (both Ofakim) are probably the same venue as אליבא; "סיביו אולם אירועים" (גולני 12) and "אולם אירועים סיוויו" (Ashkelon) are probably both C View.
+
+## 2026-12-07 — verification pass 2, batch 5 (duplicates)
+- New `data/removed.json` + merge rule: a removed duplicate's scan results go to the venue it duplicates, and a removed non-venue is dropped, so discovery does not add them back. 8 records removed (369 → 361):
+  - Duplicates merged into the kept venue: אולמי אליסון ארועים ושמחות → אליסון, אולם אירועים; מ.ס.ר שילת → כוכב סגול; קסנדו → קסנאדו; המרפסת → המרפסת בת ים; אליבה ×2 → אליבא; סיוויו → סיביו (C View).
+  - Not a venue: זילברמן רחל (עו"ד).
+- Checked and kept as separate venues: אדל אירועים and מון (ex-Moonstone) are two halls in the same building at פלוטיצקי 18; תרין is at אליעזר מזל 6 (address fixed), so אולמי הרודיון (16) stays until checked; גני סאם and אקסייט share an address but no source ties them.
+- Verified from own site while checking (high): אליסון רמלה (alison-events.co.il, mehadrin, היצירה 21), אדל אירועים (70–130 guests, 195 ₪ per guest from 80 guests), תרין (up to 1,000), אקסייט (excitehalls.co.il, החרושת 4).
+- Still for a person to decide (not removed): דום אקספו (show dome), מופת יהוד (culture hall), רוטשילד 57 (meeting rooms).
+
+## 2026-12-07 — verification pass 2, batch 6 (leftover unreachable sites)
+- Directory links stored as "website" removed (אחוזת דוד בגלבוע, סער חי נהריה, אלגריה, הגן האורבני); mekomot-eruim, linot, mitchatnim and mefik added to the directory-domain list so those venues go to the search queue.
+- Medium: אולמי לשם אשקלון (phone, Instagram), Pasha Palace (Instagram), הינומה באר שבע (address מקס נורדאו 1, phone, Facebook; hinooma.com is an unfinished template, not used), אחוזת דוד בגלבוע (phone, Instagram fixed: the stored link was an Instagram login page).
+- Venues to check: "אלגריה אירועים" is placed in Tel Aviv, but Alegria (alegriaevent.co.il, halls of 900 and 600) is on road 40 near Kiryat Ekron/Rehovot, matching its 08 phone. Its city and map position need fixing by hand. אחוזת דוד's own domain adavid.co.il did not respond.
+
+## 2026-12-07 — verification pass 2, batch 7 (search queue, south)
+- Search queue (15, marked). From own site (high): אפריון קריית גת (apiryon-events.co.il, בד"ץ הרב מחפוד, accessible), אגמים באר שבע (agamim-events.co.il, halls of 1,000 and 500 and a garden of 400; address הקישון 32, not 22), הטירה הכחולה אשדוד = בלו קאסל (bluecastle.co.il, halls of 800, 400 and 300 plus a henna hall of 280; the site gives נורדאו 20, b144 gave שד' משה דיין 20), ארמון זהרה (zahara.co.il, up to 400, rabbanut Be'er Sheva; the stored "mehadrin" was wrong), אודיסאה (odisea.idoido.co.il, up to 1,100, next to the Leonardo hotel).
+- Medium: קלרה קריית גת (phone, Instagram), אדורה דימונה (phone, Instagram), ליאם שדרות (up to 350, Facebook).
+- No official site: אולמי מרסל וניו (marcelle-venue.co.il does not exist), אולמי דניאל דימונה (directories only, המלאכה 3), איבנט אשדוד (b144 only).
+- Possible new venue for discovery: גני דניאל דימונה (ganeydaniel.com, התעשייה 1), a different business from אולמי דניאל. Not venues to search by name: בסונוב תמרה, דהן שלמה. Already done in batch 6: לשם, הינומה.
+
+## 2026-12-07 — verification pass 2, batch 8 (search queue, Shfela and Be'er Sheva)
+- Search queue (15, marked). From own site (high): עדיה יבנה (adia.co.il, עדיה פאלאס 850 and עדיה בוטיק 520, next to a train station), אגדתא (agadata.com, צומת ראם, main hall 400–800 plus אולם דקלים from 200), חוות דרך ארץ (deretz.co.il, weddings March to December), גלוריה (gloria-events.co.il, 80–200), אמרלד בית שמש (emeraldgarden.co.il, 350–950, mehadrin Beit Yosef), אולמי פפה מישל (papa.idoido.co.il).
+- Medium: גארדן הול באר שבע (phone, Instagram; garden-hall.co.il no longer exists), TOP דוראן רחובות (up to 600), סברס קרית עקרון (up to 200, phone; its email domain has no site), אהבתיה קרית מלאכי (phone, Instagram).
+- Duplicate removed: "אולמי כינור דוד - חזן" → אולמי כינור דוד (Beit Shemesh has one Kinor David hall, at האומן 2). 361 → 360.
+- No site, nothing added: אולם אילת שרה (a community hall in the Esh Kodesh synagogue building), א. תבל השקעות גדרה (looks like a company name, not a venue).
+- Venues to check: אולמי פפה מישל's own site gives מאיר שניידרוביץ' 6 in קריית יהודית, while b144 and directories still say ההסתדרות 85; the site's address was used. גני כנען (kibbutz Na'an) may have closed: its domain no longer answers and its Instagram bio says the place closed. Google also suggests "טופ דוראן נסגר", so TOP דוראן may have closed too. Alegria's own site gives המלך חסן 12, קריית עקרון, which supports moving it out of Tel Aviv (batch 6).
+
+## 2026-12-07 — verification pass 2, batch 9 (search queue, Shfela)
+- Search queue (15, marked). From own site (high): חצר המלכה (qce.co.il, three halls and a garden for 400–1,200, צומת כנות), שונס (shons-events.co.il, hall of 300 and a gallery room of 50–120; address המלך חסן 6), גושן אירועים (rimonim-rehovot.co.il, up to 150, mehadrin Rehovot), הפרדס רחובות (hapardesevents.co.il, up to 1,000 across two spaces), נסיה (nesyaevent.co.il, two halls for 250–1,000), בארכה גדרה (barakerestaurant.co.il).
+- Medium: מעגלים יבנה (up to 700), פנינת תמר בית שמש (phone; address set to שדרות יגאל אלון 17, which five directories agree on).
+- Duplicates removed (360 → 358): the second חצר המלכה listing, and בי אנד איי גני אירועים (a company name at exactly the same spot as הפרדס).
+- No site, nothing added: יגל אור יבנה (company listing only), אולמי בית שלמה (sources disagree on capacity, 65 or 200), אולמי פאהרנד (two Google listings at רשב"י 1–3 and 7). בצלע ההר was already done in batch 2.
+- Venues to check: שאטו קרית עקרון has no site or Google listing, and Google suggests "שאטו אירועים נסגר", so it may have closed. בארכה is a restaurant with a small events room (directories say up to 85), so it may not belong on a wedding-venue map. The religious council lists הפרדס at דרך גד פיינשטיין 101, the same address directories give TOP דוראן, so דוראן may be HaPardes's old name. Note that b144's "תעשיה מזרח 9926, בית שמש" is a placeholder used for several venues, not a real address.
+
+## 2026-12-07 — verification pass 2, batch 10 (search queue, Shfela and Sharon)
+- Search queue (15, marked). From own site (high): רוז רחובות (rose-events.co.il, up to 220), וסיליו יבנה (vasilio.co.il, up to 350), עדן גן האירועים (gan-eden.co.il, 150–650, near Kfar Saba), אגדת דשא (agadat-deshe.co.il, hall of about 800 and courtyard of about 700, mehadrin Beit Yosef), אודאון (odeon.co.il, 250–600), WIN עמק חפר (winevents.co.il), פאפוס רחובות (paposs.co.il, a restaurant with events up to 70), The Twins יבנה (the-twins.co.il).
+- Not searched: איגנס בר, מסעדת מסובין and צמח גריל בר (bars and restaurants), אולמי לוק (its link is skipped by rule), class קלאס (done in batch 2).
+- Venues to check: אל-עמאר ענבתא is in Anabta in the West Bank, so it is probably out of scope for the map. יער הפקאן חדרה was closed by court order in 2013 (ynet); גן הפקאן (pekangarden.co.il) and יארה (yaragarden.com) may be what operates there now. The Twins is mainly a bat-mitzvah club and פאפוס is a restaurant, so they may not belong on a wedding-venue map.
+
+## 2026-12-07 — verification pass 2, batch 11 (search queue, Sharon)
+- Search queue (15, marked). From own site (high): אחוזת השרון הוד השרון (up to 300), בדולינה רעננה (150–450), חוות רונית (ronitfarm.com, hall of 1,200 m² plus an amphitheatre), גאיה חדרה (up to 800; address האומן 12), קדיתא עמק חפר (from 250, accessible), וואלי כפר סבא, עלמה אבן יהודה, ויה קסליו חדרה (up to 700, rabbanut; address הזגג 19).
+- Removed (358 → 356): "אולמי בני ברית" (same hall as אחוזת השרון, 100 m apart on the same street) and "עיריית הוד השרון" (the municipality, not a venue).
+- No site, nothing added: מצודת ברקאי (directories only), אולמי כינור דוד נתניה (directories only).
+- Venues to check: חגיגה בכפר (Kfar Hess) announced on its own Facebook page that it closed. בית הלורדים תל מונד has no site of its own; בית מלצ'ט (beitmelchett.co.il, דרך הלורד 100) may be what operates there now. אמדו הרצליה: amado.co.il does not resolve, and a wedding directory says it is not taking 2027 events because of a large renovation. אולמי כינור דוד נתניה has been in court with the city for years, so it is unclear whether it is open. בדולינה's stored address is just its name and needs a real street address.
+
+## 2026-12-07 — verification pass 2, batch 12 (search queue, Sharon)
+- Search queue (15, marked). From own site (high): ביער חדרה (bayaar.co.il, accessible with a ramp to the lawn), לואי רעננה (louie-raanana.co.il, up to 120, kosher meat kitchen), מעדנא רעננה (maadana.co.il, 20–120, rabbanut Ra'anana).
+- Medium: פיטאיה כפר סבא (up to 1,000), קיטרו בגן הרצליה (phone, email, Instagram), מרלו חדרה (up to 200, phone, rabbanut; the stored 700 from one index was replaced by hand because two directories agree on 200), שיבולים נתניה (phone, Instagram; shibolymevents.co.il does not exist), משכית 3 הרצליה (phone, Instagram; maskit3.co.il answers but shows an empty page), אואזיס חדרה (phone, Instagram).
+- Not searched: מיני גן נתניה, סמי בכיכר חדרה and Restaurant Shalom חדרה (restaurants).
+- Venues to check: מעדנא is a culinary-workshop space on an 11th floor, and לואי רעננה is mainly a bar/bat-mitzvah club, so they may not belong on a wedding-venue map. אואזיס is a restaurant. מיגו רעננה now seems to be mainly מיגו מרקט, a ready-food and catering shop (migo-r.co.il, התעשייה 15); the events hall appears only in old directories. סטאר ארועים הרצליה looks like a DJ and catering service at חירם 4, not a venue. שוהם נתניה has no Google listing; it may be an old name of the hall at פנקס 14. ביער's stored address (ארבע האגודות 152) matches its site's map pin, but Google gives דרך הרכבת. שיבולים: Instagram and a directory give הצורן 4א, the stored address says הצורן 2.
+
+## 2026-12-07 — verification pass 2, batch 13 (search queue, Bnei Brak and Tel Aviv)
+- Search queue (15, marked). From own site (high): היכלי מלכות בני ברק (donolo.co.il, שלמה המלך 18, Rav Landau), כתר הרימון (keter-harimon.co.il, reception garden of about 3,500 m², Rav Landau), קונקורד בני ברק (conc.co.il, address כנרת 2, hall and garden on one level, Beit Yosef mehadrin), איסט תל אביב (east-tlv.co.il, מיטב 13, up to about 500), בית השמחות תל אביב (beithasmachot.com, 600 m² hall and a courtyard for 350).
+- Medium: גני הדקל בני ברק (phone), רויאל בני ברק (about 400 seats, first floor with elevator, parking).
+- Closed: קונטיננטל בני ברק closed on 1 January 2020 (בחדרי חרדים and ביזנעס, December 2019).
+- Fixed by hand: גרנד הול's address is הרב כהנמן 111 (five sources agree; the stored שלמה המלך 31 was wrong). בית השמחות's address is דרך מנחם בגין 21 (Google, באים and a directory agree). שמחת עולם's name was stored twice in a row.
+- No site, nothing added: הוד והדר (listed as "אולמי יד עזרה הוד והדר", שלמה המלך 31), אולמי מודיעין רמת גן (directories give דרך בן גוריון 20, at the corner of הפודים), שערי שמחה and שמחת עולם (one complex with two halls, but sources disagree on the address and capacity).
+- Venues to check: היכל הפאר תל אביב shows up only as a company registered in 1973 at יצחק שדה 34, with no current business listing, so it may no longer operate. קולטורה תל אביב: easy suspects it closed for good and cultura.co.il does not answer. A news item says the city ordered two old Bnei Brak halls closed; which ones was not checked.
+
+## 2026-12-07 — verification pass 2, batch 14 (search queue, Tel Aviv and Bnei Brak)
+- Search queue (15, marked). From own site (high): גלריה מאירהוף, now called גלריה דובנוב (dubnovgallery.co.il, דובנוב 8, main space up to 250 seated and a patio up to 200, covered and heated in winter).
+- Medium: אחוזת וגשל בני ברק (up to about 500, Badatz Edah HaCharedit, phone; address set to הרב מלצר 13, which many sources agree on), אולמי השמחות בני ברק (phone), אולמי קינג דיויד בני ברק (phone; address set to ז'בוטינסקי 9, which three directories agree on), ברכת משה בני ברק (phone).
+- Removed (356 → 355): "קאדילק - אולמות תצוגה", a car showroom, not a venue.
+- Not searched: אלישיוב אירועים, אולם שטרן and אולמי נאות ירושלים (Bnei Brak), עזריה אילן (looks like a person's name).
+- Venues to check: a February 2025 news item (אמס) says police warned that היכלי מלכות (verified in batch 13) faces closure over security faults; it still has a live site. נובה אירועים (Tel Aviv port), גן הלוטוס פתח תקווה and אולמי קינג דיויד appear only in old directories or company records, with no current Google listing, so they may have closed. בית הרופא is a b144 listing at the doctors' association building (הפטמן 1). הבית הירוק at רוקח 97 may be the old name of רוקח (רוקח 101, already on the map) or of קמילו - הבית הירוק at ג'ורג' וייז 24, a different venue that is not on the map yet. "אולמי ויזניץ" could be any of several halls in Kiryat Vizhnitz.
+
+## 2026-12-07 — verification pass 2, batch 15 (search queue, Tel Aviv, Bnei Brak, Ramat Gan)
+- Search queue (15, marked). From own site (high): אלגריה (alegriaevent.co.il; it is in קרית עקרון at המלך חסן השני 12, not Tel Aviv, so city, region and map point were moved by hand; the point is copied from שונס on the same street and is approximate; halls TEMPIO up to 900 and LUNA up to 600), הדודאים בני ברק (hadudaim.co.il, Badatz Edah HaCharedit and Beit Yosef, free parking), הגן האורבני תל אביב (haoman17tlv.co.il, address דרך שלמה 38; the site is aimed at company events up to 1,500).
+- Medium: TRIO תל אביב (up to 120, phone, Instagram).
+- Duplicates removed (355 → 353): "מרכז וול" and "ווהאל כנסים ואירועים" are both the Wohl Center at Bar-Ilan, already on the map as מרכז כנסים וואהל סנטר.
+- No site, nothing added: דוצ'ה וילה (directories only, and they disagree on capacity and phone; no current Google listing, so it may have closed).
+- Not searched: דן דיזיין סנטר (an office and shopping building with a hall), קהילת היכל מרן - אולמי בית רחל, אולמי עטרת, אוהלי אברהם, היכלי הרשב"י (Bnei Brak community halls), אולם ניקנור (Mateh Binyamin), אולמי אהבת תורה (Jerusalem). שנדליר was already medium.
+
+## 2026-12-07 — verification pass 2, batch 16 (search queue, Jerusalem)
+- Search queue (15, marked). From own site (high): ארמונות אור (armonotor.co.il, two halls up to 400, Badatz Edah HaCharedit, courtyard for the chuppah, parking, accessible; address בית הדפוס 30), ג'רוזלם פלאם (jerusalemflam.com, phone; address אהליאב 8).
+- Medium: אולמי גוטניק (catering on site, Badatz Edah HaCharedit).
+- Duplicate removed (353 → 352): "אולמי ארמונות וואלף". Yad Ezra veShulamit bought ארמונות וולף and reopened it as ארמונות אור in the same building.
+- Addresses from the Jerusalem municipality's list of licensed halls (jerusalem.muni.il, "אולמות שמחה מורשים"): היכל דוד at אהליאב 14 and the Beit Vagan guest house at הפסגה 6. The list has only about 26 entries, so a hall missing from it is not a sign that it closed.
+- Not searched: אליהו הנביא, אורה (Mateh Yehuda), בעלז, בערגער, בנות ירושלים, בית יעקב הישן, בית ישראל, דרכי דוד, היהלום שבכתר (mostly community halls in Haredi neighbourhoods).
+
+## 2026-12-07 — verification pass 2, batch 17 (search queue, Jerusalem area)
+- Search queue (15, marked). From own site (high): פביליון מהדרין (pavilion-mehadrin.co.il, האומן 14, three halls of 650, 500 and 400, Badatz Edah HaCharedit, free parking), בנייני האומה (iccjer.co.il), הבוסתן אבו גוש (bustanbacfar.co.il, about 10 dunams of garden), יער עין חמד (ein-hemed.co.il, grove for 250–600 and terrace for 150–300, mehadrin, free parking).
+- Medium: הדריה ירושלים (up to about 1,100; address set to האומן 2, which Google, directories and its Facebook page agree on). Its site hadarya.evv.co.il shows a bot check, so it was not read.
+- Duplicate removed (352 → 351): "אי סי סי ירושלים" in Mevaseret Zion. ICC Jerusalem is the English name of בנייני האומה, and no separate venue by that name was found.
+- Not searched: היזדים, מונדיאל, סדיגורא, שירת הים, ספיר, סוכת דוד, תמיר, סאטמר (Jerusalem community halls), and "גן אירועים" in Gush Etzion (no name to search).
+- Venues to check: "The Pavilion Jerusalem" (pavilionjerusalem.com) may be a separate conference venue from פביליון מהדרין.
+
+## 2026-12-07 — verification pass 2, batch 18 (search queue, Jerusalem area and the north)
+- Search queue (15, marked). From own site (high): קאלה חיפה (kala.co.il, יוליוס סימון 3, PRIME up to 1,000 and MITOS up to 600, plus a garden), אולמי אליזה, now called ROCCA (rocca-events.co.il, two halls with separate entrances, up to 1,000).
+- Duplicates removed (351 → 349): a second "ארמונות אור" listing at מרכז ספיר 5, and "גני אליזה" (b144), the same venue as אולמי אליזה/ROCCA.
+- Venues to check: אסמביה בנימינה is a historic farm courtyard with small events, and easy suspects it closed for good. קאלה in Rishon LeZion (OpenStreetMap only) is probably unrelated to קאלה Haifa.
+- Not searched: טרקלין אירועים ברמה אחרת, מומנט and י.מ. אירועים (Ma'ale Adumim), ASTRA (Mevaseret), לה-בל, טנטור, אנטריקוט, שמחת יעקב, רב טובך (Jerusalem), על הים (Hof HaCarmel, no address), אדם וחוה (Haifa, no address).
+
+## 2026-12-07 — verification pass 2, batch 19 (search queue, Binyamina, Caesarea, Yagur, Haifa)
+- Search queue (15, marked). From own site (high): בורג' בנימינה (burge-binyamina.com, lawn terraces for 600 seated around a historic khan, accessible), כרמלה יגור (carmelayagur.co.il, house and yard for up to about 500), גן החורשה יגור (hahorsha.co.il, a separate venue in Kibbutz Yagur), טרה קיסריה (terra-c.co.il, from 300 guests; it is in קיסריה at החרש 1, not Binyamina, so the city was fixed by hand), יקבי בנימינה (binyaminawines.co.il, four halls for 50–250, rabbanut Binyamina, accessible).
+- Removed (349 → 348): "גדר וגן חיפה", a stage and event-equipment supplier, not a venue.
+- Venues to check: חצר הבאר זכרון יעקב's own Facebook page links to agadat-deshe.co.il, so it may belong to the owners of אגדת דשא (a separate place, about 13 km away).
+- Not searched: LUNA אור עקיבא, White פרדס חנה, אחוזת הכרמל, אולמי אלמוג and אודיטוריום רפופורט (Haifa), and הגן בעתיקות קיסריה, כוכב הים and שונית (Hof HaCarmel, no address).
+
+## 2026-12-07 — verification pass 2, batch 20 (search queue, Haifa and the north)
+- Search queue (15, marked). From own site (high): אידיליה ראש פינה (eidilya.com, in the בית המכס compound, rabbanut Rosh Pina, accessible, parking).
+- Venues to check: אולמי אלמוג is at דוד אלעזר 10, Haifa, the same address as ימה - בית אירועים על הים (in the Leonardo hotel complex, up to about 550); אלמוג may be an old name, or ימה may be a missing venue. הרקיע (שד' ההסתדרות 247) appears only in directories with no current Google listing. טנג'יר (הדשנים 13) appears only on b144, and a Facebook page by that name is a henna-event producer, not a hall.
+- Not searched: לבן קרית אתא, מרום, נוביה, פליקס (Haifa and the Krayot), Druze and Arab village halls in Daliyat al-Karmel, Isfiya and Eilabun (no street addresses), כחול וירוק (Jezreel Valley, no address).
+
+## 2026-12-07 — verification pass 2, batch 21 (last of the search queue, the north)
+- Search queue (12, marked; the queue is now empty). אחוזת דוד בגלבוע: its Instagram name points to adavid.co.il, but that domain does not exist (NXDOMAIN), so it stays medium.
+- Not searched: גני הסולטן, הנופש הפעיל, הצריף, פארק אוסטרליה, שפיק, טופז עכו, Pasha Palace, מאגיה טבריה, אולם מרום (קריסטל לשעבר) עכו, סער חי נהריה, and "גן אירועים" in Upper Galilee (no name to search).
+- Venues to check: the new same-address check flags אולמי דונולו at שלמה המלך 31. donolo.co.il is the site of היכלי מלכות (שלמה המלך 18), and a phone list gives דונולו the same phone (03-5792552), so דונולו and היכלי מלכות may be one business.
+
+## 2026-12-08
+- b144 rotation (טירת כרמל, עתלית, זכרון יעקב, בנימינה, נהריה, עכו): 22 venues found → 8 new, 14 updated. Total now 377 venues, 76 spaces.
+- b144 business cards: 40 read → 5 contact details. The two venues whose directory links were removed yesterday (mekomot-eruim, linot) did not get them back.
+- Site queue (4 offered, marked): 2 skipped as directories (halls.co.il, the "venue" פורטל halls in Nahariya, which is probably the portal itself; rest.co.il for מסעדת אינדיאנה). Enriched 2: בורג' בנימינה (lawn terraces 600 seated; external vendors allowed; parking, accessible), טופז על הים עכו (3 halls of 100–1,000; upper hall 1,000; several kashrut options).
+- Search queue (10, marked): "זילברמן רחל (עו"ד)" was skipped because it is a lawyer's office, not a venue. For the other 9, no official site was found and nothing was written.
+- Enriched: 2. New: 8.
+- Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
+- Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
+
+## Merge of the 2026-12-08 nightly scan into the verification branch
+- Removed "פורטל halls - אולמות אירועים" (נהריה): its only link is the halls.co.il directory, so it is the portal, not a venue.
+- Added halls.co.il and rest.co.il to the directory-domain list.
+- The lawyer's office and the קסנדו duplicate flagged by the nightly scan were already in removed.json on this branch.
+## 2026-12-09
+- b144 rotation (כרמיאל, צפת, טבריה, עפולה, נצרת, יקנעם): 20 venues found → 13 new, 7 updated. Total now 390 venues, 82 spaces.
+- b144 business cards: 25 read → 8 contact details.
+- Site queue (2 offered, marked): tetvav.co.il was unreachable. Enriched 1: אלבי מגדל העמק. Its own site gives capacity up to 250, replacing the 300 from b144, and says external vendors are allowed.
+- Search queue (10, marked): the generic "אולם אירועים" in מועצה אזורית שפיר was skipped. For the other 9, no official site was found and nothing was written.
+- Enriched: 1. New: 13.
+- Venues to check: דום אקספו (מועצה אזורית תמר) is an inflatable concert and conference dome in Ein Bokek for about 5,000 people, probably not a wedding venue. גני בראשית is listed in תל שבע, but the one article found places it at the foot of Tel Be'er Sheva near Omer, so check its city. Still open from earlier nights: 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing in Ramat Gan.
+
+## 2026-12-10
+- b144 rotation (קריית שמונה, רמת ישי, גליל עליון, עמק יזרעאל, אילת, ראשון לציון): 57 venues found → 14 new, 43 updated. Total now 404 venues, 84 spaces.
+- b144 business cards: 14 read → 4 contact details.
+- Site queue (4 offered, marked): 3 unreachable (ruoclub.co.il, biankini.co.il, sipur-ahava.co.il). Enriched 1: בקתה ביער, בית אורן (garden up to 600; rabbanut Hof HaCarmel).
+- Search queue (10, marked): שקמו יזמות וניהול בע"מ was skipped (a company, not a venue). No official site found for the rest, and nothing was written.
+- Enriched: 1. New: 14.
+- Venues to check: שקמו יזמות וניהול בע"מ (מודיעין עילית) is not a venue (from b144 discovery). Possible duplicates in Ofakim: "אליבה - גן ואולם אירועים" (ירמיהו 34), "אליבה מתחם אירועים וכנסים" (מרכז מסחרי חדש 27) and "אליבא" (המסגר). Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing, Dome Expo, פורטל halls.
+- Code to fix: b144 discovery keeps adding non-venues whose names end in בע"מ / עו"ד; filter them out.
+
+## Merge of the 2026-12-10 nightly scan into the verification branch
+- That scan wrote b144's placeholder "נותן שירות באזור …" over the real street address of 15 existing venues. Those changes were not taken; the new venues that only had the placeholder now have no address. discover-b144 now ignores that placeholder.
+- Removed "שקמו יזמות וניהול בע''מ" (a company, not a venue). discover-b144 now skips lawyers/accountants (עו"ד, רו"ח) and company names (בע"מ, including בע''מ) that have no venue word in them.
+
+## 2026-12-11
+- b144 rotation (פתח תקווה, חולון, בת ים, ראש העין, שוהם, מודיעין): the rotation has wrapped back to the center. 32 venues found → 1 new (אולמי אמור, פתח תקווה), 31 updated. Total now 405 venues, 84 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty. Every venue with a website is waiting out its 14-day retry window.
+- Search queue (10, marked): 3 skipped because the names are people, not venues (בסונוב תמרה, דהן שלמה, עמרן; all Ashdod). No official site was found for the other 7, and nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: בסונוב תמרה, דהן שלמה and עמרן (Ashdod) look like private people's or businesses' names rather than venues. Still open: the 8 shared-address warnings, Xanadu ×2, Alison ×2, Aliva ×3, the lawyer's listing, the company names (שכמו, מ.ס.ר שילת), Dome Expo, פורטל halls.
+- Code to fix: with the site queue empty and the b144 rotation repeating cities, nightly yield is now close to zero. Suggest extending the b144 city list (more northern and southern towns), or running enrichment only every few days until retry windows open again.
+
+## 2026-12-12
+- b144 rotation (לוד, רמלה, יהוד, אור יהודה, גני תקווה, קריית אונו): 26 venues found → 0 new, 26 updated. Total stays at 405 venues, 84 spaces.
+- b144 business cards: none due (all read within the last 30 days).
+- Site queue: empty (all on retry wait).
+- Search queue (10, marked): no official site found for any; nothing written.
+- Enriched: 0. New: 0.
+- Venues to check: "סיביו" (גולני 12) and "סיוויו" (יפה נוף), both Ashkelon, are probably the same venue. b144 lists רפאלי מרכז אירועים at צהל 5, which is the stored address of "שבא מתחם לאירועי בוטיק", so they may be related. Everything listed on earlier nights is still open.
+- Code to fix: for the second night in a row the scan produced nothing. The b144 city list has been exhausted and the site queue is on retry wait. Until the city list is extended or the retry windows open (around 2026-12-17 for the first site batch), the nightly run mostly repeats work.
+
+## 2026-12-13
+- b144 rotation (נס ציונה, באר יעקב, באר שבע, אשדוד, אשקלון, קריית גת): 42 venues found → 6 new, 36 updated. Total now 411 venues, 85 spaces.
+- OpenStreetMap (Sunday): failed twice ("all Overpass mirrors failed"); skipped for tonight.
+- b144 business cards: 6 read → 1 contact detail.
+- Site queue (2 offered, marked): enriched 2: טירה על הים אשדוד (garden and hall, 50–380; contact details), מרכז אור מנחם אשדוד (Instagram; a community center with an events hall).
+- Search queue (10, marked): 3 skipped: LTD PHARMACEUTICAL STEBA (a company), זרריב אורן (a person's name, same address as אולמי דניאל), אולמי אגמים (searched on 12-10 with no result). No official site was found for the other 7, and nothing was written.
+- Enriched: 2. New: 6.
+- Venues to check: "LTD PHARMACEUTICAL STEBA" (נס ציונה) is a pharmaceutical company, not a venue, and should be removed. Possible duplicates: "אולמי אגמים" (נהריים) and "אולמי אגמים גן אירועים" (קישון 22), Beersheba; "טירה - אירועים על הים" (מפקורה 2) and "הטירה הכחולה" (משה דיין 20), Ashdod. Everything listed on earlier nights is still open.
+- Merged into the verification branch: removed "LTD PHARMACEUTICAL STEBA" (a pharmaceutical company, not a venue).
+
+## 2026-12-14
+- b144 rotation (שדרות, נתיבות, אופקים, דימונה, ערד, ירוחם): 16 venues found → 1 new (גני דניאל, דימונה), 15 updated. Total now 412 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue (1 offered, marked): skipped because daniel.indexm.co.il is a directory mini-site (indexm), not the venue's own site.
+- Search queue (10, marked): "א .תבל השקעות" (Gedera) was skipped because it is an investment company. For the other 9, only directory listings came up and no official site, so nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: א .תבל השקעות (גדרה) is not a venue. Possible duplicate: "גני דניאל" and "אולמי דניאל", both in Dimona. Everything listed on earlier nights is still open.
+- Code to fix: add indexm.co.il to the directory-domain list (with halls.co.il and rest.co.il from 12-08).
+- Merged into the verification branch: removed "א .תבל השקעות" (an investment company, not a venue) and added indexm.co.il to the directory-domain list.
+
+## 2026-12-15
+- b144 rotation (מצפה רמון, עומר, להבים, שער הנגב, חוף אשקלון, רחובות): 19 venues found → 1 new (אולמי ויקס - היכל תרבות, רחובות), 18 updated. Total now 413 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty (retry windows still closed).
+- Search queue (10, marked): 8 searched (two pairs were duplicates, see below). Only directory listings came up and no official site, so nothing was written.
+- Enriched: 0. New: 1.
+- Venues to check: near-certain duplicates: "אולמי כינור דוד - חזן" (תעשיה מזרח 9926) and "אולמי כינור דוד" (האומן), Beit Shemesh; "חצר המלכה, גן ארועים" (אזור תעשיה כנות) and "חצר המלכה, גן ארועים , המלכה" (גדרה). Everything listed on earlier nights is still open.
+- Merged into the verification branch: both duplicate pairs above are already resolved there (one כינור דוד record in Beit Shemesh, one חצר המלכה record).
+
+## 2026-12-16
+- b144 rotation (יבנה, גדרה, מזכרת בתיה, קריית עקרון, בית שמש, גן יבנה): 30 venues found → 1 new (טרוסא אירועים, גדרה), 29 updated. Total now 414 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue (1 offered, marked): enriched ארמונות אור, ירושלים. Badatz Edah HaChareidit; 2 halls up to 400; outdoor courtyard for the chuppah; parking, accessible.
+- Search queue (10, marked): 9 searched ("בי אנד איי" and "הפרדס" share an address and were searched together). Only directory listings came up and no official site, so nothing was written.
+- Enriched: 1. New: 1.
+- Venues to check: possible duplicate: "בי אנד איי גני אירועים" and "הפרדס בית לאירועים", both at פיינשטיין 9082, Rehovot. Everything listed on earlier nights is still open.
+- Merged into the verification branch: ארמונות אור is a duplicate there of אולמי ארמונות אור (removed.json), so tonight's facts went to the kept record (kashrut certificate, outdoor chuppah). אולמי פארהנד got the house number (רשב"י 7). b144 now gives שד' יגאל אלון 17 for אולמי כינור דוד too, the same address as פנינת תמר, so its address was left as it was.
+
+## Merge of main (nightly scans 2026-12-08 to 2026-12-16 and PR #2) into the own-site pass branch
+- 3-way merge per venue id: this branch's own-site facts kept, main's newer last_verified, contacts, sources and new venues taken, ids in removed.json dropped, scan-state keys unioned (newest attempt date wins).
+- Kept this branch's wording where both changed: סקויה מעלה החמישה description and kashrut certificate; סער חי keeps inbalpool.co.il as its website.

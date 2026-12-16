@@ -48,12 +48,24 @@ export function guessType(name: string, text = ''): VenueType {
 
 /** Legal-entity listings ("... בע"מ", "(1999)") that duplicate a real venue card. */
 export function isLegalEntityName(name: string): boolean {
-  return /בע["״]?מ|\(\d{4}\)|חברה\s|שותפות/.test(name);
+  return /בע(?:["״]|'')?מ|\(\d{4}\)|חברה\s|שותפות/.test(name);
+}
+
+/** Names of professionals or companies that are not venues (lawyers, "יזמות וניהול" companies). */
+export function isNonVenueName(name: string): boolean {
+  if (/(?<![א-ת])(?:עו|רו)["״']{1,2}[דח](?![א-ת])|עורכי? דין/.test(name)) return true;
+  return isLegalEntityName(name) && !/אולם|אולמי|גן|גני|מתחם|אירוע|ארוע|חאן|חוות|וילה|בית/.test(name);
+}
+
+/** b144 shows "נותן שירות באזור X" instead of a street address for service-area listings. */
+export function realAddress(a?: string): string | undefined {
+  const t = a?.trim();
+  return t && !/^נותן שירות/.test(t) ? t : undefined;
 }
 
 export function cleanName(name: string): string {
   return name
-    .replace(/\s*בע["״]?מ\s*/g, ' ')
+    .replace(/\s*בע(?:["״]|'')?מ\s*/g, ' ')
     .replace(/\s*-\s*$/, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -118,7 +130,7 @@ export function isSuspiciousUrl(u: string): boolean {
 }
 
 /** Directory / social / index pages: useful as sources, but never a venue's own website. */
-const DIRECTORY_HOST = /(^|\.)(facebook\.com|instagram\.com|linktr\.ee|b144\.co\.il|b144websites\.co\.il|d\.co\.il|easy\.co\.il|index\.co\.il|index\.org\.il|mit4mit\.co\.il|barbatmitzva\.co\.il|smahot\.co\.il|rol\.co\.il|zap\.co\.il|business\.site|wixsite\.com|tiuli\.com)$/i;
+const DIRECTORY_HOST = /(^|\.)(facebook\.com|instagram\.com|linktr\.ee|b144\.co\.il|b144websites\.co\.il|d\.co\.il|easy\.co\.il|index\.co\.il|index\.org\.il|mit4mit\.co\.il|barbatmitzva\.co\.il|smahot\.co\.il|rol\.co\.il|zap\.co\.il|business\.site|wixsite\.com|tiuli\.com|mekomot-eruim\.co\.il|linot\.co\.il|mitchatnim\.co\.il|mefik\.co\.il|halls\.co\.il|rest\.co\.il|indexm\.co\.il)$/i;
 
 export function isDirectoryUrl(u: string): boolean {
   try {
