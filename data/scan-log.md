@@ -143,3 +143,11 @@
 - Search queue (10, marked): 8 searched (two pairs were duplicates, see below). Only directory listings came up and no official site, so nothing was written.
 - Enriched: 0. New: 1.
 - Venues to check: near-certain duplicates: "אולמי כינור דוד - חזן" (תעשיה מזרח 9926) and "אולמי כינור דוד" (האומן), Beit Shemesh; "חצר המלכה, גן ארועים" (אזור תעשיה כנות) and "חצר המלכה, גן ארועים , המלכה" (גדרה). Everything listed on earlier nights is still open.
+
+## 2026-12-16
+- b144 rotation (יבנה, גדרה, מזכרת בתיה, קריית עקרון, בית שמש, גן יבנה): 30 venues found → 1 new (טרוסא אירועים, גדרה), 29 updated. Total now 414 venues, 86 spaces.
+- b144 business cards: 1 read → nothing new.
+- Site queue (1 offered, marked): enriched ארמונות אור, ירושלים. Badatz Edah HaChareidit; 2 halls up to 400; outdoor courtyard for the chuppah; parking, accessible.
+- Search queue (10, marked): 9 searched ("בי אנד איי" and "הפרדס" share an address and were searched together). Only directory listings came up and no official site, so nothing was written.
+- Enriched: 1. New: 1.
+- Venues to check: possible duplicate: "בי אנד איי גני אירועים" and "הפרדס בית לאירועים", both at פיינשטיין 9082, Rehovot. Everything listed on earlier nights is still open.

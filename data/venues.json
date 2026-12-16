@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:19:00.518Z",
+  "updated": "2026-12-16T00:20:16.330Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1627,7 +1627,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "myypl-gn-ayrvaym-ptch-tkvvh",
       "name": "מייפל גן אירועים",
@@ -2025,7 +2025,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -2257,7 +2257,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "fiesta-mtchm-ayrvaym-rashvn-ltzyvn",
       "name": "Fiesta- מתחם אירועים",
@@ -4126,7 +4126,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "armvnvt-avr-yrvshlym",
       "name": "ארמונות אור",
@@ -4136,32 +4136,42 @@
       "region": "jerusalem",
       "lat": 31.768319,
       "lng": 35.21371,
-      "kashrut": "mehadrin",
+      "kashrut": "badatz",
       "contact": {
-        "phone": "076-8885493"
+        "phone": "058-324-2162",
+        "website": "https://armonotor.co.il/"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "אולם בירושלים. לפי האינדקס: עד 400 אורחים.",
+      "description": "שני אולמות אירועים בירושלים לעד 400 מוזמנים, עם חצר חיצונית לחופה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1C07114072645B4B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://armonotor.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-16"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "האולם",
           "kind": "indoor",
           "capacity_max": 400,
-          "features": [],
+          "features": [
+            "outdoor_chuppah"
+          ],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "בד\"ץ העדה החרדית"
     },
     {
       "first_seen": "2026-12-01",
@@ -4708,7 +4718,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "rb-tvbk-avlm-ayrvaym-yrvshlym",
       "name": "רב טובך - אולם אירועים",
@@ -4747,7 +4757,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "shmcht-yakb-hmpvar-yrvshlym",
       "name": "שמחת יעקב המפואר",
@@ -7978,7 +7988,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "a-tbl-hshkavt-gdrh",
       "name": "א .תבל השקעות",
@@ -8029,7 +8039,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "avlm-aylt-shrh-ash-kvdsh-byt-shmsh-byt-shmsh",
       "name": "אולם אילת שרה אש קודש בית שמש",
@@ -8135,7 +8145,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "avlmy-amrld-byt-shmsh",
       "name": "אולמי אמרלד",
@@ -8161,7 +8171,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "avlmy-byt-shlmh-avlm-ayrvaym-vbyt-harchh-byt-shmsh",
       "name": "אולמי בית שלמה -אולם אירועים ובית הארחה",
@@ -8230,38 +8240,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
-      "status": "active",
-      "id": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh",
-      "name": "אולמי כינור דוד",
-      "type": "hall",
-      "address": "האומן",
-      "city": "בית שמש",
-      "region": "shfela",
-      "lat": 31.754171,
-      "lng": 34.994987,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבית שמש.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4B1C01124276/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.openstreetmap.org/node/1116288348",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "avlmy-kynvr-dvd-chzn-byt-shmsh",
       "name": "אולמי כינור דוד - חזן",
@@ -8279,6 +8258,37 @@
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340766C594C13021B/",
           "name": "b144",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-16",
+      "status": "active",
+      "id": "avlmy-kynvr-dvd-chzn-dvd-byt-shmsh",
+      "name": "אולמי כינור דוד - חזן דוד",
+      "type": "hall",
+      "address": "שד' יגאל אלון 17, בית שמש",
+      "city": "בית שמש",
+      "region": "shfela",
+      "lat": 31.755908,
+      "lng": 34.992161,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בבית שמש.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4B1C01124276/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1116288348",
+          "name": "OpenStreetMap",
           "accessed": "2026-12-01"
         }
       ],
@@ -8327,16 +8337,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "avlmy-parhnd-byt-shmsh",
-      "name": "אולמי פארהאנד",
+      "name": "אולמי פארהנד",
       "type": "hall",
-      "address": "רשבי",
+      "address": "רשב\"י 7, בית שמש",
       "city": "בית שמש",
       "region": "shfela",
-      "lat": 31.729152,
-      "lng": 34.992209,
+      "lat": 31.728384,
+      "lng": 34.991679,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -8717,12 +8727,12 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "hrmvnyh-bgn-avlm-ayrvaym-gdrh",
       "name": "הרמוניה בגן - אולם אירועים",
       "type": "garden",
-      "address": "נותן שירות באזור גדרה",
+      "address": "אזור תעשיה כנות 114, גדרה",
       "city": "גדרה",
       "region": "shfela",
       "lat": 31.817531,
@@ -8865,7 +8875,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "chtzr-hmlkh-gn-arvaym-gdrh",
       "name": "חצר המלכה, גן ארועים",
@@ -8893,7 +8903,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "chtzr-hmlkh-gn-arvaym-hmlkh-gdrh",
       "name": "חצר המלכה, גן ארועים , המלכה",
@@ -8968,8 +8978,34 @@
       ]
     },
     {
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "status": "active",
+      "id": "trvsa-ayrvaym-gdrh",
+      "name": "טרוסא אירועים",
+      "type": "hall",
+      "address": "הכחול 8, גדרה",
+      "city": "גדרה",
+      "region": "shfela",
+      "lat": 31.81212,
+      "lng": 34.77822,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בגדרה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134077625A4E160217/",
+          "name": "b144",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "ygl-avr-ayrvaym-ybnh",
       "name": "יגל אור אירועים",
@@ -9023,7 +9059,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "maglym-avlm-ayrvaym-ybnh",
       "name": "מעגלים - אולם אירועים",
@@ -9156,16 +9192,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "pnynt-tmr-avlm-ayrvaym-byt-shmsh",
       "name": "פנינת תמר - אולם אירועים",
       "type": "hall",
-      "address": "תעשיה מזרח 9926, בית שמש",
+      "address": "שד' יגאל אלון 17, בית שמש",
       "city": "בית שמש",
       "region": "shfela",
-      "lat": 31.747041,
-      "lng": 34.988099,
+      "lat": 31.755908,
+      "lng": 34.992161,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -9175,6 +9211,11 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340766C594C130C12/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340766C594C130C11/",
+          "name": "b144",
+          "accessed": "2026-12-16"
         }
       ],
       "confidence": "low",
@@ -9182,7 +9223,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "tzmch-gryl-br-byt-shmsh",
       "name": "צמח גריל בר",
@@ -9217,7 +9258,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "shatv-ayrvaym-kryt-akrvn",
       "name": "שאטו אירועים",
@@ -9245,7 +9286,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "shvns-ayrvaym-kryt-akrvn",
       "name": "שונס אירועים",
@@ -9271,7 +9312,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "class-klas-ayrvaym-am-styyl-gn-ybnh",
       "name": "class - קלאס אירועים עם סטייל",
@@ -9300,7 +9341,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "the-twins-ybnh",
       "name": "The Twins",
@@ -9338,7 +9379,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "vasilio-vsylyv-ayrvaym-ybnh",
       "name": "vasilio וסיליו אירועים",
@@ -10601,7 +10642,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -11906,7 +11947,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "status": "active",
       "id": "gpna-ayrvaym-mlvn-bvtyk-bny-brk",
       "name": "גפנא אירועים מלון בוטיק",
