@@ -74,6 +74,15 @@
 - Unreachable: 28 sites (listed in `data/scan-state.json` → `unreachable_sites`). 25 give no response through the proxy or block the scanner; Kalipso returns a 500 page; Ulamey Lesham's link redirects to a blocklist page; Pasha Palace is a Facebook page behind login.
 - b144 cards: 115 read → no new kashrut, contact or capacity (first pass already took them); 16 venues got the accessible tag.
 
+## 2026-12-07 — own-site pass (33 sites) and b144 cards
+- Sites checked with `site-facts`: 33 (every venue with a website and confidence below high; Makom BaYam, Donolo, Dimol Platinum and Riverside are already high, and Luk Rehovot has no website stored, so none of them were in the set). All 33 marked as tried in `attempts.site`.
+- Enriched from own site: סקויה מעלה החמישה (confidence high): badatz Yoreh De'ah (Rav Mahfud), phone and email, accessible (ground floor, 8 accessible parking spaces), parking. The site gives a 150-guest minimum but no maximum, so no hall was recorded. סער חי נופש ואירועים: the stored link linot.co.il 301-redirects to the group's own site inbalpool.co.il (so it is not a lodging portal, as noted earlier tonight). From that site: website, phone for events, Facebook, Instagram, lodging. No capacity is given. Confidence stays low.
+- Unreachable: 27 sites (no HTML response through the proxy), plus city-hall.online (redirects to an expired-domain marketplace) and maskit3.co.il (empty page). All 29 are in `data/scan-state.json` → `unreachable_sites`, dated 2026-12-07.
+- No new facts: בוגי קלאב (boogy.co.il is still a bat-mitzvah portal; status already uncertain). אחוזת דוד בגלבוע: its mekomot-eruim directory link now redirects to a generic listing page.
+- b144 cards (`--n 300`): 43 read (the rest were read within 30 days) → 0 kashrut, 1 contact (TRIO Facebook), 0 spaces; 4 venues got the accessible tag.
+- Enriched: 2 (+43 from b144 cards). New: 0.
+- Venues to check: סער חי is stored at "נהריה", but its own site places the hall at Hof Betzet. A person should check the address and coordinates. סיטי הול ירושלים is still on an expired domain; the venue may have closed.
+- Code to fix: `site-facts` read 50 pages for the mekomot-eruim link, although the default is 4 pages. Without `--pages`, `args[args.indexOf('--pages') + 1]` is the URL itself, so `maxPages` becomes NaN and there is no page limit. Every run tonight was affected (up to 12 pages per site), which is over the ~60-fetch budget. Add mekomot-eruim.co.il and mitchatnim.co.il to the directory-domain list.
 ## 2026-12-07 — verification pass 2, batch 1 (Google search + own sites)
 - Method change: the web-search tool in the cloud session rarely finds Israeli venue sites, so searches were run on Google through the user's browser; official sites were then read with `site-facts` (or the browser when the sandbox could not reach them). Same acceptance rules as NIGHTLY_SCAN.md.
 - Retried the 28 unreachable sites: 13 domains no longer exist (DNS NXDOMAIN: oryana, aristo-events, westevents, moon-stone, riya, lordim, vinosocca, harmoniabaga, classevents, garden-hall, tevel10, gafna.net, duce). hamirpeset.com is an unpublished Lovable page, bezzelahahar.com a disconnected Wix domain, the Beit Shemesh business.site page is 404, alenby and maale5 still give no response. These venues may have closed or moved to new domains; they are queued for a Google search in the next batch.
@@ -219,12 +228,10 @@
 - Venues to check: זילברמן רחל (עו"ד), רמת גן — not a venue, should probably be removed (b144 discovery picked it up). פורטל halls, נהריה — probably the halls.co.il directory, not a venue. Possible duplicate: "קסנדו" (התבור) and "קסנאדו - אירועים" (סמטת התבור 1), both in Petah Tikva. בראשית כנסים ואירועים: the only b144 listing found under that name is a hall in Jerusalem, so check its city. validate still shows the same 8 shared-address warnings (none merged; waiting for a decision).
 - Code to fix: add halls.co.il and rest.co.il to the directory-domain list. discover:b144 should skip listings whose names mark a professional rather than a venue (e.g. עו"ד).
 
-<<<<<<< HEAD
 ## Merge of the 2026-12-08 nightly scan into the verification branch
 - Removed "פורטל halls - אולמות אירועים" (נהריה): its only link is the halls.co.il directory, so it is the portal, not a venue.
 - Added halls.co.il and rest.co.il to the directory-domain list.
 - The lawyer's office and the קסנדו duplicate flagged by the nightly scan were already in removed.json on this branch.
-=======
 ## 2026-12-09
 - b144 rotation (כרמיאל, צפת, טבריה, עפולה, נצרת, יקנעם): 20 venues found → 13 new, 7 updated. Total now 390 venues, 82 spaces.
 - b144 business cards: 25 read → 8 contact details.
@@ -232,7 +239,6 @@
 - Search queue (10, marked): the generic "אולם אירועים" in מועצה אזורית שפיר was skipped. For the other 9, no official site was found and nothing was written.
 - Enriched: 1. New: 13.
 - Venues to check: דום אקספו (מועצה אזורית תמר) is an inflatable concert and conference dome in Ein Bokek for about 5,000 people, probably not a wedding venue. גני בראשית is listed in תל שבע, but the one article found places it at the foot of Tel Be'er Sheva near Omer, so check its city. Still open from earlier nights: 8 shared-address warnings, Xanadu ×2, Alison ×2, the lawyer's listing in Ramat Gan.
->>>>>>> origin/main
 
 ## 2026-12-10
 - b144 rotation (קריית שמונה, רמת ישי, גליל עליון, עמק יזרעאל, אילת, ראשון לציון): 57 venues found → 14 new, 43 updated. Total now 404 venues, 84 spaces.
@@ -302,3 +308,7 @@
 - Enriched: 1. New: 1.
 - Venues to check: possible duplicate: "בי אנד איי גני אירועים" and "הפרדס בית לאירועים", both at פיינשטיין 9082, Rehovot. Everything listed on earlier nights is still open.
 - Merged into the verification branch: ארמונות אור is a duplicate there of אולמי ארמונות אור (removed.json), so tonight's facts went to the kept record (kashrut certificate, outdoor chuppah). אולמי פארהנד got the house number (רשב"י 7). b144 now gives שד' יגאל אלון 17 for אולמי כינור דוד too, the same address as פנינת תמר, so its address was left as it was.
+
+## Merge of main (nightly scans 2026-12-08 to 2026-12-16 and PR #2) into the own-site pass branch
+- 3-way merge per venue id: this branch's own-site facts kept, main's newer last_verified, contacts, sources and new venues taken, ids in removed.json dropped, scan-state keys unioned (newest attempt date wins).
+- Kept this branch's wording where both changed: סקויה מעלה החמישה description and kashrut certificate; סער חי keeps inbalpool.co.il as its website.

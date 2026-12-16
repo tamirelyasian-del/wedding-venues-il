@@ -4640,9 +4640,10 @@
         "email": "itamarco77@gmail.com"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "parking"
       ],
-      "description": "גן ואולם אירועים במעלה החמישה על שטח של כ-12 דונם מול הרי ירושלים. כשר בבד\"ץ יורה דעה.",
+      "description": "מתחם אירועים בשטח של כ-12 דונם במעלה החמישה, עם נוף להרי ירושלים וחופה מול השקיעה. האוכל בהשגחת בד\"ץ יורה דעה, ואירועים מתקבלים החל מכ-150 איש.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/8397060847",
@@ -4656,13 +4657,38 @@
         },
         {
           "url": "https://www.sakoya-events.co.il/",
+          "name": "סקויה מעלה החמישה (אתר המקום)",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/kashrut",
+          "name": "סקויה — כשרות",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/about",
+          "name": "סקויה — אודות",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/accessibility",
+          "name": "סקויה — נגישות",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/contact",
+          "name": "סקויה — צור קשר",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.sakoya-events.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
         }
       ],
       "confidence": "high",
       "spaces": [],
-      "kashrut_cert": "בד\"ץ יורה דעה"
+      "kashrut_cert": "בד\"ץ יורה דעה (הרב מחפוד)"
     },
     {
       "first_seen": "2026-12-01",
@@ -5454,16 +5480,30 @@
       "lng": 35.112629,
       "kashrut": "rabbanut",
       "contact": {
-        "phone": "076-8620718"
+        "phone": "050-8308866",
+        "website": "https://www.inbalpool.co.il/",
+        "facebook": "https://www.facebook.com/saarhai18/",
+        "instagram": "https://www.instagram.com/hof_shel_yoss/"
       },
       "features": [
-        "accessible"
+        "accessible",
+        "lodging"
       ],
-      "description": "אולם בנהריה, עם אפשרות לאירוע תחת כיפת השמים.",
+      "description": "אולם אירועים קטן לאירועי בוטיק בחוף בצת, מול הים. במתחם אפשר גם להזמין לינה בקרוואן או בקמפינג.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/481404134470655D4C1401104674665F40/",
           "name": "b144",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.inbalpool.co.il/",
+          "name": "קבוצת סער חי (אתר המקום)",
+          "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.inbalpool.co.il/%d7%97%d7%95%d7%a3-%d7%91%d7%a6%d7%aa/%d7%90%d7%95%d7%9c%d7%9d-%d7%90%d7%99%d7%a8%d7%95%d7%a2%d7%99%d7%9d/",
+          "name": "סער חי — אולם אירועים חוף בצת",
           "accessed": "2026-12-07"
         },
         {
@@ -12673,9 +12713,9 @@
       "lng": 34.77205,
       "kashrut": "unknown",
       "contact": {
+        "facebook": "https://www.facebook.com/trioBoutiquevent/",
         "phone": "03-6202200",
-        "instagram": "https://www.instagram.com/trio_events/",
-        "facebook": "https://www.facebook.com/trioBoutiquevent/"
+        "instagram": "https://www.instagram.com/trio_events/"
       },
       "features": [],
       "description": "אולם בוטיק לאירועים קטנים בבניין פנורמה בתל אביב, עד 120 איש, בהפעלת מסעדת פינת השלושה.",
