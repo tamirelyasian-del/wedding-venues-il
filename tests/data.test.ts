@@ -42,6 +42,24 @@ describe('merge', () => {
     expect(r.updated).toEqual(['garden-a']);
     expect(r.added).toEqual(['new-one']);
   });
+
+  it('routes removed duplicates to the kept venue and drops non-venues', () => {
+    const db = { updated: 'x', venues: [venue({ id: 'kept', name: 'אולמי אליסון', city: 'רמלה', kashrut: 'unknown' })] };
+    const removed = [
+      { id: 'dup', name: 'אליסון אירועים', city: 'רמלה', duplicate_of: 'kept', reason: 'duplicate' },
+      { id: 'lawyer', name: 'משרד עו"ד', city: 'רמלה', reason: 'not a venue' },
+    ];
+    const r = mergeInto(db, [
+      { name: 'אליסון  אירועים', city: 'רמלה', kashrut: 'mehadrin', address: 'אחר 1' },
+      { name: 'משרד עו"ד', city: 'רמלה' },
+    ], removed);
+    expect(r.updated).toEqual(['kept']);
+    expect(r.added).toEqual([]);
+    expect(db.venues).toHaveLength(1);
+    expect(db.venues[0].name).toBe('אולמי אליסון');
+    expect(db.venues[0].kashrut).toBe('mehadrin');
+    expect(db.venues[0].address).not.toBe('אחר 1');
+  });
 });
 
 describe('validation', () => {
