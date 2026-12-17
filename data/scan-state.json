@@ -4,7 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 37,
+  "b144_cursor": 43,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-07",
@@ -87,7 +87,8 @@
       "mrkz-avr-mnchm-ashdvd": "2026-12-13",
       "tyrh-ayrvaym-al-hym-ashdvd": "2026-12-13",
       "gny-dnyal-dymvnh": "2026-12-14",
-      "armvnvt-avr-yrvshlym": "2026-12-16"
+      "armvnvt-avr-yrvshlym": "2026-12-16",
+      "mlvn-hmlk-kvrsh-mlvn-vavlm-ayrvaym-ntnyh": "2026-12-17"
     },
     "search": {
       "avlm-ayrvaym-lvd": "2026-12-03",
@@ -412,7 +413,17 @@
       "avlmy-ayzvtvs-ashdvd": "2026-12-13",
       "blh-vydh-arvaym-ashdvd": "2026-12-13",
       "avlmy-vyks-hykl-trbvt-rchvbvt": "2026-12-16",
-      "trvsa-ayrvaym-gdrh": "2026-12-16"
+      "trvsa-ayrvaym-gdrh": "2026-12-16",
+      "gny-dnyal-dymvnh": "2026-12-17",
+      "arvaym-btrvyh-bny-drvm": "2026-12-17",
+      "avrbn-ayrvaym-ntnyh": "2026-12-17",
+      "sy-lvpt-avlm-ayrvaym-ntnyh": "2026-12-17",
+      "merci-ayrvay-bvtyk-bshrvn-ntnyh": "2026-12-17",
+      "byt-hmvktr-zkrvn-yakb": "2026-12-17",
+      "chtzr-hbar-gn-ayrvaym-hbar-zkrvn-yakb": "2026-12-17",
+      "avlmy-almas-abdach-2018-b-akv": "2026-12-17",
+      "krltvn-mlvn-krltvn-nhryh-avlm-nhryh": "2026-12-17",
+      "avlm-alyasmyn-ntzrt": "2026-12-17"
     },
     "card": {
       "adl-ayrvaym-myvchdym-rashvn-ltzyvn": "2026-12-04",
@@ -663,7 +674,13 @@
       "mrkz-avr-mnchm-ashdvd": "2026-12-13",
       "gny-dnyal-dymvnh": "2026-12-14",
       "avlmy-vyks-hykl-trbvt-rchvbvt": "2026-12-15",
-      "trvsa-ayrvaym-gdrh": "2026-12-16"
+      "trvsa-ayrvaym-gdrh": "2026-12-16",
+      "avrbn-ayrvaym-ntnyh": "2026-12-17",
+      "mlvn-hmlk-kvrsh-mlvn-vavlm-ayrvaym-ntnyh": "2026-12-17",
+      "sy-lvpt-avlm-ayrvaym-ntnyh": "2026-12-17",
+      "merci-ayrvay-bvtyk-bshrvn-ntnyh": "2026-12-17",
+      "alyba-avpkym": "2026-12-17",
+      "gardn-hvl-gn-vavlm-ayrvaym-bar-shba": "2026-12-17"
     }
   },
   "unreachable_sites": {

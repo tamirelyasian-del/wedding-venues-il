@@ -23,5 +23,6 @@
   {"id": "pvrtl-halls-avlmvt-ayrvaym-nhryh", "name": "פורטל halls - אולמות אירועים", "city": "נהריה", "reason": "The halls.co.il venue directory, not a venue"},
   {"id": "shkmv-yzmvt-vnyhvl-ba-m-mvdyayn-aylyt", "name": "שקמו יזמות וניהול בע''מ", "city": "מודיעין עילית", "reason": "A development and management company, not a venue"},
   {"id": "ltd-pharmaceutical-steba-ns-tzyvnh", "name": "LTD PHARMACEUTICAL STEBA", "city": "נס ציונה", "reason": "A pharmaceutical company, not a venue"},
-  {"id": "a-tbl-hshkavt-gdrh", "name": "א .תבל השקעות", "city": "גדרה", "reason": "An investment company, not a venue"}
+  {"id": "a-tbl-hshkavt-gdrh", "name": "א .תבל השקעות", "city": "גדרה", "reason": "An investment company, not a venue"},
+  {"id": "arvaym-btrvyh-bny-drvm", "name": "ארועים בטרויה", "city": "בני דרום", "duplicate_of": "trvyh-mvatzh-azvryt-chbl-ybnh", "reason": "Troya operates at the Bnei Darom complex (Hevel Yavne); same garden as טרויה (troya-garden.co.il)"}
 ]

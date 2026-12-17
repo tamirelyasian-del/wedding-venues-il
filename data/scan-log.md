@@ -312,3 +312,12 @@
 ## Merge of main (nightly scans 2026-12-08 to 2026-12-16 and PR #2) into the own-site pass branch
 - 3-way merge per venue id: this branch's own-site facts kept, main's newer last_verified, contacts, sources and new venues taken, ids in removed.json dropped, scan-state keys unioned (newest attempt date wins).
 - Kept this branch's wording where both changed: סקויה מעלה החמישה description and kashrut certificate; סער חי keeps inbalpool.co.il as its website.
+
+## 2026-12-17
+- Pulled the merged cleanup (PRs #2 and #3: own-site verification, removed duplicates and non-venues listed in data/removed.json). The map now has 389 venues before tonight's scan.
+- b144 rotation (קריית מלאכי, נתניה, הרצליה, רעננה, כפר סבא, הוד השרון): 32 venues found → 4 new (מלון המלך כורש, אורבן אירועים, סי לופט, Merci — all Netanya), 27 updated.
+- b144 business cards: 6 read → 2 contact details.
+- Removed 1 duplicate, following the removed.json procedure: "ארועים בטרויה" (בני דרום) → duplicate_of טרויה (troya-garden.co.il). Troya operates at the Bnei Darom complex in Hevel Yavne.
+- Site queue (1 offered, marked): koreshotel.co.il was unreachable.
+- Search queue (10, marked): 9 searched (Troya removed). Only directories and hotel listings came up and no official site, so nothing was written.
+- Enriched: 0. New: 4. Total now 392 venues, 161 spaces.
