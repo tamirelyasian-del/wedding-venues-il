@@ -1,10 +1,10 @@
 {
-  "note": "Nightly-scan state. b144_cursor = next index into the (region, city) rotation in scripts/regions.ts; cursor is the same for Google Places (disabled). attempts = last try per venue for each enrichment step.",
+  "note": "Nightly-scan state. b144_cursor = next index into data/b144-cities.json (every b144 city page between Netanya and Beit Kama, north to south; rebuild with `npm run b144-cities`); cursor is for Google Places (disabled). attempts = last try per venue for each enrichment step.",
   "cursor": 0,
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 43,
+  "b144_cursor": 0,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-07",

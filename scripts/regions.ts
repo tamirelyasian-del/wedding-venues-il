@@ -1,5 +1,13 @@
 import type { Region } from '../src/shared/types';
 
+/**
+ * The couple's search area, set on 2026-12-17: from Netanya (inclusive) in the north to Beit Kama
+ * (inclusive) in the south. Discovery and enrichment only look inside this band; venues already on the
+ * map outside it stay, they are just no longer scanned.
+ */
+export const SCAN_BAND = { north: 32.36, south: 31.44 } as const;
+export const inScanBand = (lat: number): boolean => lat >= SCAN_BAND.south && lat <= SCAN_BAND.north;
+
 /** Search anchors per region. Coverage order follows the couple's priorities (center + south first). */
 export const REGION_CITIES: Record<Region, string[]> = {
   center: ['ראשון לציון', 'פתח תקווה', 'חולון', 'בת ים', 'ראש העין', 'שוהם', 'מודיעין', 'לוד', 'רמלה', 'יהוד', 'אור יהודה', 'גני תקווה', 'קריית אונו', 'נס ציונה', 'באר יעקב'],
@@ -29,3 +37,6 @@ export function nearestCity(cities: City[], lat: number, lng: number, maxKm = 25
   }
   return bestD <= maxKm ? best : null;
 }
+
+/** A b144 city listing page ("אולמות וגני אירועים ב<עיר>") inside the scan band — built by build-b144-cities. */
+export interface B144City { name: string; slug: string; region: Region; lat: number; lng: number }

@@ -10,7 +10,7 @@
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, ROOT, fetchText, readJson, sleep, today, writeJson } from './lib';
-import { COVERAGE_ORDER, REGION_CITIES, nearestCity, type City } from './regions';
+import { inScanBand, nearestCity, type B144City, type City } from './regions';
 import {
   cleanName, coreName, extractCapacities, guessType, isDirectoryUrl, isLegalEntityName, isNonVenueName, isSuspiciousUrl, realAddress, makeId,
 } from '../src/shared/extract';
@@ -166,7 +166,8 @@ async function main() {
   const cities = readJson<City[]>(join(DATA, 'cities.json'));
   const statePath = join(DATA, 'scan-state.json');
   const state = readJson<Record<string, unknown> & { b144_cursor?: number; cities_per_night: number }>(statePath);
-  const all = COVERAGE_ORDER.flatMap((region) => REGION_CITIES[region].map((city) => ({ region, city })));
+  // Every b144 city page inside the scan band (Netanya → Beit Kama), north to south; see build-b144-cities.
+  const all = readJson<B144City[]>(join(DATA, 'b144-cities.json')).map((c) => ({ region: c.region, city: c.name }));
 
   let targets: Array<{ region: Region; city: string }>;
   const regions = arg('regions');
@@ -187,6 +188,7 @@ async function main() {
     for (const [k, it] of res.items) {
       const v = toVenue(it, res.facets.get(k) ?? new Set(), cities, t.region, pageUrl(t.city));
       if (!v) continue;
+      if (!inScanBand(v.lat!)) continue; // facet pages also list promoted venues from other parts of the country
       // de-duplicate within the run (same distinctive name within ~500 m)
       const dup = [...out.values()].find(
         (o) => coreName(o.name!) === coreName(v.name!) && Math.abs(o.lat! - v.lat!) < 0.005 && Math.abs(o.lng! - v.lng!) < 0.005,

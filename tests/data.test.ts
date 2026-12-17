@@ -122,3 +122,21 @@ describe('merge never degrades verified data', () => {
     expect(m.kashrut).toBe('rabbanut');
   });
 });
+
+describe('scan band (Netanya → Beit Kama)', () => {
+  it('keeps only the couple\'s search area', async () => {
+    const { inScanBand } = await import('../scripts/regions');
+    expect(inScanBand(32.3286)).toBe(true); // Netanya
+    expect(inScanBand(31.4475)).toBe(true); // Beit Kama
+    expect(inScanBand(31.77)).toBe(true); // Jerusalem
+    expect(inScanBand(32.44)).toBe(false); // Hadera
+    expect(inScanBand(31.25)).toBe(false); // Be'er Sheva
+  });
+  it('enrichment batches skip venues outside the band', async () => {
+    const { selectBatch } = await import('../scripts/next-batch');
+    const inside = venue({ id: 'in', confidence: 'low', contact: { website: 'https://in.co.il' } });
+    const north = venue({ id: 'north', confidence: 'low', lat: 32.8, contact: { website: 'https://north.co.il' } });
+    const state = { cursor: 0, cities_per_night: 6, last_run: null, history: [] };
+    expect(selectBatch([inside, north], state, 'site', 10, '2026-12-17').map((v) => v.id)).toEqual(['in']);
+  });
+});

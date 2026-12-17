@@ -5,9 +5,9 @@ import { USER_AGENT, readJson, sleep, writeJson } from './lib';
 
 interface Item { name: string; address?: string; city: string; lat?: number; lng?: number }
 
-export async function geocode(query: string): Promise<{ lat: number; lng: number } | null> {
+export async function geocode(query: string, countrycodes = 'il'): Promise<{ lat: number; lng: number } | null> {
   const url = new URL('https://nominatim.openstreetmap.org/search');
-  url.search = new URLSearchParams({ q: query, format: 'jsonv2', countrycodes: 'il', limit: '1', 'accept-language': 'he' }).toString();
+  url.search = new URLSearchParams({ q: query, format: 'jsonv2', countrycodes, limit: '1', 'accept-language': 'he' }).toString();
   const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
   if (!res.ok) throw new Error(`Nominatim ${res.status}`);
   const hits = (await res.json()) as Array<{ lat: string; lon: string }>;

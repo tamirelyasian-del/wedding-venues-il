@@ -5,7 +5,7 @@
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, ROOT, USER_AGENT, loadDb, readJson, sleep, today, writeJson } from './lib';
-import { nearestCity, type City } from './regions';
+import { SCAN_BAND, inScanBand, nearestCity, type City } from './regions';
 import { cleanName, coreName, distanceKm, guessType, isSuspiciousUrl, makeId } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import type { Space, Venue } from '../src/shared/types';
@@ -15,7 +15,7 @@ const MIRRORS = [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.kumi.systems/api/interpreter',
 ];
-const BBOX = '29.45,34.2,33.35,35.7';
+const BBOX = `${SCAN_BAND.south},34.2,${SCAN_BAND.north},35.7`; // the couple's search area only
 const QUERIES = [
   `[out:json][timeout:180];(nwr[amenity=events_venue](${BBOX});nwr[amenity=wedding_hall](${BBOX});nwr[building=wedding_hall](${BBOX}););out center tags;`,
   `[out:json][timeout:180];nwr[name~"אולם אירועים|אולמי |גן אירועים|גני אירועים|מתחם אירועים|ארועים"](${BBOX});out center tags;`,
@@ -86,6 +86,7 @@ async function main() {
     const lat = el.lat ?? el.center?.lat;
     const lng = el.lon ?? el.center?.lon;
     if (!rawName || lat == null || lng == null) { skipped++; continue; }
+    if (!inScanBand(lat)) { skipped++; continue; }
     if (NOT_VENUES.has(t.amenity) || NOT_VENUES.has(t.building) || t.highway || /הרצאה|תפילה|^דרך /.test(rawName)) { skipped++; continue; }
 
     const near = nearestCity(cities, lat, lng, 40);

@@ -6,7 +6,7 @@
 // Priority: the couple's regions first (center, south, shfela...), then the most missing facts,
 // then the oldest verification. Venues tried recently (site: 14 days, search: 30 days) are skipped.
 import { loadDb, today } from './lib';
-import { COVERAGE_ORDER } from './regions';
+import { COVERAGE_ORDER, inScanBand } from './regions';
 import { loadState, markAttempts, saveState, triedRecently, type ScanState } from './state';
 import { isDirectoryUrl } from '../src/shared/extract';
 import type { Venue } from '../src/shared/types';
@@ -33,7 +33,7 @@ export function selectBatch(venues: Venue[], state: ScanState, mode: Mode, n: nu
     return (region < 0 ? 99 : region) * 10 - missingFacts(v).length;
   };
   return venues
-    .filter((v) => v.status !== 'closed' && !fresh(v))
+    .filter((v) => v.status !== 'closed' && !fresh(v) && inScanBand(v.lat))
     .filter((v) => (mode === 'site' ? hasOwnSite(v) : !hasOwnSite(v)))
     .filter((v) => !triedRecently(state, mode, v.id, RETRY_DAYS[mode], now))
     .sort((a, b) => rank(a) - rank(b) || a.last_verified.localeCompare(b.last_verified) || a.id.localeCompare(b.id))

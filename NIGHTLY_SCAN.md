@@ -11,9 +11,16 @@ npm ci
 npm test && npm run validate      # must pass before you change anything
 ```
 
+## Search area
+Only the band from **Netanya (inclusive) to Beit Kama (inclusive)** is scanned — `SCAN_BAND` in
+`scripts/regions.ts`. b144 discovery rotates through `data/b144-cities.json` (every b144 city page in the
+band, north to south; rebuild with `npm run b144-cities`), OpenStreetMap is queried for the band only, and
+`next-batch` only offers venues inside it. Venues already on the map outside the band stay; do not delete
+them, just do not scan them.
+
 ## 1. Discover new venues (cheap, scripted)
 ```bash
-npm run discover:b144             # next 6 cities in rotation (cursor in data/scan-state.json)
+npm run discover:b144             # next 6 cities of data/b144-cities.json (cursor in data/scan-state.json)
 npm run merge -- work/b144-$(date +%F).json
 npm run enrich:b144 -- --n 40     # tags, links and capacity numbers from b144 business cards
 npm run merge -- work/b144-cards-$(date +%F).json

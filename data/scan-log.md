@@ -321,3 +321,7 @@
 - Site queue (1 offered, marked): koreshotel.co.il was unreachable.
 - Search queue (10, marked): 9 searched (Troya removed). Only directories and hotel listings came up and no official site, so nothing was written.
 - Enriched: 0. New: 4. Total now 392 venues, 161 spaces.
+
+## 2026-12-17 — search area and city list
+- Search area set by the owner: Netanya (inclusive) to Beit Kama (inclusive). Discovery, OpenStreetMap and enrichment batches now stay inside this band; venues already outside it remain on the map but are no longer scanned.
+- b144 rotation now uses data/b144-cities.json: 129 b144 city pages in the band (was 79 anchor cities across the whole country), built from b144's area pages with `npm run b144-cities`. Rotation restarts at the top (north) of the list.
