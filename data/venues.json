@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:19:35.087Z",
+  "updated": "2026-12-18T00:19:40.628Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -4743,7 +4743,7 @@
     },
     {
       "first_seen": "2026-12-10",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-18",
       "status": "active",
       "id": "kpr-nvpsh-byankyny-klyh",
       "name": "כפר נופש ביאנקיני",
@@ -4754,7 +4754,8 @@
       "lng": 35.466131,
       "kashrut": "mehadrin",
       "contact": {
-        "website": "https://www.biankini.co.il/"
+        "website": "https://www.biankini.co.il/",
+        "phone": "076-8017068"
       },
       "features": [
         "accessible"
@@ -4779,7 +4780,8 @@
           ],
           "pricing": []
         }
-      ]
+      ],
+      "address": "קליה 1, קליה"
     },
     {
       "first_seen": "2026-12-06",
@@ -6863,6 +6865,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "status": "active",
+      "id": "avlm-arvaym-trvyh-ntnyh",
+      "name": "אולם ארועים טרויה",
+      "type": "hall",
+      "address": "הקדר 30, נתניה",
+      "city": "נתניה",
+      "region": "sharon",
+      "lat": 32.32224,
+      "lng": 34.880014,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בנתניה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134074635B4F170615/",
+          "name": "b144",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-07",
       "status": "active",
@@ -6965,7 +6993,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-18",
       "status": "active",
       "id": "avlmy-kynvr-dvd-ntnyh",
       "name": "אולמי כינור דוד",
@@ -7447,6 +7475,32 @@
           "pricing": []
         }
       ]
+    },
+    {
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "status": "active",
+      "id": "gny-hmshvlsh-avlm-ayrvaym-kantry-klab-ayrvaym-klnsvvh",
+      "name": "גני המשולש - אולם אירועים, קאנטרי קלאב , אירועים",
+      "type": "garden",
+      "address": "קלנסווה",
+      "city": "קלנסווה",
+      "region": "sharon",
+      "lat": 32.285409,
+      "lng": 34.981074,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בקלנסווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C031B4576665B491405/",
+          "name": "b144",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     },
     {
       "first_seen": "2026-12-04",
@@ -8176,7 +8230,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-18",
       "status": "active",
       "id": "ntlyh-rstvbr-avlm-ayrvaym-ntnyh",
       "name": "נטליה רסטובר - אולם אירועים",
@@ -8230,7 +8284,7 @@
     },
     {
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-18",
       "status": "active",
       "id": "sy-lvpt-avlm-ayrvaym-ntnyh",
       "name": "סי לופט - אולם אירועים",
@@ -8549,6 +8603,32 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413407963554B140516/",
           "name": "b144",
           "accessed": "2026-12-04"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "status": "active",
+      "id": "shvn-hshkrt-ayrvaym-klnsvvh",
+      "name": "שון השכרת אירועים",
+      "type": "hall",
+      "address": "קלנסווה 720, קלנסווה",
+      "city": "קלנסווה",
+      "region": "sharon",
+      "lat": 32.285791,
+      "lng": 34.981487,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בקלנסווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134176675849150010/",
+          "name": "b144",
+          "accessed": "2026-12-18"
         }
       ],
       "confidence": "low",

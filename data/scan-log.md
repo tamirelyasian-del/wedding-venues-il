@@ -325,3 +325,12 @@
 ## 2026-12-17 — search area and city list
 - Search area set by the owner: Netanya (inclusive) to Beit Kama (inclusive). Discovery, OpenStreetMap and enrichment batches now stay inside this band; venues already outside it remain on the map but are no longer scanned.
 - b144 rotation now uses data/b144-cities.json: 129 b144 city pages in the band (was 79 anchor cities across the whole country), built from b144's area pages with `npm run b144-cities`. Rotation restarts at the top (north) of the list.
+
+## 2026-12-18
+- First night with the Netanya–Beit Kama search area. b144 rotation (data/b144-cities.json, cursor 0→6): בת חפר, נתניה, בקעת הירדן, כפר יונה, פרדסיה, קלנסווה. 14 venues found → 3 new (אולם ארועים טרויה נתניה, גני המשולש קלנסווה, שון השכרת אירועים קלנסווה), 11 updated. Total now 395 venues, 161 spaces.
+- b144 business cards: 3 read → nothing new.
+- Site queue: empty (no in-band venue with a website is due for a retry).
+- Search queue (3, the only in-band venues due): no official site found; nothing written.
+- Enriched: 0. New: 3.
+- Venues to check: "שון השכרת אירועים" (Qalansawe) looks like an event-equipment rental company, not a venue (one directory listing). "אולם ארועים טרויה" (הקדר 30, Netanya) is a separate b144 listing; the Troya brand found online is in Bnei Darom, so it may be a different hall under the same name.
+- Code to fix: SCAN_BAND limits latitude only, so data/b144-cities.json includes towns far east of the coastal/central strip, e.g. בקעת הירדן (Jordan Valley, 3rd in the list). If the area is meant to be Netanya–Beit Kama on the coast and in the center, the band and the city list also need an eastern limit (longitude).
