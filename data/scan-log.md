@@ -334,3 +334,9 @@
 - Enriched: 0. New: 3.
 - Venues to check: "שון השכרת אירועים" (Qalansawe) looks like an event-equipment rental company, not a venue (one directory listing). "אולם ארועים טרויה" (הקדר 30, Netanya) is a separate b144 listing; the Troya brand found online is in Bnei Darom, so it may be a different hall under the same name.
 - Code to fix: SCAN_BAND limits latitude only, so data/b144-cities.json includes towns far east of the coastal/central strip, e.g. בקעת הירדן (Jordan Valley, 3rd in the list). If the area is meant to be Netanya–Beit Kama on the coast and in the center, the band and the city list also need an eastern limit (longitude).
+
+## 2026-12-19
+- b144 rotation (קדימה צורן, אבן יהודה, טייבה, תל מונד, טירה, כוכב יאיר צור יגאל): 6 venues found → 0 new, 6 updated (mostly b144's promoted listings, which appear on every city page). Total stays 395 venues, 161 spaces.
+- b144 business cards: none due.
+- Site and search queues: both empty for the Netanya–Beit Kama band (all in-band venues are on retry wait).
+- Enriched: 0. New: 0.
