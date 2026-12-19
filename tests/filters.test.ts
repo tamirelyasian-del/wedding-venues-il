@@ -10,8 +10,16 @@ describe('filters', () => {
     expect(venueMatches(v, f({ guests: 500 }))).toBe(false);
   });
   it('requires capacity and space features on the same space', () => {
-    expect(venueMatches(v, f({ guests: 100, spaceFeatures: ['outdoor_chuppah'] }))).toBe(false); // garden min 150
-    expect(venueMatches(v, f({ guests: 100, spaceFeatures: ['indoor_chuppah'] }))).toBe(true);
+    // The hall (max 200) is below the 300-guest minimum; only the garden (150–450) counts.
+    expect(venueMatches(v, f({ guests: 400, spaceFeatures: ['outdoor_chuppah'] }))).toBe(true);
+    expect(venueMatches(v, f({ guests: 400, spaceFeatures: ['indoor_chuppah'] }))).toBe(false);
+  });
+  it('never shows halls for fewer than 300 guests', () => {
+    const small = venue({ spaces: [{ ...venue().spaces[1] }] }); // max 200
+    expect(venueMatches(small, f({}))).toBe(false);
+    expect(venueMatches(small, f({ guests: 100 }))).toBe(false);
+    expect(venueMatches(v, f({ guests: 100 }))).toBe(true); // treated as 300, fits the garden
+    expect(filtersFromQuery('guests=120').guests).toBe(300);
   });
   it('filters by kashrut level', () => {
     expect(venueMatches(v, f({ kashrutMin: 'mehadrin' }))).toBe(true);
@@ -23,7 +31,7 @@ describe('filters', () => {
     expect(venueMatches(v, f({ guests: 300, maxPerGuest: 300 }))).toBe(false); // 317 per guest
   });
   it('keeps unpriced venues unless onlyPriced', () => {
-    const np = venue({ spaces: [{ ...venue().spaces[1] }] });
+    const np = venue({ spaces: [{ ...venue().spaces[1], capacity_max: 400 }] });
     expect(venueMatches(np, f({ budget: 1000 }))).toBe(true);
     expect(venueMatches(np, f({ budget: 1000, onlyPriced: true }))).toBe(false);
   });
