@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:19:16.693Z",
+  "updated": "2026-12-20T00:21:07.552Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1299,7 +1299,8 @@
       "kashrut": "rabbanut",
       "contact": {
         "facebook": "https://he-il.facebook.com/hamirpesetbatyam/",
-        "phone": "03-5521675"
+        "phone": "03-5521675",
+        "website": "http://hamirpeset.com/"
       },
       "features": [],
       "description": "אולם בבת ים.",
@@ -2181,7 +2182,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "ksnadv-ayrvaym-ptch-tkvvh",
       "name": "קסנאדו - אירועים",
@@ -2208,7 +2209,16 @@
         }
       ],
       "confidence": "low",
-      "spaces": []
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 1200,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -3693,6 +3703,11 @@
           "url": "https://www.jerusalem.muni.il/he/business/licenses/license-or-temporary/",
           "name": "עיריית ירושלים - אולמות שמחה מורשים",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/162763910",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-20"
         }
       ],
       "confidence": "high",
@@ -4082,16 +4097,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "avlmy-satmr-yrvshlym",
       "name": "אולמי סאטמר",
       "type": "hall",
-      "address": "גבעת משה",
+      "address": "חבקוק",
       "city": "ירושלים",
       "region": "jerusalem",
-      "lat": 31.798112,
-      "lng": 35.214186,
+      "lat": 31.788643,
+      "lng": 35.22021,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -4835,6 +4850,32 @@
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4916011541786D5D49/",
           "name": "b144",
           "accessed": "2026-12-06"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "status": "active",
+      "id": "nvf-tzyvn-mvatzh-azvryt-mth-bnymyn",
+      "name": "נוף ציון",
+      "type": "hall",
+      "address": "מנחת אהרן",
+      "city": "מועצה אזורית מטה בנימין",
+      "region": "jerusalem",
+      "lat": 31.877966,
+      "lng": 35.237355,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם במועצה אזורית מטה בנימין.",
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/node/14457313842",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-20"
         }
       ],
       "confidence": "low",
@@ -7128,7 +7169,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "amdv-ayrvaym-hrtzlyh",
       "name": "אמדו אירועים",
@@ -7354,7 +7395,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "glvbvs-ayrvaym-kpr-sba",
       "name": "גלובוס אירועים",
@@ -7475,6 +7516,31 @@
           "pricing": []
         }
       ]
+    },
+    {
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "status": "active",
+      "id": "gn-hpkan-mvatzh-azvryt-drvm-hshrvn",
+      "name": "גן הפקאן",
+      "type": "garden",
+      "city": "מועצה אזורית דרום השרון",
+      "region": "sharon",
+      "lat": 32.221166,
+      "lng": 34.937647,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים במועצה אזורית דרום השרון.",
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/way/1593341709",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     },
     {
       "first_seen": "2026-12-18",
@@ -7923,10 +7989,10 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "mygv-ayrvaym-avlm-ayrvaym-vkyytryng-rannh",
-      "name": "מיגו אירועים - אולם וקייטרינג",
+      "name": "מיגו אירועים - אולם אירועים וקייטרינג",
       "type": "hall",
       "address": "התעשייה 15, רעננה",
       "city": "רעננה",
@@ -8258,7 +8324,7 @@
     },
     {
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "star-arvaym-hrtzlyh",
       "name": "סטאר ארועים",
@@ -12104,7 +12170,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "sybyv-avlm-ayrvaym-ashklvn",
       "name": "סיביו אולם אירועים",
@@ -12896,16 +12962,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "avlmy-vyznytz-bny-brk",
-      "name": "אולמי ויזניץ",
+      "name": "אולמי ויזניץ - צציפרי קלאס",
       "type": "hall",
-      "address": "טל חיים",
+      "address": "דמשק אליעזר",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.072568,
-      "lng": 34.836593,
+      "lat": 32.073823,
+      "lng": 34.837368,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -13215,10 +13281,10 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "status": "active",
       "id": "avlmy-shmcht-avlmavlmy-shmcht-avlm-bny-brk",
-      "name": "אולמי שמחת עולם",
+      "name": "אולמי שמחת עולםאולמי שמחת עולם",
       "type": "hall",
       "address": "רוזנהיים",
       "city": "בני ברק",

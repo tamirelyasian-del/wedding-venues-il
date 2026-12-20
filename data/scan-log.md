@@ -340,3 +340,10 @@
 - b144 business cards: none due.
 - Site and search queues: both empty for the Netanya–Beit Kama band (all in-band venues are on retry wait).
 - Enriched: 0. New: 0.
+
+## 2026-12-20
+- b144 rotation (קדומים, רעננה, כפר סבא, אלפי מנשה, קרני שומרון, הרצליה): 14 venues found → 0 new, 14 updated.
+- OpenStreetMap (Sunday, band only): the first try failed ("all Overpass mirrors failed"). The retry succeeded: 165 elements → 2 new (גן הפקאן, דרום השרון; נוף ציון, מטה בנימין), 10 updated.
+- b144 business cards: none due. Site and search queues: empty for the band (retry wait).
+- Enriched: 0. New: 2. Total now 397 venues, 162 spaces.
+- Code to fix (repeat from 12-18): the latitude-only SCAN_BAND keeps pulling in places east of the coastal/central strip: קדומים, אלפי מנשה and קרני שומרון in tonight's b144 rotation, and נוף ציון (lng 35.24, near Jerusalem) from OpenStreetMap. An eastern longitude limit would keep the scan inside Netanya–Beit Kama as intended.
