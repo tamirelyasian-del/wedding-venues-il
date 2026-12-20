@@ -25,8 +25,8 @@ npm run merge -- work/b144-$(date +%F).json
 npm run enrich:b144 -- --n 40     # tags, links and capacity numbers from b144 business cards
 npm run merge -- work/b144-cards-$(date +%F).json
 ```
-Dapei Zahav (d.co.il) — about 490 listed businesses, read 30 new business pages a night (queue in
-`data/dapei-queue.json`, refreshed every 30 days):
+Dapei Zahav (d.co.il) — all 491 listed businesses were read on 2026-12-20; the listing pages are re-read
+every 30 days and only new businesses are then read (queue in `data/dapei-queue.json`):
 ```bash
 npm run discover:dapei
 npm run merge -- work/dapei-$(date +%F).json
@@ -109,6 +109,7 @@ npm run merge -- work/enrich-$(date +%F).json
 
 ## 3. Check and publish
 ```bash
+npm run fix-locations    # venues stacked on a city-centre point → geocode their street address
 npm run validate && npm test && npm run build
 ```
 `validate` also prints `!` warnings for venues that share an exact street address. They never fail the

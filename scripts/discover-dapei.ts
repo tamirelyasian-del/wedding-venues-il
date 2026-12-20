@@ -111,7 +111,8 @@ async function main() {
   const n = Number(args[args.indexOf('--n') + 1] || 30);
   const cities = readJson<City[]>(join(DATA, 'cities.json'));
   const q: Queue = existsSync(QUEUE_PATH) ? readJson<Queue>(QUEUE_PATH) : { updated: null, ids: [], seen: {} };
-  if (args.includes('--refresh') || !q.updated || daysBetween(q.updated, today()) >= 30 || q.ids.every((id) => q.seen[id])) {
+  // New listings are picked up by a monthly refresh of the listing pages.
+  if (args.includes('--refresh') || !q.updated || daysBetween(q.updated, today()) >= 30) {
     await refreshQueue(q);
   }
 

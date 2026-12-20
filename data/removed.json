@@ -29,5 +29,13 @@
   {"id": "blv-kasl-blue-castle-ashdvd", "name": "בלו קאסל - Blue Castle", "city": "אשדוד", "duplicate_of": "htyrh-hkchvlh-avlm-ayrvaym-ashdvd", "reason": "English name of הטירה הכחולה (Blue Castle), same address נורדאו 20 אשדוד"},
   {"id": "bdykvt-vavtvmtzyh-tst-tl-abyb", "name": "בדיקות ואוטומציה טסט", "city": "תל אביב", "duplicate_of": null, "reason": "Dapei Zahav QA/test listing, not a venue"},
   {"id": "bdykvt-qa-shchryntzky785-tl-abyb", "name": "בדיקות QA - שחרינצקי785", "city": "תל אביב", "duplicate_of": null, "reason": "Dapei Zahav QA/test listing, not a venue"},
-  {"id": "zap-rst-zap-rest-ptch-tkvvh", "name": "זאפ רסט zap rest", "city": "פתח תקווה", "duplicate_of": null, "reason": "Zap group (Dapei Zahav owner) test listing, not a venue"}
+  {"id": "zap-rst-zap-rest-ptch-tkvvh", "name": "זאפ רסט zap rest", "city": "פתח תקווה", "duplicate_of": null, "reason": "Zap group (Dapei Zahav owner) test listing, not a venue"},
+  {"id": "avlmy-nvf-aylyt-mvdyayn-aylyt", "name": "אולמי נוף עילית", "city": "מודיעין עילית", "duplicate_of": "avlmy-nvf-alyt-mvatzh-azvryt-mth-bnymyn", "reason": "Same venue as אולמי נוף עלית (מודיעין עילית); Dapei Zahav listing under another name"},
+  {"id": "lvay-ayrvaym-rannh", "name": "לואי אירועים", "city": "רעננה", "duplicate_of": "lvay-mvadvn-ayrvaym-rannh", "reason": "Same venue as לואי מועדון אירועים (רעננה); Dapei Zahav listing under another name"},
+  {"id": "mlvn-bvtyk-mtzph-ym-ntnyh", "name": "מלון בוטיק - מצפה ים", "city": "נתניה", "duplicate_of": "mlvn-bvtyk-vayrvaym-mtzph-ym-ntnyh", "reason": "Same venue as מלון בוטיק ואירועים מצפה ים (נתניה); Dapei Zahav listing under another name"},
+  {"id": "plashbk-lvpt-lvptym-larvaym-bt-ym", "name": "פלאשבק לופט לופטים לארועים", "city": "בת ים", "duplicate_of": "plash-bk-lvpt-bt-ym", "reason": "Same venue as פלאש בק לופט (בת ים); Dapei Zahav listing under another name"},
+  {"id": "rpal-ayrvaym-tl-abyb", "name": "רפאל אירועים", "city": "תל אביב", "duplicate_of": "rpal-ayrvaym-glat-kshr-lmhdryn-tl-abyb-ypv", "reason": "Same venue as רפאל אירועים (גלאט כשר למהדרין ) (תל אביב); Dapei Zahav listing under another name"},
+  {"id": "vvaly-valley-mtchm-ayrvaym-vknsym-bshrvn-kpr-sba", "name": "וואלי Valley מתחם אירועים וכנסים בשרון", "city": "כפר סבא", "duplicate_of": "vvaly-avlm-ayrvaym-vknsym-bshrvn-kpr-sba", "reason": "Same venue as וואלי - אולם אירועים וכנסים בשרון (כפר סבא); Dapei Zahav listing under another name"},
+  {"id": "spark-mltzrym-shrym-rashvn-ltzyvn", "name": "ספארק - מלצרים שרים", "city": "ראשון לציון", "duplicate_of": null, "reason": "Singing-waiters service, not a venue"},
+  {"id": "arba-avnvt-kyytryng-chlby-yrvshlym", "name": "ארבע עונות - קייטרינג חלבי", "city": "ירושלים", "duplicate_of": null, "reason": "Dairy catering business, not a venue"}
 ]

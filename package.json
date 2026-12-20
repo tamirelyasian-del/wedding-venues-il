@@ -22,7 +22,8 @@
     "b144-cities": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/build-b144-cities.ts",
     "discover:dapei": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/discover-dapei.ts",
     "find": "tsx scripts/find.ts",
-    "web-candidates": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/web-candidates.ts"
+    "web-candidates": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/web-candidates.ts",
+    "fix-locations": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/fix-locations.ts"
   },
   "devDependencies": {
     "@types/leaflet": "^1.9.14",
