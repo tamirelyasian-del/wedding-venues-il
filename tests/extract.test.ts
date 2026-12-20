@@ -50,3 +50,17 @@ describe('b144 non-venues', () => {
     expect(realAddress(' הזגג 22, חדרה ')).toBe('הזגג 22, חדרה');
   });
 });
+
+describe('Dapei Zahav business page', () => {
+  it('reads name, coordinates and capacities, and skips sponsored phones', async () => {
+    const { parseBusiness } = await import('../scripts/discover-dapei');
+    const html = `<div class="map_wrapper" data-longitude="34.800202" data-latitude="32.008817" data-customer-name="אולמי רויה פרימיום חולון" data-display-address="הרוקמים 21, חולון" data-phone="055-4310070" data-is-sponsoredphone="true">
+      <div> אודות </div><p>מתחם עם אולם קטן עד 100 אורחים, אולם בינוני עד 200 אורחים ואולם גדול עד 350 אורחים.</p><a> להמשך קריאה </a>`;
+    const b = parseBusiness(html)!;
+    expect(b.name).toBe('אולמי רויה פרימיום חולון');
+    expect(b.lat).toBeCloseTo(32.0088);
+    expect(b.phone).toBeUndefined();
+    const { extractCapacities } = await import('../src/shared/extract');
+    expect(extractCapacities(b.about).map((c) => c.max)).toEqual([100, 200, 350]);
+  });
+});

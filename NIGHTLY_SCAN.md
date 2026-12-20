@@ -25,6 +25,24 @@ npm run merge -- work/b144-$(date +%F).json
 npm run enrich:b144 -- --n 40     # tags, links and capacity numbers from b144 business cards
 npm run merge -- work/b144-cards-$(date +%F).json
 ```
+Dapei Zahav (d.co.il) — about 490 listed businesses, read 30 new business pages a night (queue in
+`data/dapei-queue.json`, refreshed every 30 days):
+```bash
+npm run discover:dapei
+npm run merge -- work/dapei-$(date +%F).json
+```
+
+Web search — for each city that `discover:b144` scanned tonight, run one or two searches such as
+`אולם אירועים ב<עיר>` and `גן אירועים <עיר> חתונה`. From the results, note venues that are clearly event
+venues in that city (a venue's own site, an article or a directory entry naming it). Check each name with
+`npm run find -- "<name>" "<city>"` and keep only the ones reported NOT FOUND. Write them to
+`work/web-YYYY-MM-DD.json` as `[{ "name", "city", "address"?, "website"?, "phone"?, "source_url", "source_name" }]`
+(the website only when it is the venue's own site), then:
+```bash
+npm run web-candidates -- work/web-$(date +%F).json   # geocodes, keeps the band, skips known/removed
+npm run merge -- work/web-incoming-$(date +%F).json
+```
+
 Once a week (Sunday) also run OpenStreetMap:
 ```bash
 npm run discover:osm

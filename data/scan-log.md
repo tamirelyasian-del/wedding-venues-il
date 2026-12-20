@@ -347,3 +347,8 @@
 - b144 business cards: none due. Site and search queues: empty for the band (retry wait).
 - Enriched: 0. New: 2. Total now 397 venues, 162 spaces.
 - Code to fix (repeat from 12-18): the latitude-only SCAN_BAND keeps pulling in places east of the coastal/central strip: קדומים, אלפי מנשה and קרני שומרון in tonight's b144 rotation, and נוף ציון (lng 35.24, near Jerusalem) from OpenStreetMap. An eastern longitude limit would keep the scan inside Netanya–Beit Kama as intended.
+
+## 2026-12-20 — more sources (owner's request; band kept as is)
+- New source: Dapei Zahav (d.co.il) category "אולמות וגני אירועים" — 491 businesses queued from 89 listing pages (`npm run discover:dapei`, 30 pages a night). First 60 read: 43 inside the band → 40 new venues (after removing 3 QA/test listings and 2 duplicates: Duc'e = דוצ'ה וילה, Blue Castle = הטירה הכחולה; both in removed.json).
+- New step: web-search discovery per city, with `npm run find` (is it on the map?) and `npm run web-candidates` (geocode, band, skip known/removed). First try (Kfar Yona, Gedera): 1 new venue (שנהב אירועים, Gedera); אודאון skipped (Emek Hefer, north of the band).
+- mit4mit, mitchatnim and easy.co.il refuse automated access (403) and are not used.

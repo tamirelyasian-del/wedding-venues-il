@@ -24,5 +24,10 @@
   {"id": "shkmv-yzmvt-vnyhvl-ba-m-mvdyayn-aylyt", "name": "שקמו יזמות וניהול בע''מ", "city": "מודיעין עילית", "reason": "A development and management company, not a venue"},
   {"id": "ltd-pharmaceutical-steba-ns-tzyvnh", "name": "LTD PHARMACEUTICAL STEBA", "city": "נס ציונה", "reason": "A pharmaceutical company, not a venue"},
   {"id": "a-tbl-hshkavt-gdrh", "name": "א .תבל השקעות", "city": "גדרה", "reason": "An investment company, not a venue"},
-  {"id": "arvaym-btrvyh-bny-drvm", "name": "ארועים בטרויה", "city": "בני דרום", "duplicate_of": "trvyh-mvatzh-azvryt-chbl-ybnh", "reason": "Troya operates at the Bnei Darom complex (Hevel Yavne); same garden as טרויה (troya-garden.co.il)"}
+  {"id": "arvaym-btrvyh-bny-drvm", "name": "ארועים בטרויה", "city": "בני דרום", "duplicate_of": "trvyh-mvatzh-azvryt-chbl-ybnh", "reason": "Troya operates at the Bnei Darom complex (Hevel Yavne); same garden as טרויה (troya-garden.co.il)"},
+  {"id": "dvtz-h-duc-e-tl-abyb", "name": "דוצ'ה - Duc'e", "city": "תל אביב", "duplicate_of": "dvtz-h-vylh-tl-abyb-ypv", "reason": "Same venue as דוצ'ה וילה: same address (השרון 12) and coordinates; Dapei Zahav listing"},
+  {"id": "blv-kasl-blue-castle-ashdvd", "name": "בלו קאסל - Blue Castle", "city": "אשדוד", "duplicate_of": "htyrh-hkchvlh-avlm-ayrvaym-ashdvd", "reason": "English name of הטירה הכחולה (Blue Castle), same address נורדאו 20 אשדוד"},
+  {"id": "bdykvt-vavtvmtzyh-tst-tl-abyb", "name": "בדיקות ואוטומציה טסט", "city": "תל אביב", "duplicate_of": null, "reason": "Dapei Zahav QA/test listing, not a venue"},
+  {"id": "bdykvt-qa-shchryntzky785-tl-abyb", "name": "בדיקות QA - שחרינצקי785", "city": "תל אביב", "duplicate_of": null, "reason": "Dapei Zahav QA/test listing, not a venue"},
+  {"id": "zap-rst-zap-rest-ptch-tkvvh", "name": "זאפ רסט zap rest", "city": "פתח תקווה", "duplicate_of": null, "reason": "Zap group (Dapei Zahav owner) test listing, not a venue"}
 ]
