@@ -356,3 +356,13 @@
 - Many Dapei listings carry a city-centre point instead of the street location: `npm run fix-locations` (new, also part of step 3) geocoded 44 of them to their street address; 25 that could not be placed are marked "המיקום במפה משוער".
 - Removed after review (removed.json): 6 duplicates listed under a second name (נוף עילית, לואי, מצפה ים, פלאשבק לופט, רפאל אירועים, וואלי) and 2 non-venues (singing-waiters service, dairy caterer). Total now 638 venues.
 - Left for review: possibly the same venue — טירה-אירועי שף & בוטיק / טירה - אירועים על הים (Ashdod); הברון / אחוזת המלך שלמה (Ashkelon, 13 m apart).
+
+## 2026-12-21
+- b144 rotation (מתן, עמנואל, הוד השרון, רמת השרון, כפר ברא, אורנית): 15 venues found → 2 new (אולם בית כנסת הגדול, עמנואל; מולדת אירועים, רמת השרון), 12 updated.
+- Dapei Zahav: queue already fully read (0 business pages left until the 30-day refresh).
+- Web search for tonight's cities: 4 searches. One NOT FOUND name, מברוק אירועים בע"מ (הבנאי 4, הוד השרון), was not added: it appears only in a directory, its company-style name is the kind b144 discovery filters out, and nothing shows it is a venue rather than an event company. No web candidates were merged.
+- b144 business cards: 2 read → nothing new.
+- Site queue (10 offered, marked; retry windows reopened): city-hall.online (expired domain) and boogy.co.il (portal) were skipped. 6 sites were unreachable (hamirpeset, natalya, globus-events, the-q, nour28, view-garden), and maskit3.co.il returned an empty page. Enriched 1: ממילא אשדוד (garden open in summer, covered in winter, up to 700 seated; rabbanut Ashdod, other supervisions for a fee). mamila.co.il answered this time with the scanner's normal request; on 12-05 it returned 502.
+- Search queue (10, marked): 2 skipped as organizations, not venues (ארגון תורה וחסד, אלעד; הסתדרות פועלי אגודת ישראל, פתח תקווה). No official site was found for the other 8, and nothing was written.
+- Enriched: 1. New: 2. Total now 640 venues, 169 spaces; validate shows 35 shared-address warnings (up from 3, after the Dapei import).
+- Venues to check: the two organizations above probably are not venues.

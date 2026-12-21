@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:15:11.322Z",
+  "updated": "2026-12-21T00:20:23.316Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -410,6 +410,32 @@
           "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4117021542/",
           "name": "b144",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "status": "active",
+      "id": "avlm-byt-knst-hgdvl-gn-ayrvaym-btba-bd-tz-vmhdryn-mshrd-amnv",
+      "name": "אולם,בית כנסת הגדול,גן אירועים,בטבע,בד\"ץ ומהדרין,משרד",
+      "type": "garden",
+      "address": "הגאון מוילנה 9, עמנואל",
+      "city": "עמנואל",
+      "region": "center",
+      "lat": 32.160078,
+      "lng": 35.135588,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בעמנואל.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413407965584116041B/",
+          "name": "b144",
+          "accessed": "2026-12-21"
         }
       ],
       "confidence": "low",
@@ -11417,6 +11443,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "status": "active",
+      "id": "mvldt-ayrvaym-rmt-hshrvn",
+      "name": "מולדת אירועים",
+      "type": "hall",
+      "address": "משה סנה 199, רמת השרון",
+      "city": "רמת השרון",
+      "region": "sharon",
+      "lat": 32.130608,
+      "lng": 34.830641,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמת השרון.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134078645C49110D1A/",
+          "name": "b144",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -17697,7 +17749,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-21",
       "status": "active",
       "id": "mmyla-avlm-vgn-arvaym-ashdvd",
       "name": "ממילא - אולם וגן ארועים",
@@ -17707,37 +17759,46 @@
       "region": "south",
       "lat": 31.810408,
       "lng": 34.663301,
-      "kashrut": "mehadrin",
+      "kashrut": "rabbanut",
       "contact": {
         "website": "https://mamila.co.il/",
         "instagram": "https://www.instagram.com/mamila_ashdod/",
-        "facebook": "https://www.facebook.com/mamila.events/posts",
-        "phone": "076-8621960"
+        "facebook": "https://www.facebook.com/mamila.events/",
+        "phone": "08-6990066",
+        "email": "mamilaashdod@gmail.com"
       },
       "features": [
         "accessible"
       ],
-      "description": "גן אירועים באשדוד, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 600 אורחים.",
+      "description": "גן אירועים באשדוד, פתוח בקיץ ומקורה בחורף, עם עד 700 מקומות ישיבה.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1701164D7762584E/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://mamila.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-21"
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "spaces": [
         {
           "id": "main",
           "name": "הגן",
           "kind": "outdoor",
-          "capacity_max": 600,
+          "capacity_max": 700,
           "features": [
-            "outdoor_chuppah"
+            "outdoor_chuppah",
+            "winter_cover"
           ],
           "pricing": []
         }
-      ]
+      ],
+      "kashrut_cert": "בהשגחת רבנות אשדוד",
+      "kashrut_notes": "השגחות נוספות בתוספת תשלום: עטרה, מחפוד, קהילות"
     },
     {
       "first_seen": "2026-12-01",
@@ -21062,7 +21123,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-21",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
