@@ -377,3 +377,6 @@
 - Venues to check (b144 discovery let these through): "גבעת - השלושה(נזלה) הקיבוץ המאוחד" is the kibbutz itself, not a venue; "האוס אין הנהלה ושירות לקוחות" (ברקן) is a management/customer-service office. Both are candidates for data/removed.json; I did not remove them myself because the decision is a judgment call on new records.
 - Code to fix: b144 discovery could also filter names containing "הקיבוץ המאוחד", "הנהלה", "שירות לקוחות".
 - Follow-up 2026-12-22 (owner's request): removed the two non-venues flagged above, the Givat HaShlosha kibbutz record and the Barkan customer-service office, and listed both in data/removed.json so they don't come back. 642 venues.
+
+## 2026-12-22 — venue inquiries
+- Inquiry emails sent from the owner's Gmail to 43 addresses (45 venues in the band with email, capacity fits 200+ or unknown). kitarob@bezeqint.net (קיטרו בגן) bounced (address not found) and was removed from the record.
