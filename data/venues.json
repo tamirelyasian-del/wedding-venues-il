@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:20:23.316Z",
+  "updated": "2026-12-22T00:19:27.645Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -488,6 +488,32 @@
           "url": "https://www.d.co.il/20319870/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "status": "active",
+      "id": "avlmy-alprdvs-kpr-kasm",
+      "name": "אולמי אלפרדוס",
+      "type": "hall",
+      "address": "כפר קאסם 803, כפר קאסם",
+      "city": "כפר קאסם",
+      "region": "center",
+      "lat": 32.114093,
+      "lng": 34.972767,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בכפר קאסם.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340796C554115051A/",
+          "name": "b144",
+          "accessed": "2026-12-22"
         }
       ],
       "confidence": "low",
@@ -1790,6 +1816,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "status": "active",
+      "id": "gbat-hshlvshh-nzlh-hkybvtz-hmavchd-gbat-hshlvshh",
+      "name": "גבעת - השלושה(נזלה) הקיבוץ המאוחד",
+      "type": "hall",
+      "address": "גבעת השלושה",
+      "city": "גבעת השלושה",
+      "region": "center",
+      "lat": 32.098202,
+      "lng": 34.921136,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בגבעת השלושה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1D071440796D5E491405/",
+          "name": "b144",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-10",
       "last_verified": "2026-12-10",
       "status": "active",
@@ -1864,6 +1916,32 @@
           "url": "https://www.b144.co.il/b144_sip/4B14041344706D5E49100D13/",
           "name": "b144",
           "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "status": "active",
+      "id": "gn-hpykvs-gbat-hshlvshh",
+      "name": "גן הפיקוס",
+      "type": "garden",
+      "address": "גבעת השלושה",
+      "city": "גבעת השלושה",
+      "region": "center",
+      "lat": 32.098202,
+      "lng": 34.921136,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בגבעת השלושה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1D07144079625C491405/",
+          "name": "b144",
+          "accessed": "2026-12-22"
         }
       ],
       "confidence": "low",
@@ -1998,6 +2076,32 @@
           "url": "https://www.d.co.il/80372458/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "status": "active",
+      "id": "havs-ayn-hnhlh-vshyrvt-lkvchvt-brkn",
+      "name": "האוס אין הנהלה ושירות לקוחות",
+      "type": "hall",
+      "address": "אודם 2, ברקן",
+      "city": "ברקן",
+      "region": "center",
+      "lat": 32.10576,
+      "lng": 35.106075,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בברקן.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C0413417262554112011A/",
+          "name": "b144",
+          "accessed": "2026-12-22"
         }
       ],
       "confidence": "low",

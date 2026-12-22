@@ -366,3 +366,13 @@
 - Search queue (10, marked): 2 skipped as organizations, not venues (ארגון תורה וחסד, אלעד; הסתדרות פועלי אגודת ישראל, פתח תקווה). No official site was found for the other 8, and nothing was written.
 - Enriched: 1. New: 2. Total now 640 venues, 169 spaces; validate shows 35 shared-address warnings (up from 3, after the Dapei import).
 - Venues to check: the two organizations above probably are not venues.
+
+## 2026-12-22
+- b144 rotation (שערי תקווה, כפר קאסם, אלקנה, ברקן, אריאל, גבעת השלושה): 5 venues found → 4 new (אולמי אלפרדוס, כפר קאסם; גן הפיקוס, גבעת השלושה; and two non-venues, see below), 1 updated. Total now 644 venues, 169 spaces.
+- Dapei Zahav: queue empty until the 30-day refresh.
+- Web search for tonight's cities: 3 searches. "Andalusian Palace" was NOT FOUND on the map but was not added: directory listings give it conflicting addresses (Kafr Qasim, Petah Tikva, Tel Aviv), so it is not clearly in tonight's city.
+- b144 business cards: 4 read → nothing new.
+- Site queue: empty (retry wait). Search queue (10, marked): 2 skipped as non-venues (below). No official site was found for the other 8, and nothing was written.
+- Enriched: 0. New: 4 (2 of them likely non-venues).
+- Venues to check (b144 discovery let these through): "גבעת - השלושה(נזלה) הקיבוץ המאוחד" is the kibbutz itself, not a venue; "האוס אין הנהלה ושירות לקוחות" (ברקן) is a management/customer-service office. Both are candidates for data/removed.json; I did not remove them myself because the decision is a judgment call on new records.
+- Code to fix: b144 discovery could also filter names containing "הקיבוץ המאוחד", "הנהלה", "שירות לקוחות".
