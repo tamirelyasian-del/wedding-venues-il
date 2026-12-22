@@ -37,5 +37,7 @@
   {"id": "rpal-ayrvaym-tl-abyb", "name": "רפאל אירועים", "city": "תל אביב", "duplicate_of": "rpal-ayrvaym-glat-kshr-lmhdryn-tl-abyb-ypv", "reason": "Same venue as רפאל אירועים (גלאט כשר למהדרין ) (תל אביב); Dapei Zahav listing under another name"},
   {"id": "vvaly-valley-mtchm-ayrvaym-vknsym-bshrvn-kpr-sba", "name": "וואלי Valley מתחם אירועים וכנסים בשרון", "city": "כפר סבא", "duplicate_of": "vvaly-avlm-ayrvaym-vknsym-bshrvn-kpr-sba", "reason": "Same venue as וואלי - אולם אירועים וכנסים בשרון (כפר סבא); Dapei Zahav listing under another name"},
   {"id": "spark-mltzrym-shrym-rashvn-ltzyvn", "name": "ספארק - מלצרים שרים", "city": "ראשון לציון", "duplicate_of": null, "reason": "Singing-waiters service, not a venue"},
-  {"id": "arba-avnvt-kyytryng-chlby-yrvshlym", "name": "ארבע עונות - קייטרינג חלבי", "city": "ירושלים", "duplicate_of": null, "reason": "Dairy catering business, not a venue"}
+  {"id": "arba-avnvt-kyytryng-chlby-yrvshlym", "name": "ארבע עונות - קייטרינג חלבי", "city": "ירושלים", "duplicate_of": null, "reason": "Dairy catering business, not a venue"},
+  {"id": "gbat-hshlvshh-nzlh-hkybvtz-hmavchd-gbat-hshlvshh", "name": "גבעת - השלושה(נזלה) הקיבוץ המאוחד", "city": "גבעת השלושה", "reason": "The Givat HaShlosha kibbutz itself (b144 listing), not a venue"},
+  {"id": "havs-ayn-hnhlh-vshyrvt-lkvchvt-brkn", "name": "האוס אין הנהלה ושירות לקוחות", "city": "ברקן", "reason": "A management and customer-service office in Barkan, not a venue"}
 ]
