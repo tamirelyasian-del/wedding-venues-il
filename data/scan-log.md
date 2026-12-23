@@ -380,3 +380,11 @@
 
 ## 2026-12-22 — venue inquiries
 - Inquiry emails sent from the owner's Gmail to 43 addresses (45 venues in the band with email, capacity fits 200+ or unknown). kitarob@bezeqint.net (קיטרו בגן) bounced (address not found) and was removed from the record.
+
+## 2026-12-23
+- b144 rotation (ראש העין, פתח תקווה, בני ברק, תל אביב יפו, גבעת שמואל, גבעתיים): 39 venues found → 9 new, 30 updated. Total now 651 venues, 170 spaces.
+- Dapei Zahav: queue empty. Web search for tonight's cities: 2 searches. The candidates (אולמי עטרת and כתר הרימון, Bnei Brak) are already on the map, so nothing was added.
+- b144 business cards: 11 read → 4 contact details.
+- Site queue (1, marked): owlbar.co.il was unreachable. Search queue (10, marked): no official site found; nothing written.
+- Enriched: 0. New: 9.
+- Venues to check: likely duplicate: "ומוס אירועים" (הרכבת 4, which is also Uptown's address) and "ואמוס - vamoss" (בן ציון גליס 55), Petah Tikva. A kosher directory lists Vamoss as a Petah Tikva hall for up to 300 (rabbanut PT). The "בראשית" records in Petah Tikva (ז'בוטינסקי 63), Rishon LeZion (דרך המכבים 56) and Elad (אבטליון 11) may all be b144 copies of the Jerusalem hall בראשית אירועים (בית הדפוס 22); searches found no hall of that name in those cities. validate: 38 shared-address warnings.

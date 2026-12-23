@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:19:27.645Z",
+  "updated": "2026-12-23T00:19:52.032Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -337,7 +337,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "avlm-shrt-ptch-tkvvh",
       "name": "אולם שרת",
@@ -950,6 +950,39 @@
           "pricing": []
         }
       ]
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "rvyal-grdn-gn-arvaym-ptch-tkvvh",
+      "name": "אולמי רויאל גרדן",
+      "type": "hall",
+      "address": "הירקונים 58, פתח תקווה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "lat": 32.097674,
+      "lng": 34.896049,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "http://www.facebook.com/pages/Royal-Garden-%D7%90%D7%95%D7%9C%D7%9E%D7%99-%D7%A8%D7%95%D7%99%D7%90%D7%9C-%D7%92%D7%A8%D7%93%D7%9F/179530662086640?sk=info"
+      },
+      "features": [],
+      "description": "אולם בפתח תקווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1D04174073615D491405/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4B1404134470635E48100113/",
+          "name": "b144",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     },
     {
       "first_seen": "2026-12-20",
@@ -1712,6 +1745,34 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413407966554D1C0113/",
           "name": "b144",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "brashyt-ptch-tkvvh",
+      "name": "בראשית",
+      "type": "hall",
+      "address": "דרך זאב ז'בוטינסק 63, פתח תקווה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "lat": 32.091794,
+      "lng": 34.859477,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "https://www.facebook.com/Bereshit-Rest-1660158344270411/timeline/"
+      },
+      "features": [],
+      "description": "אולם בפתח תקווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134170625B48150714/",
+          "name": "b144",
+          "accessed": "2026-12-23"
         }
       ],
       "confidence": "low",
@@ -2589,6 +2650,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "vmvs-ayrvaym-ptch-tkvvh",
+      "name": "ומוס אירועים",
+      "type": "hall",
+      "address": "הרכבת 4, פתח תקווה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "lat": 32.108422,
+      "lng": 34.888791,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בפתח תקווה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134079655441110216/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -3271,7 +3358,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "msadt-kyvpym-ptch-tkvvh",
       "name": "מסעדת כיופים",
@@ -3279,8 +3366,8 @@
       "address": "הירקונים 58, פתח תקווה",
       "city": "פתח תקווה",
       "region": "center",
-      "lat": 32.100687,
-      "lng": 34.897255,
+      "lat": 32.097674,
+      "lng": 34.896049,
       "kashrut": "unknown",
       "contact": {
         "facebook": "https://www.facebook.com/kiufimcenter/"
@@ -3834,7 +3921,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -3907,7 +3994,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "ksnadv-ayrvaym-ptch-tkvvh",
       "name": "קסנאדו - אירועים",
@@ -3968,39 +4055,6 @@
           "url": "https://www.d.co.il/80181479/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
-      "status": "active",
-      "id": "rvyal-grdn-gn-arvaym-ptch-tkvvh",
-      "name": "רויאל גרדן גן ארועים",
-      "type": "garden",
-      "address": "הירקונים 58, פתח תקווה",
-      "city": "פתח תקווה",
-      "region": "center",
-      "lat": 32.100687,
-      "lng": 34.897255,
-      "kashrut": "unknown",
-      "contact": {
-        "facebook": "http://www.facebook.com/pages/Royal-Garden-%D7%90%D7%95%D7%9C%D7%9E%D7%99-%D7%A8%D7%95%D7%99%D7%90%D7%9C-%D7%92%D7%A8%D7%93%D7%9F/179530662086640?sk=info"
-      },
-      "features": [],
-      "description": "גן אירועים בפתח תקווה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/4A1D04174073615D491405/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.b144.co.il/b144_sip/4B1404134470635E48100113/",
-          "name": "b144",
-          "accessed": "2026-12-11"
         }
       ],
       "confidence": "low",
@@ -18696,6 +18750,34 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "avhl-mvad-tl-abyb-tl-abyb-ypv",
+      "name": "אוהל מועד תל אביב",
+      "type": "hall",
+      "address": "שד\"ל 5, תל אביב יפו",
+      "city": "תל אביב יפו",
+      "region": "tel-aviv",
+      "lat": 32.063234,
+      "lng": 34.774904,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "https://www.facebook.com/ohelmoed.y/"
+      },
+      "features": [],
+      "description": "אולם בתל אביב יפו.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D481D041540/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-06",
       "last_verified": "2026-12-08",
       "status": "active",
@@ -18723,7 +18805,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "avlmy-avhly-abrhm-kryyt-hrtzvg-bny-brk",
       "name": "אולמי \" אוהלי אברהם \" קריית הרצוג",
@@ -18781,6 +18863,37 @@
           "url": "https://www.d.co.il/80040938/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "armvnvt-chn-bny-brk",
+      "name": "אולמי ארמונות חן",
+      "type": "hall",
+      "address": "בר יוחאי 10, בני ברק",
+      "city": "בני ברק",
+      "region": "tel-aviv",
+      "lat": 32.07814,
+      "lng": 34.841294,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בבני ברק.",
+      "sources": [
+        {
+          "url": "https://www.d.co.il/74419590/990/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340736554401D0417/",
+          "name": "b144",
+          "accessed": "2026-12-23"
         }
       ],
       "confidence": "low",
@@ -19239,6 +19352,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "avlmy-mvdyayn-hmchvdshym-bny-brk",
+      "name": "אולמי מודיעין המחודשים",
+      "type": "hall",
+      "address": "שלמה המלך 8, בני ברק",
+      "city": "בני ברק",
+      "region": "tel-aviv",
+      "lat": 32.079477,
+      "lng": 34.840731,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בבני ברק.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134175645C49100113/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -19266,16 +19405,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "avlmy-navt-yrvshlym-bny-brk",
-      "name": "אולמי נאות ירושלים",
+      "name": "אולמי נאות ירושלים קונקורד",
       "type": "hall",
-      "address": "החשמונאים",
+      "address": "החשמונאים 5, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.092723,
-      "lng": 34.825885,
+      "lat": 32.094526,
+      "lng": 34.825511,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -19297,7 +19436,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "avlmy-atrt-bny-brk",
       "name": "אולמי עטרת",
@@ -19500,16 +19639,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "avlmy-shmcht-avlmavlmy-shmcht-avlm-bny-brk",
-      "name": "אולמי שמחת עולםאולמי שמחת עולם",
+      "name": "אולמי שמחת עולם",
       "type": "hall",
-      "address": "רוזנהיים",
+      "address": "השלושה 36, בני ברק",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.086117,
-      "lng": 34.840074,
+      "lat": 32.088732,
+      "lng": 34.838276,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -19519,6 +19658,11 @@
           "url": "https://www.openstreetmap.org/node/13265255758",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A11031A4D766059491407/",
+          "name": "b144",
+          "accessed": "2026-12-23"
         }
       ],
       "confidence": "low",
@@ -19660,32 +19804,6 @@
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
-      "id": "armvnvt-chn-bny-brk",
-      "name": "ארמונות חן",
-      "type": "hall",
-      "address": "שלמה המלך 29",
-      "city": "בני ברק",
-      "region": "tel-aviv",
-      "lat": 32.078847,
-      "lng": 34.839182,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם בבני ברק.",
-      "sources": [
-        {
-          "url": "https://www.d.co.il/74419590/990/",
-          "name": "דפי זהב",
-          "accessed": "2026-12-20"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
-      "status": "active",
       "id": "bvanv-bueno-gbatyym",
       "name": "בואנו - BUENO",
       "type": "hall",
@@ -19740,10 +19858,10 @@
     },
     {
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "byt-hrvpa-mrkz-arvaym-tl-abyb-ypv",
-      "name": "בית הרופא - מרכז ארועים",
+      "name": "בית הרופא - מרכז ארועים , אירועים",
       "type": "hall",
       "address": "הפטמן 1, תל אביב יפו",
       "city": "תל אביב יפו",
@@ -19759,6 +19877,11 @@
           "url": "https://www.b144.co.il/b144_sip/4B140413447060594114011B/",
           "name": "b144",
           "accessed": "2026-12-05"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4B1404134470605941140117/",
+          "name": "b144",
+          "accessed": "2026-12-23"
         }
       ],
       "confidence": "low",
@@ -20000,7 +20123,7 @@
     },
     {
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "gn-hlvtvs-ptch-tkvvh",
       "name": "גן הלוטוס",
@@ -20200,7 +20323,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "dn-dyzyyn-sntr-mshrdym-hnhlh-chnvyvt-avlm-ayrvaym-vknsym-bny",
       "name": "דן דיזיין סנטר, משרדים , הנהלה , חנויות , אולם אירועים וכנסים",
@@ -20393,7 +20516,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "hykly-hrshb-y-bny-brk",
       "name": "היכלי הרשב\"י",
@@ -20487,6 +20610,44 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "vyvlh-ayrvaym-tl-abyb-ypv",
+      "name": "ויולה אירועים",
+      "type": "hall",
+      "address": "הלוחמים 1, תל אביב יפו",
+      "city": "תל אביב יפו",
+      "region": "tel-aviv",
+      "lat": 32.036577,
+      "lng": 34.761144,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "https://www.facebook.com/violatlv/"
+      },
+      "features": [],
+      "description": "אולם בתל אביב יפו. לפי האינדקס: 50–1200 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A13031B42/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 50,
+          "capacity_max": 1200,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -20543,6 +20704,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "trask-ayrvaym-tl-abyb-ypv",
+      "name": "טראסק אירועים",
+      "type": "hall",
+      "address": "מגרשי התערוכה 9028, תל אביב יפו",
+      "city": "תל אביב יפו",
+      "region": "tel-aviv",
+      "lat": 32.066158,
+      "lng": 34.777819,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בתל אביב יפו.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1204174C70625D491406/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -20565,6 +20752,35 @@
           "url": "https://www.d.co.il/80239622/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "ynshvpbr-tl-abyb-ypv",
+      "name": "ינשופבר",
+      "type": "hall",
+      "address": "לוי אשכול 74, תל אביב יפו",
+      "city": "תל אביב יפו",
+      "region": "tel-aviv",
+      "lat": 32.085972,
+      "lng": 34.788943,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "https://www.owlbar.co.il/",
+        "facebook": "https://'www.facebook.com/OwlBar-%D7%99%D7%A0%D7%A9%D7%95%D7%A4%D7%91%D7%A8-320777744749175/'"
+      },
+      "features": [],
+      "description": "אולם בתל אביב יפו.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4D11021346/",
+          "name": "b144",
+          "accessed": "2026-12-23"
         }
       ],
       "confidence": "low",
@@ -20943,6 +21159,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "rbkh-brgmn-aynspayyr-layrvay-yvkrh-bny-brk",
+      "name": "רבקה ברגמן - אינספאייר לאירועי יוקרה",
+      "type": "hall",
+      "address": "אהרונוביץ' 10, בני ברק",
+      "city": "בני ברק",
+      "region": "tel-aviv",
+      "lat": 32.091267,
+      "lng": 34.839038,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בבני ברק.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134173635540150415/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-05",
       "last_verified": "2026-12-05",
       "status": "active",
@@ -21145,6 +21387,32 @@
       "kashrut_cert": "כשר למהדרין בד\"ץ"
     },
     {
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "status": "active",
+      "id": "rsht-mlvnvt-dn-mlvn-pnvrmh-tl-abyb-tl-abyb-ypv",
+      "name": "רשת מלונות דן , מלון פנורמה תל אביב",
+      "type": "hall",
+      "address": "פרופסור יחזקאל קו 10, תל אביב יפו",
+      "city": "תל אביב יפו",
+      "region": "tel-aviv",
+      "lat": 32.065069,
+      "lng": 34.762881,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בתל אביב יפו.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A11051A44716C5D491405/",
+          "name": "b144",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -21174,7 +21442,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-23",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
