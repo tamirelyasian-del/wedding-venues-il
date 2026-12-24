@@ -388,3 +388,12 @@
 - Site queue (1, marked): owlbar.co.il was unreachable. Search queue (10, marked): no official site found; nothing written.
 - Enriched: 0. New: 9.
 - Venues to check: likely duplicate: "ומוס אירועים" (הרכבת 4, which is also Uptown's address) and "ואמוס - vamoss" (בן ציון גליס 55), Petah Tikva. A kosher directory lists Vamoss as a Petah Tikva hall for up to 300 (rabbanut PT). The "בראשית" records in Petah Tikva (ז'בוטינסקי 63), Rishon LeZion (דרך המכבים 56) and Elad (אבטליון 11) may all be b144 copies of the Jerusalem hall בראשית אירועים (בית הדפוס 22); searches found no hall of that name in those cities. validate: 38 shared-address warnings.
+
+## 2026-12-24
+- b144 rotation (רמת גן, נחשונים, גני תקווה, קרית אונו, מזור, אלעד): 17 venues found → 6 new, 11 updated.
+- Removed 2 of tonight's new records, following the removed.json procedure: "וואהל סנטר כנסים ואירועים" (address אוניברסיטת בר אילן) → duplicate_of מרכז כנסים וואהל סנטר (two other spellings of Wohl Center were already removed for the same reason); "מיילך זולדן קלידן" (אלעד) is a keyboard player, not a venue.
+- Dapei Zahav: queue empty. Web search (רמת גן): the one named venue (הדר דימול) is already on the map; nothing added.
+- b144 business cards: 6 read → nothing new.
+- Site queue (2, marked): ruoclub.co.il and biankini.co.il were unreachable. Search queue (9 searched): no official site found; nothing written.
+- Enriched: 0. New: 4 net. Total now 655 venues, 170 spaces.
+- Venues to check: "שנדליר, אולם אירועים" (שדרות ירושלים 103, רמת גן) and "שנדליר - אולם אירועים" (חזון איש 78, בני ברק) have different addresses on the Ramat Gan–Bnei Brak border, so they may or may not be one hall. Not merged.

@@ -4,7 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 36,
+  "b144_cursor": 42,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-07",
@@ -80,8 +80,8 @@
       "msadt-ayndyanh-krmyal": "2026-12-08",
       "hbyt-btv-ayrvaym-btzpt-hatykh-tzpt": "2026-12-09",
       "alby-albi-avlm-ayrvaym-mgdl-hamk": "2026-12-09",
-      "rio-rashvn-ltzyvn": "2026-12-10",
-      "kpr-nvpsh-byankyny-klyh": "2026-12-10",
+      "rio-rashvn-ltzyvn": "2026-12-24",
+      "kpr-nvpsh-byankyny-klyh": "2026-12-24",
       "bkth-byar-avlm-ayrvaym-byt-avrn": "2026-12-10",
       "sypvr-ahbh-kryt-shmvnh": "2026-12-10",
       "mrkz-avr-mnchm-ashdvd": "2026-12-13",
@@ -457,7 +457,17 @@
       "avlm-spra-shvhm": "2026-12-23",
       "avlmy-atzylh-rmlh": "2026-12-23",
       "avlmy-brashyt-alad": "2026-12-23",
-      "avlmy-kyngstvn-avr-yhvdh": "2026-12-23"
+      "avlmy-kyngstvn-avr-yhvdh": "2026-12-23",
+      "ayrvaym-vhpkvt-bkybvtz-gn-nchshvnym-nchshvnym": "2026-12-24",
+      "g-vyh-myh-gn-ayrvaym-nchshvnym": "2026-12-24",
+      "myylk-zvldn-klydn-alad": "2026-12-24",
+      "avlmy-lyb-rashvn-ltzyvn": "2026-12-24",
+      "avlmy-rvyh-prymyvm-chvlvn-chvlvn": "2026-12-24",
+      "avvrst-rash-hayn": "2026-12-24",
+      "blag-yv-ayrvaym-bt-ym": "2026-12-24",
+      "blnkh-bvtyk-mvdyayn-mkbym-ravt": "2026-12-24",
+      "bvrh-bvrh-ayrvaym-bt-ym": "2026-12-24",
+      "central-ptch-tkvvh": "2026-12-24"
     },
     "card": {
       "adl-ayrvaym-myvchdym-rashvn-ltzyvn": "2026-12-04",
@@ -734,7 +744,13 @@
       "trask-ayrvaym-tl-abyb-ypv": "2026-12-23",
       "ynshvpbr-tl-abyb-ypv": "2026-12-23",
       "rbkh-brgmn-aynspayyr-layrvay-yvkrh-bny-brk": "2026-12-23",
-      "rsht-mlvnvt-dn-mlvn-pnvrmh-tl-abyb-tl-abyb-ypv": "2026-12-23"
+      "rsht-mlvnvt-dn-mlvn-pnvrmh-tl-abyb-tl-abyb-ypv": "2026-12-23",
+      "ayrvaym-vhpkvt-bkybvtz-gn-nchshvnym-nchshvnym": "2026-12-24",
+      "g-vyh-myh-gn-ayrvaym-nchshvnym": "2026-12-24",
+      "myylk-zvldn-klydn-alad": "2026-12-24",
+      "hdr-bshrtvn-syty-tavar-avlmvt-arvaym-rmt-gn": "2026-12-24",
+      "vvahl-sntr-knsym-vayrvaym-rmt-gn": "2026-12-24",
+      "shndlyr-avlm-ayrvaym-rmt-gn": "2026-12-24"
     }
   },
   "unreachable_sites": {

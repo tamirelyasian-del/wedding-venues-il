@@ -39,5 +39,7 @@
   {"id": "spark-mltzrym-shrym-rashvn-ltzyvn", "name": "ספארק - מלצרים שרים", "city": "ראשון לציון", "duplicate_of": null, "reason": "Singing-waiters service, not a venue"},
   {"id": "arba-avnvt-kyytryng-chlby-yrvshlym", "name": "ארבע עונות - קייטרינג חלבי", "city": "ירושלים", "duplicate_of": null, "reason": "Dairy catering business, not a venue"},
   {"id": "gbat-hshlvshh-nzlh-hkybvtz-hmavchd-gbat-hshlvshh", "name": "גבעת - השלושה(נזלה) הקיבוץ המאוחד", "city": "גבעת השלושה", "reason": "The Givat HaShlosha kibbutz itself (b144 listing), not a venue"},
-  {"id": "havs-ayn-hnhlh-vshyrvt-lkvchvt-brkn", "name": "האוס אין הנהלה ושירות לקוחות", "city": "ברקן", "reason": "A management and customer-service office in Barkan, not a venue"}
+  {"id": "havs-ayn-hnhlh-vshyrvt-lkvchvt-brkn", "name": "האוס אין הנהלה ושירות לקוחות", "city": "ברקן", "reason": "A management and customer-service office in Barkan, not a venue"},
+  {"id": "myylk-zvldn-klydn-alad", "name": "מיילך זולדן קלידן", "city": "אלעד", "reason": "A keyboard player (קלידן), not a venue"},
+  {"id": "vvahl-sntr-knsym-vayrvaym-rmt-gn", "name": "וואהל סנטר כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "Same venue as מרכז כנסים וואהל סנטר (Wohl Center is on the Bar-Ilan campus, the address of this b144 listing)"}
 ]

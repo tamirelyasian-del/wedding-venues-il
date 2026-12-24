@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:19:52.032Z",
+  "updated": "2026-12-24T00:19:42.150Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1120,6 +1120,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "status": "active",
+      "id": "ayrvaym-vhpkvt-bkybvtz-gn-nchshvnym-nchshvnym",
+      "name": "אירועים והפקות בקיבוץ גן נחשונים",
+      "type": "garden",
+      "address": "נחשונים",
+      "city": "נחשונים",
+      "region": "center",
+      "lat": 32.061864,
+      "lng": 34.949076,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בנחשונים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1D071B4274645C491405/",
+          "name": "b144",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -1842,6 +1868,32 @@
         }
       ],
       "kashrut_cert": "בהשגחת הרב בנימין כהן; אפשרות למשגיח מכשרויות מהדרין אחרות"
+    },
+    {
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "status": "active",
+      "id": "g-vyh-myh-gn-ayrvaym-nchshvnym",
+      "name": "ג'ויה מיה - גן אירועים",
+      "type": "garden",
+      "address": "נחשונים",
+      "city": "נחשונים",
+      "region": "center",
+      "lat": 32.061864,
+      "lng": 34.949076,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "גן אירועים בנחשונים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134074675B40120C14/",
+          "name": "b144",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     },
     {
       "first_seen": "2026-12-01",
@@ -3426,6 +3478,11 @@
           "url": "https://www.d.co.il/80036391/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041340726354401D0D12/",
+          "name": "b144",
+          "accessed": "2026-12-24"
         }
       ],
       "confidence": "high",
@@ -19436,7 +19493,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "status": "active",
       "id": "avlmy-atrt-bny-brk",
       "name": "אולמי עטרת",
@@ -20515,6 +20572,32 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "status": "active",
+      "id": "hdr-bshrtvn-syty-tavar-avlmvt-arvaym-rmt-gn",
+      "name": "הדר בשרתון סיטי טאואר, אולמות ארועים",
+      "type": "hall",
+      "address": "זיסמן שלום 14, רמת גן",
+      "city": "רמת גן",
+      "region": "tel-aviv",
+      "lat": 32.083124,
+      "lng": 34.801125,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמת גן.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1301124071615C491405/",
+          "name": "b144",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-06",
       "last_verified": "2026-12-23",
       "status": "active",
@@ -21075,7 +21158,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-24",
       "status": "active",
       "id": "azryh-ayln-rmt-gn",
       "name": "עזריה אילן",
@@ -21442,7 +21525,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
@@ -21476,6 +21559,32 @@
           "pricing": []
         }
       ]
+    },
+    {
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "status": "active",
+      "id": "shndlyr-avlm-ayrvaym-rmt-gn",
+      "name": "שנדליר, אולם אירועים",
+      "type": "hall",
+      "address": "שדרות ירושלים 103, רמת גן",
+      "city": "רמת גן",
+      "region": "tel-aviv",
+      "lat": 32.074519,
+      "lng": 34.82625,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמת גן.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134170645A49150C14/",
+          "name": "b144",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
     },
     {
       "first_seen": "2026-12-20",
