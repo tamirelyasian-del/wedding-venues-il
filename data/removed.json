@@ -41,5 +41,8 @@
   {"id": "gbat-hshlvshh-nzlh-hkybvtz-hmavchd-gbat-hshlvshh", "name": "גבעת - השלושה(נזלה) הקיבוץ המאוחד", "city": "גבעת השלושה", "reason": "The Givat HaShlosha kibbutz itself (b144 listing), not a venue"},
   {"id": "havs-ayn-hnhlh-vshyrvt-lkvchvt-brkn", "name": "האוס אין הנהלה ושירות לקוחות", "city": "ברקן", "reason": "A management and customer-service office in Barkan, not a venue"},
   {"id": "myylk-zvldn-klydn-alad", "name": "מיילך זולדן קלידן", "city": "אלעד", "reason": "A keyboard player (קלידן), not a venue"},
-  {"id": "vvahl-sntr-knsym-vayrvaym-rmt-gn", "name": "וואהל סנטר כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "Same venue as מרכז כנסים וואהל סנטר (Wohl Center is on the Bar-Ilan campus, the address of this b144 listing)"}
+  {"id": "vvahl-sntr-knsym-vayrvaym-rmt-gn", "name": "וואהל סנטר כנסים ואירועים", "city": "רמת גן", "duplicate_of": "mrkz-knsym-vvahl-sntr-rmt-gn", "reason": "Same venue as מרכז כנסים וואהל סנטר (Wohl Center is on the Bar-Ilan campus, the address of this b144 listing)"},
+  {"id": "ksanadv-xanadu-ptch-tkvvh", "name": "קסאנאדו Xanadu", "city": "פתח תקווה", "duplicate_of": "ksnadv-ayrvaym-ptch-tkvvh", "reason": "Dapei Zahav listing of קסנאדו, about 100 m from the b144/OSM record; same venue"},
+  {"id": "gny-dlvynv-ptch-tkvvh", "name": "גני דלוינו", "city": "פתח תקווה", "duplicate_of": "avlmy-dl-vynv-ptch-tkvvh", "reason": "Dapei Zahav listing of דל וינו at the same address (הירקונים 67)"},
+  {"id": "shymvry-aykvt-azvr", "name": "שימורי איכות", "city": "אזור", "reason": "A food-preserves business (שימורי איכות), not a venue"}
 ]

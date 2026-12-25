@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:19:42.150Z",
+  "updated": "2026-12-25T00:19:26.818Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -169,6 +169,44 @@
           "url": "https://www.b144.co.il/b144_sip/4B1404134470625A4817031B/",
           "name": "b144",
           "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-25",
+      "status": "active",
+      "id": "avlm-dnyal-avr-yhvdh",
+      "name": "אולם דניאל",
+      "type": "hall",
+      "address": "הסדנה 16, אור יהודה",
+      "city": "אור יהודה",
+      "region": "center",
+      "lat": 32.033428,
+      "lng": 34.850323,
+      "kashrut": "unknown",
+      "contact": {
+        "phone": "03-5332480"
+      },
+      "features": [],
+      "description": "אולם באור יהודה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134076615F4B13061A/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A11071046746D5D491405/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.d.co.il/36290290/990/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-20"
         }
       ],
       "confidence": "low",
@@ -685,42 +723,9 @@
           "url": "https://www.b144.co.il/b144_sip/4A1D071743706658491406/",
           "name": "b144",
           "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
-      "status": "active",
-      "id": "avlm-dnyal-avr-yhvdh",
-      "name": "אולמי דניאל",
-      "type": "hall",
-      "address": "המפעל 14",
-      "city": "אור יהודה",
-      "region": "center",
-      "lat": 32.034163,
-      "lng": 34.850574,
-      "kashrut": "unknown",
-      "contact": {
-        "phone": "03-5332480"
-      },
-      "features": [],
-      "description": "אולם באור יהודה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C04134076615F4B13061A/",
-          "name": "b144",
-          "accessed": "2026-12-01"
         },
         {
-          "url": "https://www.b144.co.il/b144_sip/4A11071046746D5D491405/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.d.co.il/36290290/990/",
+          "url": "https://www.d.co.il/19532640/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
         }
@@ -1083,7 +1088,8 @@
       "contact": {
         "phone": "03-634-5500",
         "facebook": "https://www.facebook.com/oryana11/",
-        "instagram": "https://www.instagram.com/oriyana_events/"
+        "instagram": "https://www.instagram.com/oriyana_events/",
+        "website": "http://www.oryana.co.il/"
       },
       "features": [
         "accessible"
@@ -2035,36 +2041,8 @@
       "spaces": []
     },
     {
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
-      "status": "active",
-      "id": "gny-dlvynv-ptch-tkvvh",
-      "name": "גני דלוינו",
-      "type": "garden",
-      "address": "הירקונים 67",
-      "city": "פתח תקווה",
-      "region": "center",
-      "lat": 32.118056,
-      "lng": 34.902436,
-      "kashrut": "unknown",
-      "contact": {
-        "phone": "03-9347035"
-      },
-      "features": [],
-      "description": "גן אירועים בפתח תקווה.",
-      "sources": [
-        {
-          "url": "https://www.d.co.il/19532640/990/",
-          "name": "דפי זהב",
-          "accessed": "2026-12-20"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "gny-sam-avr-yhvdh",
       "name": "גני סאם",
@@ -2072,8 +2050,8 @@
       "address": "החרושת 6, אור יהודה",
       "city": "אור יהודה",
       "region": "center",
-      "lat": 32.020934,
-      "lng": 34.860824,
+      "lat": 32.020875,
+      "lng": 34.861693,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -2278,7 +2256,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "hmrpst-ayrvaym-avr-yhvdh-avr-yhvdh",
       "name": "המרפסת אירועים אור יהודה",
@@ -3243,7 +3221,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "mvpt-yhvd-yhvd-mvnvsvn",
       "name": "מופת יהוד",
@@ -3535,7 +3513,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "mtn-s-avr-yhvdh-a-sh-pyrst-vprlmn-avlm-spvrt-gavn-avr-yhvdh",
       "name": "מתנ\"ס אור יהודה ע\"ש פירסט ופרלמן , אולם ספורט גאון",
@@ -3978,7 +3956,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -3990,7 +3968,7 @@
       "lng": 35.041965,
       "kashrut": "mehadrin",
       "contact": {
-        "phone": "054-2037200"
+        "phone": "076-8164523"
       },
       "features": [
         "accessible",
@@ -4022,34 +4000,6 @@
       ]
     },
     {
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
-      "status": "active",
-      "id": "ksanadv-xanadu-ptch-tkvvh",
-      "name": "קסאנאדו Xanadu",
-      "type": "hall",
-      "address": "בן ציון גליס 50",
-      "city": "פתח תקווה",
-      "region": "center",
-      "lat": 32.107465,
-      "lng": 34.888899,
-      "kashrut": "unknown",
-      "contact": {
-        "phone": "03-9345500"
-      },
-      "features": [],
-      "description": "אולם בפתח תקווה.",
-      "sources": [
-        {
-          "url": "https://www.d.co.il/77331810/990/",
-          "name": "דפי זהב",
-          "accessed": "2026-12-20"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-23",
       "status": "active",
@@ -4075,6 +4025,11 @@
           "url": "https://www.openstreetmap.org/node/9761795332",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.d.co.il/77331810/990/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-20"
         }
       ],
       "confidence": "low",
@@ -4147,7 +4102,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "shanl-ayrvaym-chvlvn",
       "name": "שאנל אירועים",
@@ -5919,6 +5874,11 @@
           "url": "https://www.openstreetmap.org/way/162763910",
           "name": "OpenStreetMap",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1C07114072645B4B/",
+          "name": "b144",
+          "accessed": "2026-12-25"
         }
       ],
       "confidence": "high",
@@ -8167,7 +8127,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "shmcht-yakb-hmpvar-yrvshlym",
       "name": "שמחת יעקב המפואר",
@@ -21525,7 +21485,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",

@@ -397,3 +397,15 @@
 - Site queue (2, marked): ruoclub.co.il and biankini.co.il were unreachable. Search queue (9 searched): no official site found; nothing written.
 - Enriched: 0. New: 4 net. Total now 655 venues, 170 spaces.
 - Venues to check: "שנדליר, אולם אירועים" (שדרות ירושלים 103, רמת גן) and "שנדליר - אולם אירועים" (חזון איש 78, בני ברק) have different addresses on the Ramat Gan–Bnei Brak border, so they may or may not be one hall. Not merged.
+
+## 2026-12-25
+- b144 rotation (סביון, בית אריה, יהוד מונוסון, אזור, אור יהודה, חולון): 24 venues found → 1 new, 23 updated.
+- Removed 3 records, following the removed.json procedure (sources of the duplicates moved to the kept records):
+  - "קסאנאדו Xanadu" (Dapei, בן ציון גליס 50) → duplicate_of קסנאדו - אירועים. Same venue, about 100 m apart; Tickchak gives Xanadu's address as בן ציון גליס 50.
+  - "גני דלוינו" (Dapei, הירקונים 67) → duplicate_of אולמי דל - וינו (same address).
+  - "שימורי איכות" (אזור, tonight's only new b144 record) is a food-preserves business, not a venue.
+- Dapei Zahav: queue empty. Web search (סביון/יהוד/אזור): no venue names found; nothing added.
+- b144 business cards: 1 read → nothing new.
+- Site queue (1, marked): oryana.co.il was unreachable. Search queue: 7 searched, no official site found; nothing written.
+- Enriched: 0. New: 0 net. Total now 653 venues, 170 spaces.
+- Venues to check: "גריי GRAY" (החרושת 2, יהוד) is the Gray live-music club, probably not a wedding venue.
