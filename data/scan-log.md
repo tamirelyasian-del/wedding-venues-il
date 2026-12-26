@@ -409,3 +409,10 @@
 - Site queue (1, marked): oryana.co.il was unreachable. Search queue: 7 searched, no official site found; nothing written.
 - Enriched: 0. New: 0 net. Total now 653 venues, 170 spaces.
 - Venues to check: "גריי GRAY" (החרושת 2, יהוד) is the Gray live-music club, probably not a wedding venue.
+
+## 2026-12-26
+- b144 rotation (בת ים, בית דגן, גלגל, שוהם, כפר חב"ד, אחיעזר): 20 venues found → 0 new, 20 updated.
+- Dapei Zahav: queue empty. b144 cards: none due. Web search (בת ים): the named venue (בורה בורה) is already on the map.
+- Site queue: empty. Search queue (10, marked): 9 searches (סקופ and סטאר at אצ"ל 15 searched together). No official site found; nothing written.
+- Enriched: 0. New: 0. Total stays 653 venues, 170 spaces.
+- Venues to check: "MILLER CLUB" is stored at יוסף לישנסקי 27, but Dapei Zahav lists Miller at אליהו איתן 26 (Rishon LeZion); not changed (directory-only source). "מועדון סקופ" and "מועדון סטאר" (both אצ"ל 15) are clubs used mainly for bat-mitzvahs and may be one business.
