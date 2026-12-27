@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:19:18.547Z",
+  "updated": "2026-12-27T00:22:46.227Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -41,6 +41,11 @@
           "url": "https://www.d.co.il/80295451/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134079605A4B15021B/",
+          "name": "b144",
+          "accessed": "2026-12-27"
         }
       ],
       "confidence": "high",
@@ -1047,6 +1052,45 @@
       ]
     },
     {
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "status": "active",
+      "id": "avlmy-pure-rashvn-ltzyvn",
+      "name": "אולמי PURE",
+      "type": "hall",
+      "address": "שמוטקין בנימין 11, ראשון לציון",
+      "city": "ראשון לציון",
+      "region": "center",
+      "lat": 31.97459,
+      "lng": 34.810863,
+      "kashrut": "unknown",
+      "contact": {
+        "website": "http://pure-events.co.il/hebrew-----Marriage.html",
+        "facebook": "https://www.facebook.com/1pureevents/"
+      },
+      "features": [],
+      "description": "אולם בראשון לציון. לפי האינדקס: 50–200 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051647/",
+          "name": "b144",
+          "accessed": "2026-12-27"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 50,
+          "capacity_max": 200,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
       "status": "active",
@@ -1615,19 +1659,19 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "byt-hdbsh-ns-tzyvnh",
-      "name": "בית הדבש - אירועים שזוכרים",
+      "name": "בית הדבש",
       "type": "hall",
       "address": "האלופים 1",
       "city": "נס ציונה",
       "region": "center",
-      "lat": 31.918712,
-      "lng": 34.778697,
+      "lat": 31.919013,
+      "lng": 34.778443,
       "kashrut": "unknown",
       "contact": {
-        "phone": "052-3410347"
+        "phone": "+972-54-7656689"
       },
       "features": [
         "accessible"
@@ -2171,6 +2215,44 @@
       ],
       "confidence": "low",
       "spaces": []
+    },
+    {
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "status": "active",
+      "id": "hbvah-17-rashvn-ltzyvn-rashvn-ltzyvn",
+      "name": "הבועה 17 ראשון לציון",
+      "type": "hall",
+      "address": "פלוטיצקי 17, ראשון לציון",
+      "city": "ראשון לציון",
+      "region": "center",
+      "lat": 31.980067,
+      "lng": 34.811144,
+      "kashrut": "unknown",
+      "contact": {
+        "instagram": "https://www.instagram.com/habua_17_event/",
+        "facebook": "https://www.facebook.com/habua.17yuval"
+      },
+      "features": [],
+      "description": "אולם בראשון לציון. לפי האינדקס: עד 150 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4C110C1540/",
+          "name": "b144",
+          "accessed": "2026-12-27"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_max": 150,
+          "features": [],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-01",
@@ -2865,16 +2947,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "lagv-ayrvaym-rashvn-ltzyvn",
-      "name": "לאגו האגם כנסים ואירועים",
+      "name": "לאגו אירועים",
       "type": "hall",
       "address": "המאה ועשרים 6",
       "city": "ראשון לציון",
       "region": "center",
-      "lat": 31.980578,
-      "lng": 34.748607,
+      "lat": 31.979198,
+      "lng": 34.74847,
       "kashrut": "unknown",
       "contact": {
         "phone": "072-2800100"
@@ -3165,59 +3247,63 @@
     },
     {
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
-      "id": "mvadvn-star-rashvn-ltzyvn",
-      "name": "מועדון סטאר",
+      "id": "mvadvn-skvp-rashvn-ltzyvn",
+      "name": "מועדון סקופסטאר",
       "type": "hall",
-      "address": "אצ\"ל 15",
+      "address": "אצ\"ל 15, ראשון לציון",
       "city": "ראשון לציון",
       "region": "center",
-      "lat": 31.988905,
-      "lng": 34.765876,
-      "kashrut": "unknown",
+      "lat": 31.988775,
+      "lng": 34.765713,
+      "kashrut": "badatz",
       "contact": {
-        "phone": "050-7373727"
+        "phone": "050-531-3489",
+        "website": "https://scoopstar.co.il/",
+        "instagram": "https://www.instagram.com/scoop_star_/",
+        "facebook": "https://www.facebook.com/scoopsta/"
       },
-      "features": [],
-      "description": "אולם בראשון לציון.",
+      "features": [
+        "accessible"
+      ],
+      "description": "מועדון בראשון לציון שמתמחה בחגיגות בת מצווה, לאירועים של עד 250 איש.",
       "sources": [
+        {
+          "url": "https://www.d.co.il/62259320/990/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D4C1401104573615540/",
+          "name": "b144",
+          "accessed": "2026-12-27"
+        },
+        {
+          "url": "https://scoopstar.co.il/",
+          "name": "אתר המקום",
+          "accessed": "2026-12-27"
+        },
         {
           "url": "https://www.d.co.il/80001913/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
         }
       ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
-      "status": "active",
-      "id": "mvadvn-skvp-rashvn-ltzyvn",
-      "name": "מועדון סקופ",
-      "type": "hall",
-      "address": "אצ\"ל 15",
-      "city": "ראשון לציון",
-      "region": "center",
-      "lat": 31.988898,
-      "lng": 34.765791,
-      "kashrut": "unknown",
-      "contact": {
-        "phone": "03-9416411"
-      },
-      "features": [],
-      "description": "אולם בראשון לציון.",
-      "sources": [
+      "confidence": "high",
+      "spaces": [
         {
-          "url": "https://www.d.co.il/62259320/990/",
-          "name": "דפי זהב",
-          "accessed": "2026-12-20"
+          "id": "main",
+          "name": "המועדון",
+          "kind": "indoor",
+          "capacity_max": 250,
+          "features": [
+            "dance_floor"
+          ],
+          "pricing": []
         }
       ],
-      "confidence": "low",
-      "spaces": []
+      "kashrut_cert": "בד\"ץ (מטבח בשרי)"
     },
     {
       "first_seen": "2026-12-01",
@@ -4001,7 +4087,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "ksnadv-ayrvaym-ptch-tkvvh",
       "name": "קסנאדו - אירועים",
@@ -4282,6 +4368,70 @@
           "kind": "mixed",
           "capacity_max": 1000,
           "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "status": "active",
+      "id": "almare-ayrvay-bvtyk-rashvn-ltzyvn",
+      "name": "ALMARE אירועי בוטיק",
+      "type": "hall",
+      "city": "ראשון לציון",
+      "region": "center",
+      "lat": 31.963571,
+      "lng": 34.810115,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם בראשון לציון. המיקום במפה משוער (מרכז היישוב).",
+      "sources": [
+        {
+          "url": "https://www.atly.com/location/אולם-לבריתה-במרכזראשון-לציון--ALMARE-אירועי-בוטיק",
+          "name": "Atly",
+          "accessed": "2026-12-27"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "status": "active",
+      "id": "bler-garden-rashvn-ltzyvn",
+      "name": "BLER GARDEN",
+      "type": "garden",
+      "address": "אלטלנה 8, ראשון לציון",
+      "city": "ראשון לציון",
+      "region": "center",
+      "lat": 31.9893,
+      "lng": 34.76204,
+      "kashrut": "mehadrin",
+      "contact": {},
+      "features": [
+        "accessible"
+      ],
+      "description": "גן אירועים בראשון לציון, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 468 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D401C03104C/",
+          "name": "b144",
+          "accessed": "2026-12-27"
+        }
+      ],
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "הגן",
+          "kind": "outdoor",
+          "capacity_max": 468,
+          "features": [
+            "outdoor_chuppah"
+          ],
           "pricing": []
         }
       ]
@@ -6237,16 +6387,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "avlmy-satmr-yrvshlym",
       "name": "אולמי סאטמר",
       "type": "hall",
-      "address": "חבקוק",
+      "address": "גבעת משה",
       "city": "ירושלים",
       "region": "jerusalem",
-      "lat": 31.788643,
-      "lng": 35.22021,
+      "lat": 31.798112,
+      "lng": 35.214186,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -6435,6 +6585,39 @@
           "url": "https://www.openstreetmap.org/way/256294475",
           "name": "OpenStreetMap",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-27",
+      "status": "active",
+      "id": "avlmy-tmyr-yrvshlym",
+      "name": "אולמי תמיר",
+      "type": "hall",
+      "address": "שפע חיים",
+      "city": "ירושלים",
+      "region": "jerusalem",
+      "lat": 31.799239,
+      "lng": 35.212901,
+      "kashrut": "unknown",
+      "contact": {
+        "phone": "02-5325566"
+      },
+      "features": [],
+      "description": "אולם בירושלים.",
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/way/263140129",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.d.co.il/12627240/990/",
+          "name": "דפי זהב",
+          "accessed": "2026-12-20"
         }
       ],
       "confidence": "low",
@@ -8065,39 +8248,6 @@
       ]
     },
     {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
-      "status": "active",
-      "id": "avlmy-tmyr-yrvshlym",
-      "name": "רמת תמיר-אירועים",
-      "type": "hall",
-      "address": "שפע חיים 2",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "lat": 31.795884,
-      "lng": 35.212023,
-      "kashrut": "unknown",
-      "contact": {
-        "phone": "02-5325566"
-      },
-      "features": [],
-      "description": "אולם בירושלים.",
-      "sources": [
-        {
-          "url": "https://www.openstreetmap.org/way/263140129",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.d.co.il/12627240/990/",
-          "name": "דפי זהב",
-          "accessed": "2026-12-20"
-        }
-      ],
-      "confidence": "low",
-      "spaces": []
-    },
-    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -8127,7 +8277,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "shmcht-yakb-hmpvar-yrvshlym",
       "name": "שמחת יעקב המפואר",
@@ -18106,7 +18256,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "sybyv-avlm-ayrvaym-ashklvn",
       "name": "סיביו אולם אירועים",
@@ -19300,16 +19450,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "avlmy-vyznytz-bny-brk",
-      "name": "אולמי ויזניץ - צציפרי קלאס",
+      "name": "אולמי ויזניץ",
       "type": "hall",
-      "address": "דמשק אליעזר",
+      "address": "טל חיים",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.073823,
-      "lng": 34.837368,
+      "lat": 32.072568,
+      "lng": 34.836593,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -19422,16 +19572,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "avlmy-navt-yrvshlym-bny-brk",
-      "name": "אולמי נאות ירושלים קונקורד",
+      "name": "אולמי נאות ירושלים",
       "type": "hall",
-      "address": "החשמונאים 5, בני ברק",
+      "address": "החשמונאים",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.094526,
-      "lng": 34.825511,
+      "lat": 32.092723,
+      "lng": 34.825885,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -19656,16 +19806,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "avlmy-shmcht-avlmavlmy-shmcht-avlm-bny-brk",
-      "name": "אולמי שמחת עולם",
+      "name": "אולמי שמחת עולםאולמי שמחת עולם",
       "type": "hall",
-      "address": "השלושה 36, בני ברק",
+      "address": "רוזנהיים",
       "city": "בני ברק",
       "region": "tel-aviv",
-      "lat": 32.088732,
-      "lng": 34.838276,
+      "lat": 32.086117,
+      "lng": 34.840074,
       "kashrut": "unknown",
       "contact": {},
       "features": [],
@@ -21170,22 +21320,22 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "kvltvrh-tl-abyb-ypv",
-      "name": "קולטורה cultura",
+      "name": "קולטורה",
       "type": "hall",
-      "address": "יגיע כפיים 2",
-      "city": "תל אביב",
+      "address": "יגיע כפיים",
+      "city": "תל־אביב–יפו",
       "region": "tel-aviv",
-      "lat": 32.06119,
-      "lng": 34.78221,
+      "lat": 32.061203,
+      "lng": 34.782384,
       "kashrut": "unknown",
       "contact": {
         "phone": "03-5551070"
       },
       "features": [],
-      "description": "אולם בתל אביב.",
+      "description": "אולם בתל־אביב–יפו.",
       "sources": [
         {
           "url": "https://www.openstreetmap.org/node/9352217289",
@@ -21485,7 +21635,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",

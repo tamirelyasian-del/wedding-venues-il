@@ -416,3 +416,12 @@
 - Site queue: empty. Search queue (10, marked): 9 searches (סקופ and סטאר at אצ"ל 15 searched together). No official site found; nothing written.
 - Enriched: 0. New: 0. Total stays 653 venues, 170 spaces.
 - Venues to check: "MILLER CLUB" is stored at יוסף לישנסקי 27, but Dapei Zahav lists Miller at אליהו איתן 26 (Rishon LeZion); not changed (directory-only source). "מועדון סקופ" and "מועדון סטאר" (both אצ"ל 15) are clubs used mainly for bat-mitzvahs and may be one business.
+
+## 2026-12-27
+- b144 rotation (ראשון לציון, עופרה, בני עיש, ניר צבי, לוד, באר יעקב): 23 venues found → 3 new (בלר גארדן, הבואה 17, אולמי PURE; all Rishon LeZion), 20 updated.
+- OpenStreetMap (Sunday): worked on the first try. 165 elements → 0 new, 15 updated.
+- Dapei Zahav: queue empty. Web search (ראשון לציון): 1 new, ALMARE אירועי בוטיק (Atly directory entry; location approximate, city center). toX at G City was not added (a show and conference venue opening in 2026, not a wedding venue).
+- b144 business cards: 4 read → 3 contact details.
+- Site queue (2, marked): pure-events.co.il was unreachable. Enriched 1: מועדון סקופסטאר (bat-mitzvah club up to 250; badatz, meat kitchen; accessible). Its own site gives the name as one word, so the separate "מועדון סטאר" at the same address (אצ"ל 15) was removed as duplicate_of סקופסטאר (removed.json).
+- Search queue (10, marked): no official site found; nothing written.
+- Enriched: 1. New: 4 (3 b144 + 1 web), minus 1 duplicate. Total now 656 venues, 174 spaces.
