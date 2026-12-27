@@ -109,9 +109,14 @@ npm run merge -- work/enrich-$(date +%F).json
 
 ## 3. Check and publish
 ```bash
+set -o pipefail          # so `... | tail` can't hide a failing step
 npm run fix-locations    # venues stacked on a city-centre point → geocode their street address
 npm run validate && npm test && npm run build
 ```
+Never commit or push unless this exits 0. If you shorten the output with `| tail`, keep `set -o pipefail`
+(otherwise the pipe reports tail's success and a validation error slips through, as on 2026-12-27).
+Links are percent-encoded automatically by `web-candidates` and `merge`, so a Hebrew URL from a search
+result is fine to pass in as is.
 `validate` also prints `!` warnings for venues that share an exact street address. They never fail the
 build: list new ones in the scan log for a person to review, and don't merge them yourself (one building can
 hold several real halls).

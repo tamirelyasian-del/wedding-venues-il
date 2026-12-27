@@ -4,6 +4,20 @@ import { loadDb } from '../scripts/lib';
 import { venue } from './fixtures';
 
 describe('merge', () => {
+  it('stores Hebrew links percent-encoded so the schema accepts them', () => {
+    const db = { updated: '', venues: [] as ReturnType<typeof venue>[] };
+    const v = venue({ id: 'new-hall', name: 'אולם חדש', city: 'ראשון לציון' });
+    mergeInto(db, [{
+      ...v,
+      sources: [{ url: 'https://www.atly.com/location/אולם-חדש', name: 'Atly', accessed: '2026-12-27' }, { url: 'junk', name: 'x', accessed: '2026-12-27' }],
+      contact: { website: 'https://אולם.co.il/', phone: '03-0000000' },
+    }]);
+    const added = db.venues[0];
+    expect(added.sources).toEqual([{ url: 'https://www.atly.com/location/%D7%90%D7%95%D7%9C%D7%9D-%D7%97%D7%93%D7%A9', name: 'Atly', accessed: '2026-12-27' }]);
+    expect(added.contact.website).toMatch(/^https:\/\/xn--[a-z0-9-]+\.co\.il\/$/);
+    expect(validateDb(db as never)).toEqual([]);
+  });
+
   it('respects locked fields', () => {
     const old = venue({ confidence: 'low', locked: ['kashrut', 'spaces.main.capacity_max'] });
     const m = mergeVenue(old, {

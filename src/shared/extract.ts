@@ -129,6 +129,21 @@ export function isSuspiciousUrl(u: string): boolean {
   }
 }
 
+/**
+ * A link in the form the schema accepts: Hebrew or other non-ASCII path/query characters become
+ * percent-escapes and a non-ASCII host becomes punycode. Returns undefined for anything that isn't an
+ * http(s) URL. Already-encoded links come back unchanged.
+ */
+export function normalizeUrl(u: string | undefined): string | undefined {
+  if (!u) return undefined;
+  try {
+    const url = new URL(u.trim());
+    return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 /** Directory / social / index pages: useful as sources, but never a venue's own website. */
 const DIRECTORY_HOST = /(^|\.)(facebook\.com|instagram\.com|linktr\.ee|b144\.co\.il|b144websites\.co\.il|d\.co\.il|easy\.co\.il|index\.co\.il|index\.org\.il|mit4mit\.co\.il|barbatmitzva\.co\.il|smahot\.co\.il|rol\.co\.il|zap\.co\.il|business\.site|wixsite\.com|tiuli\.com|mekomot-eruim\.co\.il|linot\.co\.il|mitchatnim\.co\.il|mefik\.co\.il|halls\.co\.il|rest\.co\.il|indexm\.co\.il)$/i;
 

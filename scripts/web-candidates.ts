@@ -10,7 +10,7 @@ import { geocode } from './geocode';
 import { loadRemoved } from './merge';
 import { inScanBand, nearestCity, type City } from './regions';
 import {
-  cleanName, coreName, guessType, isDirectoryUrl, isNonVenueName, isSuspiciousUrl, makeId,
+  cleanName, coreName, guessType, isDirectoryUrl, isNonVenueName, isSuspiciousUrl, makeId, normalizeUrl,
 } from '../src/shared/extract';
 import { TYPE_LABELS } from '../src/shared/labels';
 import { normalizeHebrew } from '../src/shared/search';
@@ -36,7 +36,8 @@ async function main() {
 
   for (const c of cands) {
     const name = cleanName(c.name ?? '');
-    if (!name || !c.city || !c.source_url) { skipped.push(`${c.name}: missing name/city/source`); continue; }
+    const sourceUrl = normalizeUrl(c.source_url);
+    if (!name || !c.city || !sourceUrl) { skipped.push(`${c.name}: missing name/city/source`); continue; }
     if (isNonVenueName(name)) { skipped.push(`${name}: not a venue name`); continue; }
     const core = coreName(name);
     const known = (n: string, city: string) => sameCity(city, c.city) && (normalizeHebrew(n) === normalizeHebrew(name) || (core.length >= 3 && coreName(n) === core));
@@ -61,7 +62,8 @@ async function main() {
     const near = nearestCity(cities, hit.lat, hit.lng, 40);
     if (!near) { skipped.push(`${name}: not near any known city`); continue; }
 
-    const site = c.website && !isSuspiciousUrl(c.website) && !isDirectoryUrl(c.website) ? c.website : undefined;
+    const web = normalizeUrl(c.website);
+    const site = web && !isSuspiciousUrl(web) && !isDirectoryUrl(web) ? web : undefined;
     const type = guessType(name);
     out.push({
       id: makeId(name, c.city),
@@ -76,7 +78,7 @@ async function main() {
       contact: { ...(site ? { website: site } : {}), ...(c.phone ? { phone: c.phone } : {}) },
       features: [],
       description: `${TYPE_LABELS[type]} ב${c.city}.${precise ? '' : ' המיקום במפה משוער (מרכז היישוב).'}`,
-      sources: [{ url: c.source_url, name: c.source_name || new URL(c.source_url).hostname, accessed: today() }],
+      sources: [{ url: sourceUrl, name: c.source_name || new URL(sourceUrl).hostname, accessed: today() }],
       confidence: 'low',
       status: 'active',
       first_seen: today(),

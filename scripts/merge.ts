@@ -5,7 +5,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, VENUES_PATH, loadDb, readJson, today, writeJson } from './lib';
 import { normalizeHebrew } from '../src/shared/search';
-import { coreName, distanceKm } from '../src/shared/extract';
+import { coreName, distanceKm, normalizeUrl } from '../src/shared/extract';
 import type { PriceRow, Space, Venue, VenueDb } from '../src/shared/types';
 
 type Incoming = Partial<Venue> & { name: string; city: string };
@@ -147,11 +147,36 @@ export function findMatch(venues: Venue[], inc: Incoming): number {
   });
 }
 
+/**
+ * Puts every link of an incoming record in the form the schema accepts (Hebrew paths percent-encoded),
+ * whichever scan step produced it. A source whose link can't be read is dropped; so is such a contact link.
+ */
+export function cleanUrls(inc: Incoming): Incoming {
+  const out = { ...inc };
+  if (out.sources) {
+    out.sources = out.sources.flatMap((s) => {
+      const url = normalizeUrl(s.url);
+      return url ? [{ ...s, url }] : [];
+    });
+  }
+  if (out.contact) {
+    const contact = { ...out.contact };
+    for (const k of ['website', 'instagram', 'facebook'] as const) {
+      if (contact[k] === undefined) continue;
+      const url = normalizeUrl(contact[k]);
+      if (url) contact[k] = url;
+      else delete contact[k];
+    }
+    out.contact = contact;
+  }
+  return out;
+}
+
 export function mergeInto(db: VenueDb, incoming: Incoming[], removed: Removed[] = []): { added: string[]; updated: string[] } {
   const added: string[] = [];
   const updated: string[] = [];
   for (const raw of incoming) {
-    const inc = routeRemoved(raw, removed);
+    const inc = routeRemoved(cleanUrls(raw), removed);
     if (!inc) continue;
     const i = findMatch(db.venues, inc);
     if (i < 0 && !inc.name) continue; // duplicate_of points at a venue that is gone

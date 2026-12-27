@@ -64,3 +64,20 @@ describe('Dapei Zahav business page', () => {
     expect(extractCapacities(b.about).map((c) => c.max)).toEqual([100, 200, 350]);
   });
 });
+
+describe('normalizeUrl', () => {
+  it('percent-encodes Hebrew paths and leaves encoded links alone', async () => {
+    const { normalizeUrl } = await import('../src/shared/extract');
+    const raw = 'https://www.atly.com/location/אולם-ALMARE';
+    const enc = normalizeUrl(raw)!;
+    expect(enc).toBe('https://www.atly.com/location/%D7%90%D7%95%D7%9C%D7%9D-ALMARE');
+    expect(normalizeUrl(enc)).toBe(enc);
+    expect(normalizeUrl(' https://vitrage.co.il ')).toBe('https://vitrage.co.il/');
+  });
+  it('rejects things that are not http(s) links', async () => {
+    const { normalizeUrl } = await import('../src/shared/extract');
+    expect(normalizeUrl('not a url')).toBeUndefined();
+    expect(normalizeUrl('mailto:a@b.co.il')).toBeUndefined();
+    expect(normalizeUrl(undefined)).toBeUndefined();
+  });
+});
