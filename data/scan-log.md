@@ -425,3 +425,5 @@
 - Site queue (2, marked): pure-events.co.il was unreachable. Enriched 1: מועדון סקופסטאר (bat-mitzvah club up to 250; badatz, meat kitchen; accessible). Its own site gives the name as one word, so the separate "מועדון סטאר" at the same address (אצ"ל 15) was removed as duplicate_of סקופסטאר (removed.json).
 - Search queue (10, marked): no official site found; nothing written.
 - Enriched: 1. New: 4 (3 b144 + 1 web), minus 1 duplicate. Total now 656 venues, 174 spaces.
+- Fix (same night): the push above (0d82c4c) went out with a validation error. The ALMARE source URL had raw Hebrew characters, which the schema's "uri" format rejects, and the nightly command chain did not stop because the validate output was piped through tail. The URL is now percent-encoded; validate and tests pass.
+- Code to fix: web-candidates should percent-encode source_url (and website) before writing, so Hebrew URLs from search results never fail the schema.
