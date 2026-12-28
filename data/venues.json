@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:22:46.227Z",
+  "updated": "2026-12-28T00:19:26.929Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -917,52 +917,6 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
-      "status": "active",
-      "id": "kyytryng-klypsv-rmlh",
-      "name": "אולמי קליפסו",
-      "type": "hall",
-      "address": "המעפילים",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.92554,
-      "lng": 34.871614,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה. לפי האינדקס: 100–700 אורחים.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051741/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.openstreetmap.org/way/359840003",
-          "name": "OpenStreetMap",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "http://kalipso.b144websites.co.il/",
-          "name": "kalipso.b144websites.co.il",
-          "accessed": "2026-12-03"
-        }
-      ],
-      "confidence": "low",
-      "spaces": [
-        {
-          "id": "main",
-          "name": "האולם",
-          "kind": "indoor",
-          "capacity_min": 100,
-          "capacity_max": 700,
-          "features": [],
-          "pricing": []
-        }
-      ]
-    },
-    {
-      "first_seen": "2026-12-01",
       "last_verified": "2026-12-23",
       "status": "active",
       "id": "rvyal-grdn-gn-arvaym-ptch-tkvvh",
@@ -1170,6 +1124,37 @@
       "spaces": []
     },
     {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-28",
+      "status": "active",
+      "id": "achvzt-ashr-avlm-ayrvaym-vkyytryng-rmlh",
+      "name": "אחוזת אשר אולם אירועים וקייטרינג",
+      "type": "villa",
+      "address": "קהילת דטרויט 6, רמלה",
+      "city": "רמלה",
+      "region": "center",
+      "lat": 31.925922,
+      "lng": 34.870514,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "וילה / אחוזה ברמלה.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A1D021642/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041341756D544E1C0612/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-24",
       "last_verified": "2026-12-24",
       "status": "active",
@@ -1291,6 +1276,11 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134072605C4B140514/",
           "name": "b144",
           "accessed": "2026-12-12"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/411D061742726C5F491407/",
+          "name": "b144",
+          "accessed": "2026-12-28"
         }
       ],
       "confidence": "high",
@@ -1596,37 +1586,6 @@
         }
       ],
       "confidence": "medium",
-      "spaces": []
-    },
-    {
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-12",
-      "status": "active",
-      "id": "achvzt-ashr-avlm-ayrvaym-vkyytryng-rmlh",
-      "name": "אשר אירועים",
-      "type": "hall",
-      "address": "תי\"ז 6, רמלה",
-      "city": "רמלה",
-      "region": "center",
-      "lat": 31.925922,
-      "lng": 34.870514,
-      "kashrut": "unknown",
-      "contact": {},
-      "features": [],
-      "description": "אולם ברמלה.",
-      "sources": [
-        {
-          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4A1D021642/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        },
-        {
-          "url": "https://www.b144.co.il/b144_sip/401C041341756D544E1C0612/",
-          "name": "b144",
-          "accessed": "2026-12-01"
-        }
-      ],
-      "confidence": "low",
       "spaces": []
     },
     {
@@ -1947,16 +1906,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-28",
       "status": "active",
       "id": "gayh-gn-arvaym-ns-tzyvnh",
       "name": "גאיה גן ארועים",
       "type": "garden",
-      "address": "האלופים 7",
+      "address": "האלופים 7, נס ציונה",
       "city": "נס ציונה",
       "region": "center",
-      "lat": 31.913097,
-      "lng": 34.777098,
+      "lat": 31.915269,
+      "lng": 34.778782,
       "kashrut": "unknown",
       "contact": {
         "phone": "03-9511555"
@@ -2275,6 +2234,32 @@
           "url": "https://www.b144.co.il/b144_sip/401C041340766255411D0014/",
           "name": "b144",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "status": "active",
+      "id": "hhykl-avlm-vchdry-ayrvch-lmgzr-hchrdy-mvdyayn-aylyt",
+      "name": "ההיכל אולם וחדרי אירוח למגזר החרדי",
+      "type": "hall",
+      "address": "נתיבות המשפט 7, מודיעין עילית",
+      "city": "מודיעין עילית",
+      "region": "center",
+      "lat": 31.933235,
+      "lng": 35.047538,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם במודיעין עילית.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B10031142/",
+          "name": "b144",
+          "accessed": "2026-12-28"
         }
       ],
       "confidence": "low",
@@ -4042,7 +4027,53 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-28",
+      "status": "active",
+      "id": "kyytryng-klypsv-rmlh",
+      "name": "קייטרינג קליפסו",
+      "type": "hall",
+      "address": "קהילת דטרויט 1, רמלה",
+      "city": "רמלה",
+      "region": "center",
+      "lat": 31.926304,
+      "lng": 34.869789,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם ברמלה. לפי האינדקס: 100–700 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401D0D1A4370655D4B13051741/",
+          "name": "b144",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/359840003",
+          "name": "OpenStreetMap",
+          "accessed": "2026-12-01"
+        },
+        {
+          "url": "http://kalipso.b144websites.co.il/",
+          "name": "kalipso.b144websites.co.il",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "indoor",
+          "capacity_min": 100,
+          "capacity_max": 700,
+          "features": [],
+          "pricing": []
+        }
+      ]
+    },
+    {
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-28",
       "status": "active",
       "id": "kmpvs-radyn-avlm-ayrvaym-vchdry-ayrvch-mvdyayn-aylyt",
       "name": "קמפוס ראדין - אולם אירועים וחדרי אירוח",
@@ -4261,6 +4292,32 @@
           "url": "https://www.b144.co.il/b144_sip/401C0413447666594E14011B/",
           "name": "b144",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "status": "active",
+      "id": "shary-tpylh-avlm-ayrvaym-mvdyayn-aylyt",
+      "name": "שערי תפילה - אולם אירועים",
+      "type": "hall",
+      "address": "רבי יהודה הנשיא 1, מודיעין עילית",
+      "city": "מודיעין עילית",
+      "region": "center",
+      "lat": 31.938458,
+      "lng": 35.038202,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם במודיעין עילית.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134079645549140011/",
+          "name": "b144",
+          "accessed": "2026-12-28"
         }
       ],
       "confidence": "low",
@@ -8277,7 +8334,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "status": "active",
       "id": "shmcht-yakb-hmpvar-yrvshlym",
       "name": "שמחת יעקב המפואר",
@@ -13734,7 +13791,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-28",
       "status": "active",
       "id": "avlmy-lvk-ayrvay-bvtyk-rchvbvt",
       "name": "אולמי לוק אירועי בוטיק",
@@ -21635,7 +21692,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",

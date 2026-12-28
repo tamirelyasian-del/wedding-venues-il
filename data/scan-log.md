@@ -427,3 +427,11 @@
 - Enriched: 1. New: 4 (3 b144 + 1 web), minus 1 duplicate. Total now 656 venues, 174 spaces.
 - Fix (same night): the push above (0d82c4c) went out with a validation error. The ALMARE source URL had raw Hebrew characters, which the schema's "uri" format rejects, and the nightly command chain did not stop because the validate output was piped through tail. The URL is now percent-encoded; validate and tests pass.
 - Code to fix: web-candidates should percent-encode source_url (and website) before writing, so Hebrew URLs from search results never fail the schema.
+
+## 2026-12-28
+- b144 rotation (בית אל, אחיסמך, מודיעין עילית, חשמונאים, נס ציונה, רמלה): 26 venues found → 2 new (שערי תפילה, ההיכל; both מודיעין עילית), 23 updated.
+- Dapei Zahav: queue empty. Web search (נס ציונה/רמלה): "אולם גבריאל" was NOT FOUND on the map but was not added: a Maariv article puts it in the Ness Ziona area, while a Cvent listing puts "Gavriel" in Rishon LeZion, so its city is unclear. VIA Events is already on the map.
+- b144 business cards: 2 read → nothing new.
+- Site queue: empty. Search queue (10, marked): no official site found; nothing written.
+- Enriched: 0. New: 2. Total now 658 venues, 174 spaces. Before committing, validate/test/build exit codes were checked directly (after last night's slip).
+- Venues to check: Atly gives ALMARE's address as לזרוב 17, Rishon LeZion, the stored address of "ספליט אירועים - split events". They may be the same venue (possibly renamed). Not merged.
