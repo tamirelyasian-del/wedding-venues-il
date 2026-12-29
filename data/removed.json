@@ -45,5 +45,6 @@
   {"id": "ksanadv-xanadu-ptch-tkvvh", "name": "קסאנאדו Xanadu", "city": "פתח תקווה", "duplicate_of": "ksnadv-ayrvaym-ptch-tkvvh", "reason": "Dapei Zahav listing of קסנאדו, about 100 m from the b144/OSM record; same venue"},
   {"id": "gny-dlvynv-ptch-tkvvh", "name": "גני דלוינו", "city": "פתח תקווה", "duplicate_of": "avlmy-dl-vynv-ptch-tkvvh", "reason": "Dapei Zahav listing of דל וינו at the same address (הירקונים 67)"},
   {"id": "shymvry-aykvt-azvr", "name": "שימורי איכות", "city": "אזור", "reason": "A food-preserves business (שימורי איכות), not a venue"},
-  {"id": "mvadvn-star-rashvn-ltzyvn", "name": "מועדון סטאר", "city": "ראשון לציון", "duplicate_of": "mvadvn-skvp-rashvn-ltzyvn", "reason": "Second half of the club's name (סקופסטאר) at the same address, אצ\"ל 15"}
+  {"id": "mvadvn-star-rashvn-ltzyvn", "name": "מועדון סטאר", "city": "ראשון לציון", "duplicate_of": "mvadvn-skvp-rashvn-ltzyvn", "reason": "Second half of the club's name (סקופסטאר) at the same address, אצ\"ל 15"},
+  {"id": "hnchlh-gn-arvaym-ayynvt", "name": "הנחלה - גן ארועים", "city": "עיינות", "duplicate_of": "gn-ayrvaym-hnchlh-ns-tzyvnh", "reason": "Same garden as הנחלה (בית עובד, דרך השדות 1), about 600 m away; Ayanot and Beit Oved are neighbours"}
 ]

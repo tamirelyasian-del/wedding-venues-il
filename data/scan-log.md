@@ -435,3 +435,11 @@
 - Site queue: empty. Search queue (10, marked): no official site found; nothing written.
 - Enriched: 0. New: 2. Total now 658 venues, 174 spaces. Before committing, validate/test/build exit codes were checked directly (after last night's slip).
 - Venues to check: Atly gives ALMARE's address as לזרוב 17, Rishon LeZion, the stored address of "ספליט אירועים - split events". They may be the same venue (possibly renamed). Not merged.
+
+## 2026-12-29
+- b144 rotation (לפיד, עיינות, מודיעין מכבים רעות, מצליח, רחובות, סתריה): 25 venues found → 1 new (הנחלה - גן ארועים, עיינות), 24 updated. The new record was then removed as duplicate_of "הנחלה" (בית עובד, דרך השדות 1), about 600 m away in the neighbouring village; its sources were kept on the existing record (removed.json).
+- Dapei Zahav: queue empty. Web search (רחובות/מודיעין): nothing new and clearly located found.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty. Search queue (10, marked): no official site found (searches returned only directories); nothing written.
+- Enriched: 0. New: 0 (1 found, 1 duplicate). Total now 658 venues, 174 spaces. validate/test/build exit codes checked directly.
+- Venues to check: "בלר גארדן" and "גן ארועים VOCO" are both stored at אלטלנה 8, Rishon LeZion (same coordinates); possibly one venue renamed. "מילר - מקום לאירועים" (אליהו איתן 26) and "MILLER CLUB" (יוסף לישנסקי 27) are likely the same business (see 12-26). Not merged: directory-only evidence.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:19:26.929Z",
+  "updated": "2026-12-29T00:19:33.321Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -1681,10 +1681,10 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "blv-mvn-avlm-gn-ayrvaym-mvdyayn-mkbym-ravt",
-      "name": "בלו - מון אולם גן אירועים",
+      "name": "בלו - מון - אולם גן אירועים",
       "type": "garden",
       "address": "פארק הייטק 37, מודיעין מכבים רעות",
       "city": "מודיעין מכבים רעות",
@@ -1694,12 +1694,17 @@
       "kashrut": "unknown",
       "contact": {},
       "features": [],
-      "description": "גן אירועים במודיעין מכבים רעות. המיקום במפה משוער (מרכז היישוב).",
+      "description": "גן אירועים במודיעין מכבים רעות.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/4F1404134470615C4B120D16/",
           "name": "b144",
           "accessed": "2026-12-01"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4F1404134470615C4B120D10/",
+          "name": "b144",
+          "accessed": "2026-12-29"
         }
       ],
       "confidence": "low",
@@ -2215,7 +2220,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "hbryah-mrkz-ayrvaym-mvdyayn-mkbym-ravt",
       "name": "הבריאה - מרכז אירועים",
@@ -2228,7 +2233,7 @@
       "kashrut": "unknown",
       "contact": {},
       "features": [],
-      "description": "אולם במודיעין מכבים רעות. המיקום במפה משוער (מרכז היישוב).",
+      "description": "אולם במודיעין מכבים רעות.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C041340766255411D0014/",
@@ -2451,6 +2456,11 @@
           "url": "https://www.d.co.il/80037075/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4F1404134470665849170417/",
+          "name": "b144",
+          "accessed": "2026-12-29"
         }
       ],
       "confidence": "low",
@@ -4273,7 +4283,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "shmyym-kchvlym-mvdyayn-mkbym-ravt",
       "name": "שמיים כחולים",
@@ -4353,7 +4363,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "tatrv-art-mvdyayn-mkbym-ravt",
       "name": "תאטרו ארט",
@@ -13734,7 +13744,7 @@
     },
     {
       "first_seen": "2026-12-15",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "avlmy-vyks-hykl-trbvt-rchvbvt",
       "name": "אולמי ויקס היכל תרבות",
@@ -13791,7 +13801,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "avlmy-lvk-ayrvay-bvtyk-rchvbvt",
       "name": "אולמי לוק אירועי בוטיק",
@@ -14022,7 +14032,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "aygns-br-rchvbvt",
       "name": "איגנס בר",
@@ -14037,7 +14047,7 @@
       "features": [
         "accessible"
       ],
-      "description": "אולם ברחובות. המיקום במפה משוער (מרכז היישוב).",
+      "description": "אולם ברחובות.",
       "sources": [
         {
           "url": "https://www.b144.co.il/b144_sip/401C04134078665E4B17021B/",
@@ -14712,6 +14722,11 @@
           "url": "https://hapardesevents.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041341766C5D4B1D0614/",
+          "name": "b144",
+          "accessed": "2026-12-29"
         }
       ],
       "confidence": "high",
@@ -21692,7 +21707,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "status": "active",
       "id": "shndlyr-avlm-ayrvaym-bny-brk",
       "name": "שנדליר - אולם אירועים",
