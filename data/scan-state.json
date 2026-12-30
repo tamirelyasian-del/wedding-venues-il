@@ -4,7 +4,7 @@
   "cities_per_night": 6,
   "last_run": null,
   "history": [],
-  "b144_cursor": 72,
+  "b144_cursor": 78,
   "attempts": {
     "site": {
       "chvvt-alnby-bar-yakb": "2026-12-07",
@@ -519,7 +519,17 @@
       "havs-ayrvaym-ashdvd": "2026-12-29",
       "klvah-kalua-ashdvd": "2026-12-29",
       "lh-mmvnyh-arvaym-ashdvd": "2026-12-29",
-      "llh-ayrvaym-ashdvd": "2026-12-29"
+      "llh-ayrvaym-ashdvd": "2026-12-29",
+      "mylnyvm-ashdvd": "2026-12-30",
+      "achvzt-hmlk-shlmh-ashklvn": "2026-12-30",
+      "admh-mtchm-ayrvaym-vknsym-ashdvd": "2026-12-30",
+      "agata-ykyny": "2026-12-30",
+      "akvyh-akoya-shdh-yvab": "2026-12-30",
+      "armvnvt-bnystl-ashdvd": "2026-12-30",
+      "armvnvt-kzbln-shdrvt": "2026-12-30",
+      "armvnvt-lb-hmchvdshym-ashklvn": "2026-12-30",
+      "avlmy-apyryvn-kryt-gt": "2026-12-30",
+      "avlmy-hbrvn-vgny-hbrvn-ashklvn": "2026-12-30"
     },
     "card": {
       "adl-ayrvaym-myvchdym-rashvn-ltzyvn": "2026-12-04",
@@ -810,7 +820,8 @@
       "bler-garden-rashvn-ltzyvn": "2026-12-27",
       "hhykl-avlm-vchdry-ayrvch-lmgzr-hchrdy-mvdyayn-aylyt": "2026-12-28",
       "shary-tpylh-avlm-ayrvaym-mvdyayn-aylyt": "2026-12-28",
-      "hnchlh-gn-arvaym-ayynvt": "2026-12-29"
+      "hnchlh-gn-arvaym-ayynvt": "2026-12-29",
+      "gn-ayrvaym-hnchlh-ns-tzyvnh": "2026-12-30"
     }
   },
   "unreachable_sites": {

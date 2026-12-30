@@ -443,3 +443,10 @@
 - Site queue: empty. Search queue (10, marked): no official site found (searches returned only directories); nothing written.
 - Enriched: 0. New: 0 (1 found, 1 duplicate). Total now 658 venues, 174 spaces. validate/test/build exit codes checked directly.
 - Venues to check: "בלר גארדן" and "גן ארועים VOCO" are both stored at אלטלנה 8, Rishon LeZion (same coordinates); possibly one venue renamed. "מילר - מקום לאירועים" (אליהו איתן 26) and "MILLER CLUB" (יוסף לישנסקי 27) are likely the same business (see 12-26). Not merged: directory-only evidence.
+
+## 2026-12-30
+- b144 rotation (בית חשמונאי, כפר הנגיד, כוכב יעקב, כפר בילו, יבנה, נוף איילון): 11 venues found → 0 new, 11 updated.
+- Dapei Zahav: queue empty. Web search (יבנה): the only lead, אגדתא - AGADATA (צומת ראם), is already on the map.
+- b144 business cards: 1 read → nothing new.
+- Site queue: empty. Search queue (10, marked; Ashdod/Ashkelon/south): no official site found; nothing written. A b144 directory lists "אולמי הברון וגני הברון" at צה"ל 5, Ashkelon, but the record has צה"ל 1; not changed (directory only).
+- Enriched: 0. New: 0. Total still 658 venues, 174 spaces. validate/test/build exit codes checked directly.
