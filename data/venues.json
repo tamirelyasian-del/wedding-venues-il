@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:19:18.057Z",
+  "updated": "2026-12-31T00:19:03.701Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -15704,16 +15704,16 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-31",
       "status": "active",
       "id": "shatv-ayrvaym-kryt-akrvn",
-      "name": "שאטו מרכז אירועים וכנסים",
+      "name": "שאטו אירועים",
       "type": "hall",
-      "address": "בוסי סנט ג'ורג' 13",
+      "address": "בוסי סנט ג'ורג' 13, קרית עקרון",
       "city": "קרית עקרון",
       "region": "shfela",
-      "lat": 31.861793,
-      "lng": 34.814324,
+      "lat": 31.864131,
+      "lng": 34.814685,
       "kashrut": "unknown",
       "contact": {
         "facebook": "http://www.facebook.com/group.php?gid=358048813920",

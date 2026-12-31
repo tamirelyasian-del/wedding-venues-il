@@ -450,3 +450,11 @@
 - b144 business cards: 1 read → nothing new.
 - Site queue: empty. Search queue (10, marked; Ashdod/Ashkelon/south): no official site found; nothing written. A b144 directory lists "אולמי הברון וגני הברון" at צה"ל 5, Ashkelon, but the record has צה"ל 1; not changed (directory only).
 - Enriched: 0. New: 0. Total still 658 venues, 174 spaces. validate/test/build exit codes checked directly.
+
+## 2026-12-31
+- b144 rotation (שעלבים, גבעת זאב, קרית עקרון, גבע בנימין, כרמי יוסף, בית אלעזרי): 7 venues found → 0 new, 7 updated.
+- Dapei Zahav: queue empty. Web search (קרית עקרון/שעלבים/גבעת זאב): nothing new found (only שאטו אירועים, already on the map).
+- b144 business cards: none due.
+- Site queue (1, marked): koreshotel.co.il (מלון המלך כורש, Netanya) was unreachable; skipped.
+- Search queue (10, marked; Ashdod/Ashkelon/Kiryat Gat/Berekhya): no official site found; nothing written.
+- Enriched: 0. New: 0. Total still 658 venues, 174 spaces. validate/test/build exit codes checked directly.
