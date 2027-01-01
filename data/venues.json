@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:19:03.701Z",
+  "updated": "2027-01-01T00:19:08.280Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -15125,27 +15125,33 @@
     },
     {
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "status": "active",
       "id": "trvyh-gn-arvaym-bny-drvm",
-      "name": "טרויה גן ארועים",
-      "type": "garden",
+      "name": "טרויה - אולם אירועים",
+      "type": "hall",
       "address": "בני דרום",
       "city": "בני דרום",
       "region": "shfela",
-      "lat": 31.820866,
-      "lng": 34.691609,
+      "lat": 31.820914,
+      "lng": 34.692016,
       "kashrut": "unknown",
       "contact": {
-        "phone": "08-8625601"
+        "phone": "08-8625601",
+        "facebook": "http://www.facebook.com/troya.gardens"
       },
       "features": [],
-      "description": "גן אירועים בבני דרום.",
+      "description": "אולם בבני דרום.",
       "sources": [
         {
           "url": "https://www.d.co.il/80046758/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134073635B4D130D11/",
+          "name": "b144",
+          "accessed": "2027-01-01"
         }
       ],
       "confidence": "low",
@@ -15181,7 +15187,7 @@
     },
     {
       "first_seen": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2027-01-01",
       "status": "active",
       "id": "trvsa-ayrvaym-gdrh",
       "name": "טרוסא אירועים",
@@ -15230,6 +15236,47 @@
       ],
       "confidence": "low",
       "spaces": []
+    },
+    {
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "status": "active",
+      "id": "larh-ayrvaym-knvt",
+      "name": "לארה אירועים",
+      "type": "hall",
+      "address": "כנות",
+      "city": "כנות",
+      "region": "shfela",
+      "lat": 31.802465,
+      "lng": 34.752809,
+      "kashrut": "mehadrin",
+      "contact": {
+        "website": "http://www.laraevents.co.il/"
+      },
+      "features": [
+        "accessible"
+      ],
+      "description": "אולם בכנות, עם אפשרות לאירוע תחת כיפת השמים. לפי האינדקס: עד 1000 אורחים.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/4A1404134470655D491C0D1A477560584C/",
+          "name": "b144",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "confidence": "medium",
+      "spaces": [
+        {
+          "id": "main",
+          "name": "האולם",
+          "kind": "mixed",
+          "capacity_max": 1000,
+          "features": [
+            "outdoor_chuppah"
+          ],
+          "pricing": []
+        }
+      ]
     },
     {
       "first_seen": "2026-12-20",

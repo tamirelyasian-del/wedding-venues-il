@@ -458,3 +458,11 @@
 - Site queue (1, marked): koreshotel.co.il (מלון המלך כורש, Netanya) was unreachable; skipped.
 - Search queue (10, marked; Ashdod/Ashkelon/Kiryat Gat/Berekhya): no official site found; nothing written.
 - Enriched: 0. New: 0. Total still 658 venues, 174 spaces. validate/test/build exit codes checked directly.
+
+## 2027-01-01
+- b144 rotation (מזכרת בתיה, הר אדר, עשרת, בני דרום, קדרון, גדרה): 13 venues found → 1 new (לארה אירועים, כנות; b144 gives אזור התעשייה כנות, Gedera), 11 updated.
+- Dapei Zahav: queue empty. Web search (גדרה/מזכרת בתיה): nothing new (חצר המלכה, טרוסה, שנהב and לארה are already on the map).
+- b144 business cards: 2 read → 1 contact detail.
+- Site queue (1, marked): laraevents.co.il was unreachable (http and https); skipped.
+- Search queue (10, marked): no official site found; nothing written.
+- Enriched: 0. New: 1. Total now 659 venues, 175 spaces. validate/test/build exit codes checked directly.
