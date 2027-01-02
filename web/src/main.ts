@@ -1,7 +1,7 @@
 import './styles.css';
 import { estimateVenueCost, formatILS } from '../../src/shared/calc';
 import {
-  DEFAULT_FILTERS, eventFromFilters, filtersFromQuery, filtersToQuery, venueMatches, type Filters, type SortKey,
+  DEFAULT_FILTERS, clampGuests, eventFromFilters, filtersFromQuery, filtersToQuery, venueMatches, type Filters, type SortKey,
 } from '../../src/shared/filters';
 import {
   DAY_LABELS, KASHRUT_LABELS, KASHRUT_RANK, REGION_LABELS, SEASON_LABELS, SPACE_FEATURE_LABELS, TYPE_LABELS,
@@ -122,7 +122,7 @@ function readFilterControls(): Filters {
     budget: num(ff, 'budget'),
     onlyPriced: (ff.elements.namedItem('onlyPriced') as HTMLInputElement).checked,
     onlyKnownCapacity: (ff.elements.namedItem('onlyKnownCapacity') as HTMLInputElement).checked,
-    guests: num(ev, 'guests'),
+    guests: clampGuests(num(ev, 'guests')),
     day: (ev.elements.namedItem('day') as HTMLSelectElement).value as Filters['day'],
     season: (ev.elements.namedItem('season') as HTMLSelectElement).value as Filters['season'],
     sort: $<HTMLSelectElement>('#sort').value as SortKey,

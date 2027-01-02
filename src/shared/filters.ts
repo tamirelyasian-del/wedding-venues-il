@@ -29,6 +29,14 @@ export interface Filters {
   sort: SortKey;
 }
 
+/** The site only lists venues for weddings of at least this many guests. */
+export const MIN_GUESTS = 300;
+
+/** Raises a guest count below the site minimum to MIN_GUESTS. */
+export function clampGuests(n: number | null): number | null {
+  return n == null ? null : Math.max(n, MIN_GUESTS);
+}
+
 export const DEFAULT_FILTERS: Filters = {
   q: '',
   types: [],
@@ -46,8 +54,8 @@ export const DEFAULT_FILTERS: Filters = {
   sort: 'score',
 };
 
-export function eventFromFilters(f: Filters, fallbackGuests = 250): EventInput {
-  return { guests: f.guests ?? fallbackGuests, day: f.day, season: f.season };
+export function eventFromFilters(f: Filters, fallbackGuests = MIN_GUESTS): EventInput {
+  return { guests: clampGuests(f.guests) ?? fallbackGuests, day: f.day, season: f.season };
 }
 
 export function venueText(v: Venue): string {
@@ -73,9 +81,12 @@ export function venueMatches(v: Venue, f: Filters): boolean {
   }
 
   // Capacity and space features must be satisfied by the same space.
+  // Halls that hold fewer than MIN_GUESTS are never shown.
+  const guests = clampGuests(f.guests);
   const spaces = v.spaces.filter(
     (s) =>
-      (f.guests == null || (f.guests <= s.capacity_max && (s.capacity_min ?? 0) <= f.guests)) &&
+      s.capacity_max >= (guests ?? MIN_GUESTS) &&
+      (guests == null || (s.capacity_min ?? 0) <= guests) &&
       f.spaceFeatures.every((x) => s.features.includes(x)),
   );
   if (!spaces.length) return false;
@@ -122,6 +133,7 @@ export function filtersFromQuery(query: string): Filters {
     const n = Number(p.get(k));
     if (p.has(k) && Number.isFinite(n) && n > 0) f[k] = n;
   }
+  f.guests = clampGuests(f.guests);
   const kashrut = p.get('kashrut');
   if (kashrut && kashrut in KASHRUT_RANK) f.kashrutMin = kashrut as Kashrut;
   const day = p.get('day');
