@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:19:08.280Z",
+  "updated": "2027-01-02T00:19:14.011Z",
   "venues": [
     {
       "first_seen": "2026-12-01",
@@ -5942,7 +5942,7 @@
     },
     {
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "avlm-ayrvaym-mvmnt-malh-advmym",
       "name": "אולם אירועים מומנט",
@@ -7062,6 +7062,11 @@
           "url": "https://www.iccjer.co.il/",
           "name": "אתר המקום",
           "accessed": "2026-12-07"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4815021B40/",
+          "name": "b144",
+          "accessed": "2027-01-02"
         }
       ],
       "confidence": "high",
@@ -7425,7 +7430,7 @@
     },
     {
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "y-m-ayrvaym-malh-advmym",
       "name": "י.מ. אירועים",
@@ -8316,27 +8321,32 @@
     },
     {
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "shvrsh-gn-ayrvaym-shvrsh",
-      "name": "שורש גן אירועים",
-      "type": "garden",
-      "address": "שורש",
+      "name": "שורש מושב, מזכירות המושב",
+      "type": "hall",
+      "address": "77, שורש",
       "city": "שורש",
       "region": "jerusalem",
-      "lat": 31.797487,
-      "lng": 35.065299,
+      "lat": 31.797686,
+      "lng": 35.065354,
       "kashrut": "unknown",
       "contact": {
         "phone": "050-5233366"
       },
       "features": [],
-      "description": "גן אירועים בשורש.",
+      "description": "אולם בשורש.",
       "sources": [
         {
           "url": "https://www.d.co.il/80015582/990/",
           "name": "דפי זהב",
           "accessed": "2026-12-20"
+        },
+        {
+          "url": "https://www.b144.co.il/b144_sip/4B11071745756255491405/",
+          "name": "b144",
+          "accessed": "2027-01-02"
         }
       ],
       "confidence": "low",
@@ -8486,7 +8496,7 @@
     },
     {
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "astra-ayrvay-bvtyk-mbshrt-tzyvn",
       "name": "ASTRA - אירועי בוטיק",
@@ -16977,6 +16987,34 @@
       "spaces": []
     },
     {
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "status": "active",
+      "id": "armvnvt-lh-mmvnyh-ashdvd",
+      "name": "ארמונות לה ממוניה",
+      "type": "hall",
+      "address": "שדרות משה דיין 20, אשדוד",
+      "city": "אשדוד",
+      "region": "south",
+      "lat": 31.784845,
+      "lng": 34.626646,
+      "kashrut": "unknown",
+      "contact": {
+        "facebook": "http://www.facebook.com/profile.php?id=100001651698647"
+      },
+      "features": [],
+      "description": "אולם באשדוד.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C04134675605B49170015/",
+          "name": "b144",
+          "accessed": "2027-01-02"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
       "first_seen": "2026-12-20",
       "last_verified": "2026-12-20",
       "status": "active",
@@ -17058,7 +17096,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "bsvnvb-tmrh-ashdvd",
       "name": "בסונוב תמרה",
@@ -17379,7 +17417,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "dhn-shlmh-ashdvd",
       "name": "דהן שלמה",
@@ -17757,7 +17795,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-08",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "tybvly-grdn-mrkz-arvaym-ashdvd",
       "name": "טיבולי גרדן - מרכז ארועים",
@@ -18406,7 +18444,7 @@
     },
     {
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-13",
+      "last_verified": "2027-01-02",
       "status": "active",
       "id": "amrn-ashdvd",
       "name": "עמרן",
@@ -18866,6 +18904,32 @@
           "url": "https://www.b144.co.il/b144_sip/401C04134174605F4A170516/",
           "name": "b144",
           "accessed": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "spaces": []
+    },
+    {
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "status": "active",
+      "id": "shryky-hlnh-ashdvd",
+      "name": "שריקי הלנה",
+      "type": "hall",
+      "address": "אקסודוס 20, אשדוד",
+      "city": "אשדוד",
+      "region": "south",
+      "lat": 31.795277,
+      "lng": 34.633755,
+      "kashrut": "unknown",
+      "contact": {},
+      "features": [],
+      "description": "אולם באשדוד.",
+      "sources": [
+        {
+          "url": "https://www.b144.co.il/b144_sip/401C041341736C594E120511/",
+          "name": "b144",
+          "accessed": "2027-01-02"
         }
       ],
       "confidence": "low",

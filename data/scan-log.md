@@ -466,3 +466,11 @@
 - Site queue (1, marked): laraevents.co.il was unreachable (http and https); skipped.
 - Search queue (10, marked): no official site found; nothing written.
 - Enriched: 0. New: 1. Total now 659 venues, 175 spaces. validate/test/build exit codes checked directly.
+
+## 2027-01-02
+- b144 rotation (אבו גוש, מבשרת ציון, מעלה אדומים, יד בנימין, אשדוד, שורש): 20 venues found → 2 new (ארמונות לה ממוניה, שריקי הלנה; both Ashdod), 18 updated.
+- Dapei Zahav: queue empty. Web search (אשדוד): no newly opened hall found.
+- b144 business cards: 3 read → 1 contact detail.
+- Site queue: empty. Search queue (10, marked): no official site found; nothing written.
+- Enriched: 0. New: 2. Total now 661 venues, 175 spaces. validate/test/build exit codes checked directly.
+- Venues to check: "ארמונות לה ממוניה" (b144, שדרות משה דיין 20) and "לה ממוניה ארועים" (Dapei Zahav, נורדאו 20) are about 3 km apart, so they may be one brand at two addresses or one hall that moved. Not merged. "שריקי הלנה" (אקסודוס 20) looks like a personal name. No web result confirms that it is an event venue, so a person should check it.
